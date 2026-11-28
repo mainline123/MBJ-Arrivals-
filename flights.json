@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-28T22:30:21.292Z",
+  "updated": "2026-11-28T22:45:17.414Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -380,8 +380,8 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:28 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2226",
