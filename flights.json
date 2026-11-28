@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-28T21:45:17.561Z",
+  "updated": "2026-11-28T22:00:24.133Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -316,8 +316,8 @@
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "4:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:48 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Condor DE2162",
@@ -340,16 +340,16 @@
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "4:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:46 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "LP2446",
       "from": "Lima",
       "baggage": "3",
       "scheduledTime": "4:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:38 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1682",
@@ -372,8 +372,8 @@
       "from": "Dallas",
       "baggage": "5",
       "scheduledTime": "5:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:59 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",

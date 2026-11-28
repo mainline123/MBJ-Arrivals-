@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-11-28T21:45:17.561Z",
+  "updated": "2026-11-28T22:00:24.133Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -319,7 +319,7 @@
       "checkInCounters": "",
       "gate": "2",
       "scheduledTime": "4:20 PM",
-      "actualTime": "4:43 PM",
+      "actualTime": "4:47 PM",
       "status": "Delayed"
     },
     {
@@ -355,8 +355,8 @@
       "checkInCounters": "31 - 40",
       "gate": "8",
       "scheduledTime": "5:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:53 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD748",
