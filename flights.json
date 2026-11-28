@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-28T21:30:22.116Z",
+  "updated": "2026-11-28T21:45:17.561Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -332,8 +332,8 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "4:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:31 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
@@ -356,8 +356,8 @@
       "from": "Denver",
       "baggage": "4",
       "scheduledTime": "4:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:32 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6479",
