@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T18:30:22.652Z",
+  "updated": "2026-11-29T18:45:18.599Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -140,15 +140,15 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "1:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:25 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1834",
       "from": "Montreal",
       "baggage": "1",
       "scheduledTime": "1:25 PM",
-      "actualTime": "1:38 PM",
+      "actualTime": "1:34 PM",
       "status": "Delayed"
     },
     {
@@ -156,16 +156,16 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "1:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:31 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1146",
       "from": "Chicago",
       "baggage": "3",
       "scheduledTime": "1:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:42 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",

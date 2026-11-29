@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-11-29T18:30:22.652Z",
+  "updated": "2026-11-29T18:45:18.599Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -85,8 +85,8 @@
       "checkInCounters": "23 - 30",
       "gate": "5",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:27 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -94,8 +94,8 @@
       "checkInCounters": "65 - 78",
       "gate": "10",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:41 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1805",
