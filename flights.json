@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T16:45:18.770Z",
+  "updated": "2026-11-29T17:00:22.734Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -36,8 +36,8 @@
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "11:45 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:06 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
@@ -52,7 +52,7 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:13 PM",
-      "actualTime": "11:51 AM",
+      "actualTime": "12:00 PM",
       "status": "Early"
     },
     {
@@ -60,7 +60,7 @@
       "from": "Miami",
       "baggage": "2",
       "scheduledTime": "12:17 PM",
-      "actualTime": "11:46 AM",
+      "actualTime": "11:49 AM",
       "status": "Early"
     },
     {
