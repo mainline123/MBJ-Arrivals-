@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T16:37:02.524Z",
+  "updated": "2026-11-29T16:45:18.770Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -68,24 +68,24 @@
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "12:23 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:12 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:19 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1311",
       "from": "Philadelphia",
       "baggage": "1",
       "scheduledTime": "12:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:56 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -100,40 +100,40 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:37 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
       "baggage": "5",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:45 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "12:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:42 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
       "baggage": "6",
       "scheduledTime": "12:56 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:46 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Wingo P57478",
       "from": "Bogota",
       "baggage": "7",
       "scheduledTime": "1:18 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:01 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6779",
@@ -172,8 +172,8 @@
       "from": "Baltimore",
       "baggage": "5",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:49 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B62427",
@@ -188,16 +188,16 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:54 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "2:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:51 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2250",
@@ -236,8 +236,8 @@
       "from": "Chicago",
       "baggage": "2",
       "scheduledTime": "2:49 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:31 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Condor DE3834",
