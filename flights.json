@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T18:15:18.788Z",
+  "updated": "2026-11-29T18:30:22.652Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -130,7 +130,7 @@
     {
       "airlineFlight": "Wingo P57478",
       "from": "Bogota",
-      "baggage": "7",
+      "baggage": "1",
       "scheduledTime": "1:18 PM",
       "actualTime": "1:02 PM",
       "status": "Early"
@@ -156,8 +156,8 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "1:35 PM",
-      "actualTime": "1:16 PM",
-      "status": "Early"
+      "actualTime": "",
+      "status": "On-Time"
     },
     {
       "airlineFlight": "United Airlines UA1146",

@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-11-29T18:15:18.788Z",
+  "updated": "2026-11-29T18:30:22.652Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -67,8 +67,8 @@
       "checkInCounters": "65 - 78",
       "gate": "8",
       "scheduledTime": "1:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:15 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2943",
@@ -76,8 +76,8 @@
       "checkInCounters": "65 - 78",
       "gate": "6",
       "scheduledTime": "1:23 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:21 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1628",
