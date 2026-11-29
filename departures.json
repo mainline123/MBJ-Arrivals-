@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-11-29T19:45:21.023Z",
+  "updated": "2026-11-29T20:00:22.887Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -157,8 +157,8 @@
       "checkInCounters": "55 - 64",
       "gate": "16",
       "scheduledTime": "2:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:41 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2567",
@@ -175,8 +175,8 @@
       "checkInCounters": "31 - 40",
       "gate": "12",
       "scheduledTime": "2:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:48 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1160",
@@ -290,7 +290,7 @@
       "airlineFlight": "Jet Blue B6326",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 34",
-      "gate": "6",
+      "gate": "4",
       "scheduledTime": "5:25 PM",
       "actualTime": "",
       "status": "On-Time"

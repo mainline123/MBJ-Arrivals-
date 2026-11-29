@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T19:45:21.023Z",
+  "updated": "2026-11-29T20:00:22.887Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
-      "baggage": "2",
+      "baggage": "1",
       "scheduledTime": "2:32 PM",
       "actualTime": "2:36 PM",
       "status": "Delayed"
@@ -218,7 +218,7 @@
     {
       "airlineFlight": "United Airlines UA1163",
       "from": "Houston",
-      "baggage": "7",
+      "baggage": "4",
       "scheduledTime": "2:39 PM",
       "actualTime": "2:37 PM",
       "status": "Early"
@@ -236,8 +236,8 @@
       "from": "Chicago",
       "baggage": "2",
       "scheduledTime": "2:49 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:52 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Condor DE3834",
@@ -276,8 +276,8 @@
       "from": "Edmonton",
       "baggage": "2",
       "scheduledTime": "4:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:10 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
@@ -292,8 +292,8 @@
       "from": "Lima",
       "baggage": "4",
       "scheduledTime": "4:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:35 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6479",
@@ -316,8 +316,8 @@
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "5:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:56 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD741",
