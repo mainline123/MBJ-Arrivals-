@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T19:00:24.625Z",
+  "updated": "2026-11-29T19:15:18.188Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -172,7 +172,7 @@
       "from": "Baltimore",
       "baggage": "5",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:00 PM",
+      "actualTime": "2:04 PM",
       "status": "Delayed"
     },
     {
@@ -188,7 +188,7 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "2:14 PM",
-      "actualTime": "1:54 PM",
+      "actualTime": "2:09 PM",
       "status": "Early"
     },
     {
@@ -196,7 +196,7 @@
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "2:15 PM",
-      "actualTime": "1:51 PM",
+      "actualTime": "2:04 PM",
       "status": "Early"
     },
     {
