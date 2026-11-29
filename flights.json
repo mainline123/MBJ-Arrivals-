@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T04:45:18.557Z",
+  "updated": "2026-11-29T05:00:23.428Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
