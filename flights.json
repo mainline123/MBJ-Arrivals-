@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T17:15:16.605Z",
+  "updated": "2026-11-29T17:30:20.025Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -68,7 +68,7 @@
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "12:23 PM",
-      "actualTime": "12:12 PM",
+      "actualTime": "12:16 PM",
       "status": "Early"
     },
     {
@@ -76,7 +76,7 @@
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "12:25 PM",
-      "actualTime": "12:19 PM",
+      "actualTime": "12:24 PM",
       "status": "Early"
     },
     {
