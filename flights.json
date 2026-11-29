@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T21:45:21.013Z",
+  "updated": "2026-11-29T22:00:22.823Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -284,15 +284,15 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "4:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:44 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "LP2446",
       "from": "Lima",
       "baggage": "4",
       "scheduledTime": "4:45 PM",
-      "actualTime": "4:35 PM",
+      "actualTime": "4:44 PM",
       "status": "Early"
     },
     {
