@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T16:15:18.502Z",
+  "updated": "2026-11-29T16:30:20.441Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -20,15 +20,15 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:19 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2672",
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "11:25 AM",
-      "actualTime": "11:00 AM",
+      "actualTime": "11:13 AM",
       "status": "Early"
     },
     {
