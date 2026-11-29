@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T20:00:22.887Z",
+  "updated": "2026-11-29T20:15:18.694Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -228,8 +228,8 @@
       "from": "Manchester",
       "baggage": "6",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA3228",
