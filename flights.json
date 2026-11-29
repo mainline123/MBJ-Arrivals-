@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T12:15:17.540Z",
+  "updated": "2026-11-29T12:30:21.720Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -28,8 +28,8 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "11:25 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:00 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6827",

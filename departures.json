@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-11-29T12:15:17.540Z",
+  "updated": "2026-11-29T12:30:21.720Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -74,7 +74,7 @@
       "airlineFlight": "American Airlines AA2943",
       "to": "Charlotte",
       "checkInCounters": "65 - 78",
-      "gate": "",
+      "gate": "6",
       "scheduledTime": "1:23 PM",
       "actualTime": "",
       "status": "On-Time"
