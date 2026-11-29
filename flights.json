@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T23:15:19.288Z",
+  "updated": "2026-11-29T23:30:19.714Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -300,16 +300,16 @@
       "from": "New York",
       "baggage": "1",
       "scheduledTime": "5:04 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:06 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2677",
       "from": "Dallas",
       "baggage": "5",
       "scheduledTime": "5:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:26 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Condor DE3758",
