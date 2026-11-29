@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T21:30:21.811Z",
+  "updated": "2026-11-29T21:45:21.013Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -260,16 +260,16 @@
       "from": "Fort Lauderdale",
       "baggage": "1",
       "scheduledTime": "4:18 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:32 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "4Y2004",
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:29 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2230",
