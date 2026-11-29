@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T21:15:18.987Z",
+  "updated": "2026-11-29T21:30:21.811Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -276,7 +276,7 @@
       "from": "Edmonton",
       "baggage": "2",
       "scheduledTime": "4:30 PM",
-      "actualTime": "4:10 PM",
+      "actualTime": "4:11 PM",
       "status": "Early"
     },
     {
