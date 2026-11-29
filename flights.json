@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T18:00:24.581Z",
+  "updated": "2026-11-29T18:15:18.788Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -36,7 +36,7 @@
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "11:45 AM",
-      "actualTime": "1:06 PM",
+      "actualTime": "1:10 PM",
       "status": "Delayed"
     },
     {
@@ -122,7 +122,7 @@
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
-      "baggage": "6",
+      "baggage": "2",
       "scheduledTime": "12:56 PM",
       "actualTime": "12:58 PM",
       "status": "Delayed"
@@ -132,7 +132,7 @@
       "from": "Bogota",
       "baggage": "7",
       "scheduledTime": "1:18 PM",
-      "actualTime": "1:01 PM",
+      "actualTime": "1:02 PM",
       "status": "Early"
     },
     {
@@ -148,8 +148,8 @@
       "from": "Montreal",
       "baggage": "1",
       "scheduledTime": "1:25 PM",
-      "actualTime": "1:01 PM",
-      "status": "Early"
+      "actualTime": "1:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2566",
@@ -332,8 +332,8 @@
       "from": "Milan",
       "baggage": "6",
       "scheduledTime": "7:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:30 AM",
+      "status": "Early"
     }
   ]
 }
