@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T20:15:18.694Z",
+  "updated": "2026-11-29T20:30:23.917Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -244,8 +244,8 @@
       "from": "Dusseldorf",
       "baggage": "6",
       "scheduledTime": "3:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6621",
