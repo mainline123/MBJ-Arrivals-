@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T00:15:17.882Z",
+  "updated": "2026-11-29T00:30:22.566Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -388,32 +388,32 @@
       "from": "Calgary",
       "baggage": "2",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:04 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Transat TS486",
       "from": "Montreal",
       "baggage": "5",
       "scheduledTime": "6:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:04 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:53 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2568",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:26 PM",
+      "status": "Early"
     }
   ]
 }
