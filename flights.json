@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T14:30:19.043Z",
+  "updated": "2026-11-29T14:45:23.317Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -52,8 +52,8 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:13 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:51 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -92,8 +92,8 @@
       "from": "Philadelphia",
       "baggage": "1",
       "scheduledTime": "12:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:20 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1804",
@@ -148,16 +148,16 @@
       "from": "Montreal",
       "baggage": "1",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:01 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "1:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:16 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1146",
