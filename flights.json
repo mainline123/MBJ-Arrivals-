@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-29T17:00:22.734Z",
+  "updated": "2026-11-29T17:15:16.605Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -42,7 +42,7 @@
     {
       "airlineFlight": "Southwest Airlines WN906",
       "from": "Baltimore",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "12:00 PM",
       "actualTime": "11:40 AM",
       "status": "Early"
@@ -57,8 +57,8 @@
     },
     {
       "airlineFlight": "American Airlines AA1349",
-      "from": "Miami",
-      "baggage": "2",
+      "from": "New York",
+      "baggage": "1",
       "scheduledTime": "12:17 PM",
       "actualTime": "11:49 AM",
       "status": "Early"
@@ -81,10 +81,10 @@
     },
     {
       "airlineFlight": "American Airlines AA1311",
-      "from": "Philadelphia",
-      "baggage": "1",
+      "from": "Miami",
+      "baggage": "3",
       "scheduledTime": "12:45 PM",
-      "actualTime": "11:56 AM",
+      "actualTime": "12:01 PM",
       "status": "Early"
     },
     {
