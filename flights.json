@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T22:15:19.610Z",
+  "updated": "2026-11-30T22:30:21.752Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -228,7 +228,7 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "3:20 PM",
-      "actualTime": "4:58 PM",
+      "actualTime": "5:19 PM",
       "status": "Delayed"
     },
     {
@@ -236,7 +236,7 @@
       "from": "Fort Lauderdale",
       "baggage": "1",
       "scheduledTime": "4:18 PM",
-      "actualTime": "4:31 PM",
+      "actualTime": "4:29 PM",
       "status": "Delayed"
     },
     {
@@ -244,15 +244,15 @@
       "from": "Lima",
       "baggage": "2",
       "scheduledTime": "4:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:37 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "4:57 PM",
-      "actualTime": "4:46 PM",
+      "actualTime": "4:51 PM",
       "status": "Early"
     },
     {
@@ -260,7 +260,7 @@
       "from": "New York",
       "baggage": "1",
       "scheduledTime": "5:04 PM",
-      "actualTime": "4:49 PM",
+      "actualTime": "4:54 PM",
       "status": "Early"
     },
     {
@@ -276,7 +276,7 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "5:20 PM",
-      "actualTime": "5:08 PM",
+      "actualTime": "5:18 PM",
       "status": "Early"
     },
     {
