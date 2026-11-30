@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T17:15:21.065Z",
+  "updated": "2026-11-30T17:30:20.757Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -44,7 +44,7 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "12:03 PM",
-      "actualTime": "12:22 PM",
+      "actualTime": "12:15 PM",
       "status": "Delayed"
     },
     {
@@ -60,8 +60,8 @@
       "from": "Philadelphia",
       "baggage": "1",
       "scheduledTime": "12:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:19 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2943",
