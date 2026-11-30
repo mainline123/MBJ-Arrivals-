@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T18:45:18.831Z",
+  "updated": "2026-11-30T19:00:30.498Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -56,19 +56,19 @@
       "status": "Early"
     },
     {
-      "airlineFlight": "American Airlines AA1311",
-      "from": "Miami",
-      "baggage": "1",
-      "scheduledTime": "12:15 PM",
-      "actualTime": "12:19 PM",
-      "status": "Delayed"
-    },
-    {
       "airlineFlight": "American Airlines AA2943",
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "12:15 PM",
       "actualTime": "1:01 PM",
+      "status": "Delayed"
+    },
+    {
+      "airlineFlight": "American Airlines AA1311",
+      "from": "Miami",
+      "baggage": "1",
+      "scheduledTime": "12:15 PM",
+      "actualTime": "12:19 PM",
       "status": "Delayed"
     },
     {
@@ -96,19 +96,19 @@
       "status": "Early"
     },
     {
-      "airlineFlight": "Air Canada AC1804",
-      "from": "Toronto",
-      "baggage": "6",
-      "scheduledTime": "12:50 PM",
-      "actualTime": "1:32 PM",
-      "status": "Delayed"
-    },
-    {
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
       "baggage": "7",
       "scheduledTime": "12:50 PM",
       "actualTime": "1:29 PM",
+      "status": "Delayed"
+    },
+    {
+      "airlineFlight": "Air Canada AC1804",
+      "from": "Toronto",
+      "baggage": "6",
+      "scheduledTime": "12:50 PM",
+      "actualTime": "1:32 PM",
       "status": "Delayed"
     },
     {
@@ -138,9 +138,9 @@
     {
       "airlineFlight": "West Jet WS2566",
       "from": "Toronto",
-      "baggage": "1",
+      "baggage": "5",
       "scheduledTime": "1:35 PM",
-      "actualTime": "1:51 PM",
+      "actualTime": "1:55 PM",
       "status": "Delayed"
     },
     {
@@ -148,8 +148,8 @@
       "from": "Chicago",
       "baggage": "3",
       "scheduledTime": "1:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62427",
@@ -164,7 +164,7 @@
       "from": "Montreal",
       "baggage": "7",
       "scheduledTime": "2:00 PM",
-      "actualTime": "1:52 PM",
+      "actualTime": "1:56 PM",
       "status": "Early"
     },
     {
@@ -276,8 +276,8 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:08 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD747",
@@ -300,16 +300,8 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "PD745",
-      "from": "London",
-      "baggage": "",
-      "scheduledTime": "7:01 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:52 PM",
+      "status": "Early"
     }
   ]
 }

@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-11-30T18:45:18.831Z",
+  "updated": "2026-11-30T19:00:30.498Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -94,16 +94,16 @@
       "checkInCounters": "65 - 78",
       "gate": "17",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:49 PM",
+      "status": "Delayed"
     },
     {
-      "airlineFlight": "Southwest Airlines WN273",
-      "to": "Orlando",
-      "checkInCounters": "115 - 126",
-      "gate": "2",
+      "airlineFlight": "Air Canada AC1805",
+      "to": "Toronto",
+      "checkInCounters": "55 - 64",
+      "gate": "13",
       "scheduledTime": "1:50 PM",
-      "actualTime": "2:29 PM",
+      "actualTime": "2:32 PM",
       "status": "Delayed"
     },
     {
@@ -116,12 +116,12 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC1805",
-      "to": "Toronto",
-      "checkInCounters": "55 - 64",
-      "gate": "13",
+      "airlineFlight": "Southwest Airlines WN273",
+      "to": "Orlando",
+      "checkInCounters": "115 - 126",
+      "gate": "2",
       "scheduledTime": "1:50 PM",
-      "actualTime": "2:32 PM",
+      "actualTime": "2:29 PM",
       "status": "Delayed"
     },
     {
@@ -148,7 +148,7 @@
       "checkInCounters": "43 - 54",
       "gate": "5",
       "scheduledTime": "2:40 PM",
-      "actualTime": "2:56 PM",
+      "actualTime": "3:00 PM",
       "status": "Delayed"
     },
     {
@@ -328,15 +328,6 @@
       "checkInCounters": "107 - 114",
       "gate": "10",
       "scheduledTime": "7:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "PD746",
-      "to": "London",
-      "checkInCounters": "13 - 20",
-      "gate": "",
-      "scheduledTime": "8:00 PM",
       "actualTime": "",
       "status": "On-Time"
     },
