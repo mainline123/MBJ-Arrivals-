@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T17:30:20.757Z",
+  "updated": "2026-11-30T17:45:21.132Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -57,7 +57,7 @@
     },
     {
       "airlineFlight": "American Airlines AA1311",
-      "from": "Philadelphia",
+      "from": "Miami",
       "baggage": "1",
       "scheduledTime": "12:15 PM",
       "actualTime": "12:19 PM",
@@ -76,8 +76,8 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2672",
@@ -90,9 +90,9 @@
     {
       "airlineFlight": "American Airlines AA2939",
       "from": "Philadelphia",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "12:45 PM",
-      "actualTime": "12:32 PM",
+      "actualTime": "12:27 PM",
       "status": "Early"
     },
     {
