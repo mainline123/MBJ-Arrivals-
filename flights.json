@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T17:45:21.132Z",
+  "updated": "2026-11-30T18:00:28.258Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -116,8 +116,8 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "12:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:56 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Frontier Airlines F9125",
@@ -156,8 +156,8 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:24 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2914",
