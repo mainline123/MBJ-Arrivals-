@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-11-30T12:45:22.213Z",
+  "updated": "2026-11-30T13:00:26.845Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -28,7 +28,7 @@
     {
       "airlineFlight": "Jet Blue B6826",
       "to": "Fort Lauderdale",
-      "checkInCounters": "",
+      "checkInCounters": "31 - 40",
       "gate": "12",
       "scheduledTime": "12:45 PM",
       "actualTime": "",
@@ -37,7 +37,7 @@
     {
       "airlineFlight": "Southwest Airlines WN907",
       "to": "Baltimore",
-      "checkInCounters": "",
+      "checkInCounters": "115 - 126",
       "gate": "5",
       "scheduledTime": "1:00 PM",
       "actualTime": "",
@@ -82,7 +82,7 @@
     {
       "airlineFlight": "West Jet WS2915",
       "to": "Montreal",
-      "checkInCounters": "",
+      "checkInCounters": "43 - 54",
       "gate": "3",
       "scheduledTime": "1:35 PM",
       "actualTime": "",
@@ -100,7 +100,7 @@
     {
       "airlineFlight": "Southwest Airlines WN273",
       "to": "Orlando",
-      "checkInCounters": "",
+      "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "1:50 PM",
       "actualTime": "",
@@ -145,7 +145,7 @@
     {
       "airlineFlight": "West Jet WS2567",
       "to": "Toronto",
-      "checkInCounters": "",
+      "checkInCounters": "43 - 54",
       "gate": "5",
       "scheduledTime": "2:40 PM",
       "actualTime": "",
@@ -154,7 +154,7 @@
     {
       "airlineFlight": "Jet Blue B6780",
       "to": "New York",
-      "checkInCounters": "",
+      "checkInCounters": "31 - 40",
       "gate": "8",
       "scheduledTime": "2:40 PM",
       "actualTime": "",
@@ -172,7 +172,7 @@
     {
       "airlineFlight": "Jet Blue B62126",
       "to": "Fort Lauderdale",
-      "checkInCounters": "",
+      "checkInCounters": "31 - 40",
       "gate": "12",
       "scheduledTime": "3:00 PM",
       "actualTime": "",
@@ -199,7 +199,7 @@
     {
       "airlineFlight": "Southwest Airlines WN905",
       "to": "Baltimore",
-      "checkInCounters": "",
+      "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "3:25 PM",
       "actualTime": "",
@@ -226,7 +226,7 @@
     {
       "airlineFlight": "Southwest Airlines WN293",
       "to": "Orlando",
-      "checkInCounters": "",
+      "checkInCounters": "115 - 126",
       "gate": "3",
       "scheduledTime": "3:45 PM",
       "actualTime": "",
@@ -253,7 +253,7 @@
     {
       "airlineFlight": "BY45",
       "to": "London",
-      "checkInCounters": "99 - 104",
+      "checkInCounters": "99 - 106",
       "gate": "17",
       "scheduledTime": "5:00 PM",
       "actualTime": "",
@@ -262,7 +262,7 @@
     {
       "airlineFlight": "Jet Blue B61326",
       "to": "Fort Lauderdale",
-      "checkInCounters": "",
+      "checkInCounters": "31 - 40",
       "gate": "5",
       "scheduledTime": "5:25 PM",
       "actualTime": "",
@@ -289,7 +289,7 @@
     {
       "airlineFlight": "Delta Airlines DL1987",
       "to": "Atlanta",
-      "checkInCounters": "",
+      "checkInCounters": "87 - 98",
       "gate": "16",
       "scheduledTime": "6:12 PM",
       "actualTime": "",
@@ -325,7 +325,7 @@
     {
       "airlineFlight": "Wingo P57479",
       "to": "Bogota",
-      "checkInCounters": "105 - 108",
+      "checkInCounters": "107 - 114",
       "gate": "10",
       "scheduledTime": "7:22 PM",
       "actualTime": "",
