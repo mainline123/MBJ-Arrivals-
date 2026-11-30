@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T18:30:24.641Z",
+  "updated": "2026-11-30T18:45:18.831Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -100,7 +100,7 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:25 PM",
+      "actualTime": "1:32 PM",
       "status": "Delayed"
     },
     {
@@ -108,7 +108,7 @@
       "from": "Orlando",
       "baggage": "7",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:22 PM",
+      "actualTime": "1:29 PM",
       "status": "Delayed"
     },
     {
@@ -132,8 +132,8 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "1:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:28 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2566",
@@ -188,8 +188,8 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "2:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
@@ -212,8 +212,8 @@
       "from": "Chicago",
       "baggage": "3",
       "scheduledTime": "2:49 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:22 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "BY044",
