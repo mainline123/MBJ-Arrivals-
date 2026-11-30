@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T18:00:28.258Z",
+  "updated": "2026-11-30T18:15:17.593Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -68,7 +68,7 @@
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "12:15 PM",
-      "actualTime": "12:51 PM",
+      "actualTime": "1:01 PM",
       "status": "Delayed"
     },
     {
@@ -84,7 +84,7 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "12:35 PM",
-      "actualTime": "12:48 PM",
+      "actualTime": "1:02 PM",
       "status": "Delayed"
     },
     {
@@ -124,8 +124,8 @@
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "12:56 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:24 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6779",
@@ -164,7 +164,7 @@
       "from": "Montreal",
       "baggage": "7",
       "scheduledTime": "2:00 PM",
-      "actualTime": "1:33 PM",
+      "actualTime": "1:52 PM",
       "status": "Early"
     },
     {
