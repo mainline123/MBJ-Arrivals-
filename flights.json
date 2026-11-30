@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T18:15:17.593Z",
+  "updated": "2026-11-30T18:30:24.641Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -114,7 +114,7 @@
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
-      "baggage": "3",
+      "baggage": "4",
       "scheduledTime": "12:55 PM",
       "actualTime": "12:56 PM",
       "status": "Delayed"
@@ -124,7 +124,7 @@
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "12:56 PM",
-      "actualTime": "1:24 PM",
+      "actualTime": "1:21 PM",
       "status": "Delayed"
     },
     {
@@ -228,8 +228,8 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:58 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61327",
