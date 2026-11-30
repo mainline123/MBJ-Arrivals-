@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T23:30:20.260Z",
+  "updated": "2026-11-30T23:45:18.903Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -268,7 +268,7 @@
       "from": "Dallas",
       "baggage": "4",
       "scheduledTime": "5:09 PM",
-      "actualTime": "6:41 PM",
+      "actualTime": "6:31 PM",
       "status": "Delayed"
     },
     {
@@ -284,7 +284,7 @@
       "from": "Toronto",
       "baggage": "1",
       "scheduledTime": "6:00 PM",
-      "actualTime": "6:30 PM",
+      "actualTime": "6:41 PM",
       "status": "Delayed"
     },
     {
@@ -292,15 +292,15 @@
       "from": "Bogota",
       "baggage": "2",
       "scheduledTime": "6:28 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "5:52 PM",
+      "actualTime": "6:37 PM",
       "status": "Early"
     }
   ]
