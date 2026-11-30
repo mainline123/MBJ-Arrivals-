@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T16:45:20.374Z",
+  "updated": "2026-11-30T17:00:25.083Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -36,7 +36,7 @@
       "from": "Baltimore",
       "baggage": "4",
       "scheduledTime": "12:00 PM",
-      "actualTime": "11:51 AM",
+      "actualTime": "11:49 AM",
       "status": "Early"
     },
     {
@@ -100,7 +100,7 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:16 PM",
+      "actualTime": "1:25 PM",
       "status": "Delayed"
     },
     {
@@ -108,8 +108,8 @@
       "from": "Orlando",
       "baggage": "7",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
@@ -180,8 +180,8 @@
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "2:15 PM",
-      "actualTime": "2:03 PM",
-      "status": "Early"
+      "actualTime": "2:43 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
