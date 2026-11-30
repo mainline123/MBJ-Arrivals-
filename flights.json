@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-11-30T20:30:22.259Z",
+  "updated": "2026-11-30T20:45:20.371Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -156,7 +156,7 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "1:55 PM",
-      "actualTime": "3:24 PM",
+      "actualTime": "3:32 PM",
       "status": "Delayed"
     },
     {
