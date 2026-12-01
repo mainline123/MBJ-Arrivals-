@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T15:00:30.882Z",
+  "updated": "2026-12-01T15:15:23.173Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -20,8 +20,16 @@
       "from": "Miami",
       "baggage": "2",
       "scheduledTime": "10:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:08 AM",
+      "status": "Early"
+    },
+    {
+      "airlineFlight": "Frontier Airlines F99417",
+      "from": "Atlanta",
+      "baggage": "1",
+      "scheduledTime": "10:17 AM",
+      "actualTime": "11:00 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Copa Airlines CM146",
@@ -64,17 +72,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Jet Blue B61327",
-      "from": "Fort Lauderdale",
-      "baggage": "4",
+      "airlineFlight": "American Airlines AA1311",
+      "from": "Miami",
+      "baggage": "3",
       "scheduledTime": "12:17 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "American Airlines AA1311",
-      "from": "Miami",
-      "baggage": "3",
+      "airlineFlight": "Jet Blue B61327",
+      "from": "Fort Lauderdale",
+      "baggage": "4",
       "scheduledTime": "12:17 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -310,14 +318,6 @@
       "scheduledTime": "6:45 PM",
       "actualTime": "",
       "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Frontier Airlines F99417",
-      "from": "Atlanta",
-      "baggage": "1",
-      "scheduledTime": "9:05 PM",
-      "actualTime": "10:00 AM",
-      "status": "Early"
     }
   ]
 }

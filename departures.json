@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-01T15:00:30.882Z",
+  "updated": "2026-12-01T15:15:23.173Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL9887",
@@ -24,6 +24,15 @@
       "scheduledTime": "10:40 AM",
       "actualTime": "",
       "status": "On-Time"
+    },
+    {
+      "airlineFlight": "Frontier Airlines F97124",
+      "to": "Atlanta",
+      "checkInCounters": "81 - 86",
+      "gate": "2",
+      "scheduledTime": "11:00 AM",
+      "actualTime": "11:43 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1651",
@@ -357,15 +366,6 @@
       "scheduledTime": "9:10 PM",
       "actualTime": "",
       "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Frontier Airlines F97124",
-      "to": "Atlanta",
-      "checkInCounters": "81 - 86",
-      "gate": "2",
-      "scheduledTime": "10:05 PM",
-      "actualTime": "11:00 AM",
-      "status": "Early"
     }
   ]
 }
