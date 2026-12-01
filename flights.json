@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T16:00:30.383Z",
+  "updated": "2026-12-01T16:15:20.191Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -28,7 +28,7 @@
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "10:17 AM",
-      "actualTime": "11:00 AM",
+      "actualTime": "11:03 AM",
       "status": "Delayed"
     },
     {
@@ -36,16 +36,16 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:07 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Transat TS516",
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "11:15 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:12 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
