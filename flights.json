@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T21:45:20.983Z",
+  "updated": "2026-12-01T22:00:31.860Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -284,8 +284,8 @@
       "from": "Dallas",
       "baggage": "3",
       "scheduledTime": "5:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:55 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2226",
