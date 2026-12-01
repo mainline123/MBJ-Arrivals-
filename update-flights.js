@@ -1,4 +1,8 @@
+
 const fs = require("fs");
+const dns = require("node:dns");
+
+dns.setDefaultResultOrder("ipv4first");
 
 const ARRIVALS_URL =
   "https://www.mbjairport.com/flights?type=arrivals";
@@ -6,6 +10,8 @@ const ARRIVALS_URL =
 const DEPARTURES_URL =
   "https://www.mbjairport.com/flights?type=departures";
 
+const MAX_ATTEMPTS = 3;
+const TIMEOUT_MS = 45000;
 
 function clean(value = "") {
   return value
@@ -19,96 +25,100 @@ function clean(value = "") {
     .trim();
 }
 
-
-/* ==================================================
-   MBJ STATUS DETECTION
-
-   CONFIRMED FROM THE OFFICIAL MBJ WEBSITE:
-
-   green  = On-Time
-   blue   = Arrived
-   teal   = Early
-   orange = Delayed
-   red    = Cancelled
-   ================================================== */
+/* MBJ STATUS COLOURS */
 
 function getStatus(rawHtml = "") {
 
-  const raw =
-    rawHtml.toLowerCase();
+  const raw = rawHtml.toLowerCase();
 
   if (
     raw.includes("bg-red") ||
     raw.includes("text-red")
-  ) {
-    return "Cancelled";
-  }
+  ) return "Cancelled";
 
   if (
     raw.includes("bg-orange") ||
     raw.includes("text-orange")
-  ) {
-    return "Delayed";
-  }
+  ) return "Delayed";
 
   if (
     raw.includes("bg-blue") ||
     raw.includes("text-blue")
-  ) {
-    return "Arrived";
-  }
+  ) return "Arrived";
 
   if (
     raw.includes("bg-teal") ||
     raw.includes("text-teal")
-  ) {
-    return "Early";
-  }
+  ) return "Early";
 
   if (
     raw.includes("bg-green") ||
     raw.includes("text-green")
-  ) {
-    return "On-Time";
-  }
+  ) return "On-Time";
 
   return "";
 }
 
-
-/* ==================================================
-   WAIT BETWEEN RETRIES
-   ================================================== */
-
 function wait(ms) {
-
-  return new Promise(
-    resolve =>
-      setTimeout(
-        resolve,
-        ms
-      )
-  );
+  return new Promise(resolve => setTimeout(resolve, ms));
 }
 
+/* CONNECTION DIAGNOSTICS */
 
-/* ==================================================
-   FETCH MBJ PAGE
+function logError(error) {
 
-   RETRY PROTECTION ADDED:
+  console.error("Error name:", error.name);
+  console.error("Error message:", error.message);
 
-   - Up to 3 attempts
-   - Up to 30 seconds per attempt
-   - Wait 5 seconds after first failure
-   - Wait 10 seconds after second failure
-   ================================================== */
+  if (error.cause) {
+
+    console.error("Underlying error:", error.cause);
+
+    if (error.cause.code) {
+      console.error("Network error code:", error.cause.code);
+    }
+
+    if (error.cause.errors) {
+
+      for (const cause of error.cause.errors) {
+        console.error("Connection detail:", cause);
+      }
+
+    }
+
+  }
+
+}
+
+async function checkDNS() {
+
+  console.log("\nMBJ CONNECTION DIAGNOSTICS");
+  console.log("Node.js version:", process.version);
+  console.log("Current UTC time:", new Date().toISOString());
+
+  try {
+
+    const addresses = await dns.promises.lookup(
+      "www.mbjairport.com",
+      { all: true }
+    );
+
+    console.log("DNS lookup successful:", addresses);
+
+  } catch (error) {
+
+    console.error("DNS lookup failed:");
+    logError(error);
+
+  }
+
+}
+
+/* FETCH OFFICIAL MBJ WEBSITE */
 
 async function fetchPage(url, label) {
 
-  const MAX_ATTEMPTS = 3;
-
-  const TIMEOUT_MS = 30000;
-
+  let lastError;
 
   for (
     let attempt = 1;
@@ -117,124 +127,106 @@ async function fetchPage(url, label) {
   ) {
 
     console.log(
-      `Fetching MBJ ${label} from official airport website... attempt ${attempt} of ${MAX_ATTEMPTS}`
+      `\nFetching MBJ ${label}: attempt ${attempt} of ${MAX_ATTEMPTS}`
     );
 
+    console.log("Request URL:", url);
 
-    const controller =
-      new AbortController();
+    const controller = new AbortController();
 
-
-    const timeout =
-      setTimeout(
-        () =>
-          controller.abort(),
-        TIMEOUT_MS
-      );
-
+    const timeout = setTimeout(
+      () => controller.abort(),
+      TIMEOUT_MS
+    );
 
     try {
 
-      const response =
-        await fetch(
-          url,
-          {
-            headers: {
+      const response = await fetch(url, {
 
-              "User-Agent":
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
+        headers: {
 
-              "Accept":
-                "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "User-Agent":
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
 
-              "Accept-Language":
-                "en-US,en;q=0.9",
+          "Accept":
+            "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
 
-              "Cache-Control":
-                "no-cache"
-            },
+          "Accept-Language":
+            "en-US,en;q=0.9",
 
-            signal:
-              controller.signal
-          }
-        );
+          "Cache-Control":
+            "no-cache"
 
+        },
 
-      clearTimeout(
-        timeout
-      );
+        redirect: "follow",
+        signal: controller.signal
 
+      });
 
-      console.log(
-        `${label} HTTP status:`,
-        response.status
-      );
-
+      console.log("HTTP status:", response.status);
+      console.log("Final URL:", response.url);
 
       if (!response.ok) {
 
         throw new Error(
           `MBJ ${label} returned HTTP ${response.status}`
         );
+
       }
 
+      const html = await response.text();
 
-      const html =
-        await response.text();
+      console.log("Downloaded characters:", html.length);
 
+      if (!html.trim()) {
+        throw new Error("Airport returned an empty page.");
+      }
 
       console.log(
         `MBJ ${label} download successful.`
       );
 
-
       return html;
-
 
     } catch (error) {
 
-      clearTimeout(
-        timeout
+      lastError = error;
+
+      console.error(
+        `MBJ ${label} attempt ${attempt} failed.`
       );
 
+      logError(error);
 
-      console.log(
-        `MBJ ${label} attempt ${attempt} failed:`,
-        error.message
-      );
+    } finally {
 
+      clearTimeout(timeout);
 
-      if (
-        attempt ===
-        MAX_ATTEMPTS
-      ) {
+    }
 
-        throw new Error(
-          `Unable to connect to MBJ ${label} after ${MAX_ATTEMPTS} attempts. Last error: ${error.message}`
-        );
-      }
+    if (attempt < MAX_ATTEMPTS) {
 
-
-      const delay =
-        attempt * 5000;
-
+      const delay = attempt * 5000;
 
       console.log(
         `Waiting ${delay / 1000} seconds before retrying...`
       );
 
+      await wait(delay);
 
-      await wait(
-        delay
-      );
     }
+
   }
+
+  throw new Error(
+    `Unable to retrieve MBJ ${label} after ${MAX_ATTEMPTS} attempts.`,
+    { cause: lastError }
+  );
+
 }
 
-
-/* ==================================================
-   ARRIVALS
-   ================================================== */
+/* PARSE ARRIVALS */
 
 function parseArrivals(html) {
 
@@ -250,25 +242,13 @@ function parseArrivals(html) {
 
     if (!tdMatches) continue;
 
-    const cells =
-      tdMatches.map(clean);
+    const cells = tdMatches.map(clean);
 
     if (cells.length < 5) continue;
 
-
-    const airlineFlight =
-      cells[0];
-
-    const from =
-      cells[1];
-
-    const baggage =
-      cells[2];
-
-
-    /*
-      ARRIVAL SCHEDULED TIME
-    */
+    const airlineFlight = cells[0];
+    const from = cells[1];
+    const baggage = cells[2];
 
     const scheduledMatches =
       cells[3].match(
@@ -280,15 +260,7 @@ function parseArrivals(html) {
       cells[3] ||
       "";
 
-
-    /*
-      ARRIVAL UPDATED / ACTUAL TIME
-
-      MBJ places this in the status column.
-    */
-
-    const statusCell =
-      cells[4] || "";
+    const statusCell = cells[4] || "";
 
     const actualMatches =
       statusCell.match(
@@ -298,49 +270,29 @@ function parseArrivals(html) {
     const actualTime =
       actualMatches[0] || "";
 
-
-    /*
-      REAL MBJ STATUS
-    */
-
-    const rawStatusTd =
-      tdMatches[4] || "";
-
     const status =
-      getStatus(rawStatusTd);
+      getStatus(tdMatches[4] || "");
 
-
-    if (!airlineFlight || !from) {
-      continue;
-    }
-
+    if (!airlineFlight || !from) continue;
 
     flights.push({
+
       airlineFlight,
       from,
       baggage,
       scheduledTime,
       actualTime,
       status
+
     });
+
   }
 
   return flights;
+
 }
 
-
-/* ==================================================
-   DEPARTURES
-
-   MBJ COLUMN ORDER:
-
-   0 Airline / Flight
-   1 To
-   2 Check-In Counters
-   3 Gate
-   4 Time
-   5 Status
-   ================================================== */
+/* PARSE DEPARTURES */
 
 function parseDepartures(html) {
 
@@ -356,95 +308,44 @@ function parseDepartures(html) {
 
     if (!tdMatches) continue;
 
-    const cells =
-      tdMatches.map(clean);
+    const cells = tdMatches.map(clean);
 
     if (cells.length < 6) continue;
 
-
-    const airlineFlight =
-      cells[0];
-
-    const to =
-      cells[1];
-
-    const checkInCounters =
-      cells[2] || "";
-
-    const gate =
-      cells[3] || "";
-
-
-    /*
-      DEPARTURE TIME
-
-      MBJ can place BOTH the original
-      scheduled time and an updated time
-      inside this cell.
-
-      Example:
-
-      1:00 PM 1:50 PM
-
-      We want:
-
-      scheduledTime = 1:00 PM
-      actualTime    = 1:50 PM
-    */
+    const airlineFlight = cells[0];
+    const to = cells[1];
+    const checkInCounters = cells[2] || "";
+    const gate = cells[3] || "";
 
     const departureTimeMatches =
       cells[4].match(
         /\b\d{1,2}:\d{2}\s*(?:AM|PM)\b/gi
       ) || [];
 
-
     const scheduledTime =
       departureTimeMatches[0] ||
       cells[4] ||
       "";
 
-
-    /*
-      MBJ may also repeat the updated time
-      in the Status column.
-
-      First use a second time from the
-      Time column. If there isn't one,
-      check the Status column.
-    */
-
-    const statusCell =
-      cells[5] || "";
+    const statusCell = cells[5] || "";
 
     const statusTimeMatches =
       statusCell.match(
         /\b\d{1,2}:\d{2}\s*(?:AM|PM)\b/gi
       ) || [];
 
-
     const actualTime =
       departureTimeMatches[1] ||
       statusTimeMatches[0] ||
       "";
 
-
-    /*
-      REAL MBJ STATUS
-    */
-
-    const rawStatusTd =
-      tdMatches[5] || "";
-
     const status =
-      getStatus(rawStatusTd);
+      getStatus(tdMatches[5] || "");
 
-
-    if (!airlineFlight || !to) {
-      continue;
-    }
-
+    if (!airlineFlight || !to) continue;
 
     flights.push({
+
       airlineFlight,
       to,
       checkInCounters,
@@ -452,238 +353,227 @@ function parseDepartures(html) {
       scheduledTime,
       actualTime,
       status
+
     });
+
   }
 
   return flights;
+
 }
 
+/* FETCH AND VALIDATE FLIGHT DATA */
 
-/* ==================================================
-   MAIN
-   ================================================== */
+async function retrieveFlights(url, label, parser) {
+
+  const html = await fetchPage(url, label);
+
+  const flights = parser(html);
+
+  console.log(
+    `${label} flights extracted:`,
+    flights.length
+  );
+
+  if (flights.length === 0) {
+
+    fs.writeFileSync(
+      `mbj-${label}-debug.html`,
+      html
+    );
+
+    throw new Error(
+      `No ${label} flights extracted. Existing flight data preserved.`
+    );
+
+  }
+
+  console.log(`\n${label.toUpperCase()} STATUS RESULTS:`);
+
+  for (const flight of flights) {
+
+    console.log(
+      `${flight.airlineFlight} => ${flight.status || "NO STATUS"}`
+    );
+
+  }
+
+  return flights;
+
+}
+
+/* CREATE OUTPUT */
+
+function createOutput(type, sourceUrl, flights, updated) {
+
+  return {
+
+    airport: "MBJ",
+
+    airportName:
+      "Sangster International Airport",
+
+    location:
+      "Montego Bay, Jamaica",
+
+    type,
+
+    source:
+      "Official MBJ Airport website",
+
+    sourceUrl,
+
+    updated,
+
+    flights
+
+  };
+
+}
+
+/* MAIN UPDATE */
 
 async function main() {
 
+  await checkDNS();
 
-  /* --------------------
-     ARRIVALS
-     -------------------- */
+  let arrivals = null;
+  let departures = null;
 
-  const arrivalsHtml =
-    await fetchPage(
+  const failures = [];
+
+  /*
+    Try arrivals and departures independently.
+    A failure in arrivals will not prevent
+    the departure connection test.
+  */
+
+  try {
+
+    arrivals = await retrieveFlights(
       ARRIVALS_URL,
-      "arrivals"
-    );
-
-
-  const arrivals =
-    parseArrivals(
-      arrivalsHtml
-    );
-
-
-  console.log(
-    "Arrival flights extracted:",
-    arrivals.length
-  );
-
-
-  if (arrivals.length === 0) {
-
-    fs.writeFileSync(
-      "mbj-arrivals-debug.html",
-      arrivalsHtml
-    );
-
-
-    throw new Error(
-      "No MBJ arrivals were extracted. Existing flight data was left untouched."
-    );
-  }
-
-
-  console.log(
-    "\nARRIVAL STATUS RESULTS:"
-  );
-
-
-  for (const flight of arrivals) {
-
-    console.log(
-      `${flight.airlineFlight} => ${flight.status || "NO STATUS"}`
-    );
-  }
-
-
-  /* --------------------
-     DEPARTURES
-     -------------------- */
-
-  const departuresHtml =
-    await fetchPage(
-      DEPARTURES_URL,
-      "departures"
-    );
-
-
-  const departures =
-    parseDepartures(
-      departuresHtml
-    );
-
-
-  console.log(
-    "\nDeparture flights extracted:",
-    departures.length
-  );
-
-
-  if (departures.length === 0) {
-
-    fs.writeFileSync(
-      "mbj-departures-debug.html",
-      departuresHtml
-    );
-
-
-    throw new Error(
-      "No MBJ departures were extracted. Existing departure data was left untouched."
-    );
-  }
-
-
-  console.log(
-    "\nDEPARTURE STATUS RESULTS:"
-  );
-
-
-  for (const flight of departures) {
-
-    console.log(
-      `${flight.airlineFlight} => ${flight.status || "NO STATUS"}`
-    );
-  }
-
-
-  const updated =
-    new Date().toISOString();
-
-
-  /* --------------------
-     WRITE ARRIVALS
-     -------------------- */
-
-  const arrivalsOutput = {
-
-    airport:
-      "MBJ",
-
-    airportName:
-      "Sangster International Airport",
-
-    location:
-      "Montego Bay, Jamaica",
-
-    type:
       "arrivals",
+      parseArrivals
+    );
 
-    source:
-      "Official MBJ Airport website",
+  } catch (error) {
 
-    sourceUrl:
-      ARRIVALS_URL,
+    failures.push("Arrivals");
+    console.error("\nARRIVALS FAILED:");
+    logError(error);
 
-    updated,
+  }
 
-    flights:
-      arrivals
-  };
+  await wait(2000);
 
+  try {
 
-  fs.writeFileSync(
-    "flights.json",
-    JSON.stringify(
-      arrivalsOutput,
-      null,
-      2
-    )
-  );
-
-
-  /* --------------------
-     WRITE DEPARTURES
-     -------------------- */
-
-  const departuresOutput = {
-
-    airport:
-      "MBJ",
-
-    airportName:
-      "Sangster International Airport",
-
-    location:
-      "Montego Bay, Jamaica",
-
-    type:
-      "departures",
-
-    source:
-      "Official MBJ Airport website",
-
-    sourceUrl:
+    departures = await retrieveFlights(
       DEPARTURES_URL,
+      "departures",
+      parseDepartures
+    );
 
-    updated,
+  } catch (error) {
 
-    flights:
-      departures
-  };
+    failures.push("Departures");
+    console.error("\nDEPARTURES FAILED:");
+    logError(error);
 
+  }
 
-  fs.writeFileSync(
-    "departures.json",
-    JSON.stringify(
-      departuresOutput,
-      null,
-      2
-    )
-  );
+  /*
+    Protect existing flight information.
+    Do not replace either JSON file unless
+    both downloads and parsers succeed.
+  */
 
+  if (failures.length > 0) {
 
-  /* --------------------
-     LAST UPDATED
-     -------------------- */
+    console.error(
+      "\nFAILED DATA SOURCES:",
+      failures.join(", ")
+    );
 
-  fs.writeFileSync(
-    "last_updated.txt",
+    console.error(
+      "Existing flights.json preserved."
+    );
+
+    console.error(
+      "Existing departures.json preserved."
+    );
+
+    console.error(
+      "Last successful update timestamp preserved."
+    );
+
+    throw new Error(
+      "MBJ update incomplete. Previous flight information retained."
+    );
+
+  }
+
+  const updated = new Date().toISOString();
+
+  const arrivalsOutput = createOutput(
+    "arrivals",
+    ARRIVALS_URL,
+    arrivals,
     updated
   );
 
-
-  console.log(
-    "\nSUCCESS: MBJ arrivals and departures updated."
+  const departuresOutput = createOutput(
+    "departures",
+    DEPARTURES_URL,
+    departures,
+    updated
   );
+
+  /* Prepare output files before replacing old data */
+
+  fs.writeFileSync(
+    "flights.json.tmp",
+    JSON.stringify(arrivalsOutput, null, 2)
+  );
+
+  fs.writeFileSync(
+    "departures.json.tmp",
+    JSON.stringify(departuresOutput, null, 2)
+  );
+
+  fs.writeFileSync(
+    "last_updated.txt.tmp",
+    updated
+  );
+
+  fs.renameSync(
+    "flights.json.tmp",
+    "flights.json"
+  );
+
+  fs.renameSync(
+    "departures.json.tmp",
+    "departures.json"
+  );
+
+  fs.renameSync(
+    "last_updated.txt.tmp",
+    "last_updated.txt"
+  );
+
+  console.log("\n================================");
+  console.log("MBJ UPDATE SUCCESSFUL");
+  console.log("Arrivals:", arrivals.length);
+  console.log("Departures:", departures.length);
+  console.log("Last updated:", updated);
+  console.log("================================");
+
 }
-
-
-/* ==================================================
-   RUN
-   ================================================== */
 
 main().catch(error => {
 
-  console.error(
-    "MBJ UPDATE FAILED:"
-  );
-
-
-  console.error(
-    error
-  );
-
-
-  process.exit(1);
+  console.error("\nMBJ UPDATE FAILED:");
+  logError(error);
+  process.exitCode = 1;
 
 });
