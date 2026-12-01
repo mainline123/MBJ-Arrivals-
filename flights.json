@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T20:00:29.402Z",
+  "updated": "2026-12-01T20:15:24.423Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -72,19 +72,19 @@
       "status": "Delayed"
     },
     {
-      "airlineFlight": "Jet Blue B61327",
-      "from": "Fort Lauderdale",
-      "baggage": "4",
-      "scheduledTime": "12:17 PM",
-      "actualTime": "12:40 PM",
-      "status": "Delayed"
-    },
-    {
       "airlineFlight": "American Airlines AA1311",
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "12:17 PM",
       "actualTime": "12:27 PM",
+      "status": "Delayed"
+    },
+    {
+      "airlineFlight": "Jet Blue B61327",
+      "from": "Fort Lauderdale",
+      "baggage": "4",
+      "scheduledTime": "12:17 PM",
+      "actualTime": "12:40 PM",
       "status": "Delayed"
     },
     {
@@ -120,20 +120,20 @@
       "status": "Delayed"
     },
     {
-      "airlineFlight": "Air Canada AC1804",
-      "from": "Toronto",
-      "baggage": "5",
-      "scheduledTime": "12:50 PM",
-      "actualTime": "12:43 PM",
-      "status": "Early"
-    },
-    {
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "12:50 PM",
       "actualTime": "12:55 PM",
       "status": "Delayed"
+    },
+    {
+      "airlineFlight": "Air Canada AC1804",
+      "from": "Toronto",
+      "baggage": "",
+      "scheduledTime": "12:50 PM",
+      "actualTime": "12:43 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
@@ -158,14 +158,6 @@
       "scheduledTime": "1:38 PM",
       "actualTime": "1:37 PM",
       "status": "Early"
-    },
-    {
-      "airlineFlight": "United Airlines UA1146",
-      "from": "Chicago",
-      "baggage": "3",
-      "scheduledTime": "1:48 PM",
-      "actualTime": "2:06 PM",
-      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62427",
@@ -202,7 +194,7 @@
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
-      "baggage": "1",
+      "baggage": "7",
       "scheduledTime": "2:25 PM",
       "actualTime": "2:32 PM",
       "status": "Delayed"
