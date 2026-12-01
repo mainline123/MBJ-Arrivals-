@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T17:30:24.956Z",
+  "updated": "2026-12-01T17:45:21.314Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -60,7 +60,7 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "12:03 PM",
-      "actualTime": "12:29 PM",
+      "actualTime": "12:34 PM",
       "status": "Delayed"
     },
     {
@@ -76,7 +76,7 @@
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "12:17 PM",
-      "actualTime": "1:27 PM",
+      "actualTime": "12:27 PM",
       "status": "Delayed"
     },
     {
@@ -84,7 +84,7 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "12:17 PM",
-      "actualTime": "12:34 PM",
+      "actualTime": "12:40 PM",
       "status": "Delayed"
     },
     {
@@ -92,24 +92,24 @@
       "from": "Charlotte",
       "baggage": "3",
       "scheduledTime": "12:23 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2672",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:29 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
       "from": "New York",
       "baggage": "7",
       "scheduledTime": "12:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:34 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -124,8 +124,8 @@
       "from": "Toronto",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:43 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
