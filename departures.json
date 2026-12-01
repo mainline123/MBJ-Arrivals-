@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-01T00:00:26.275Z",
+  "updated": "2026-12-01T00:15:18.611Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -265,8 +265,8 @@
       "checkInCounters": "31 - 40",
       "gate": "5",
       "scheduledTime": "5:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "LP2447",
