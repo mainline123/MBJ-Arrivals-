@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T17:45:21.314Z",
+  "updated": "2026-12-01T18:00:31.731Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -58,9 +58,9 @@
     {
       "airlineFlight": "American Airlines AA1349",
       "from": "New York",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "12:03 PM",
-      "actualTime": "12:34 PM",
+      "actualTime": "12:38 PM",
       "status": "Delayed"
     },
     {
@@ -90,7 +90,7 @@
     {
       "airlineFlight": "American Airlines AA2943",
       "from": "Charlotte",
-      "baggage": "3",
+      "baggage": "2",
       "scheduledTime": "12:23 PM",
       "actualTime": "12:30 PM",
       "status": "Delayed"
@@ -116,8 +116,8 @@
       "from": "Philadelphia",
       "baggage": "1",
       "scheduledTime": "12:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:50 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1804",
@@ -132,16 +132,16 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
       "baggage": "6",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:47 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Frontier Airlines F9125",
