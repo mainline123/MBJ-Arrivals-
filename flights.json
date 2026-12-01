@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T18:45:21.916Z",
+  "updated": "2026-12-01T19:00:29.165Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -72,19 +72,19 @@
       "status": "Delayed"
     },
     {
-      "airlineFlight": "American Airlines AA1311",
-      "from": "Miami",
-      "baggage": "3",
-      "scheduledTime": "12:17 PM",
-      "actualTime": "12:27 PM",
-      "status": "Delayed"
-    },
-    {
       "airlineFlight": "Jet Blue B61327",
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "12:17 PM",
       "actualTime": "12:40 PM",
+      "status": "Delayed"
+    },
+    {
+      "airlineFlight": "American Airlines AA1311",
+      "from": "Miami",
+      "baggage": "3",
+      "scheduledTime": "12:17 PM",
+      "actualTime": "12:27 PM",
       "status": "Delayed"
     },
     {
@@ -144,14 +144,6 @@
       "status": "Early"
     },
     {
-      "airlineFlight": "Frontier Airlines F9125",
-      "from": "Atlanta",
-      "baggage": "2",
-      "scheduledTime": "12:56 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
       "airlineFlight": "West Jet WS2566",
       "from": "Toronto",
       "baggage": "5",
@@ -161,7 +153,7 @@
     },
     {
       "airlineFlight": "Jet Blue B6779",
-      "from": "Fort Lauderdale",
+      "from": "New York",
       "baggage": "2",
       "scheduledTime": "1:38 PM",
       "actualTime": "1:37 PM",
@@ -188,8 +180,8 @@
       "from": "Montreal",
       "baggage": "5",
       "scheduledTime": "2:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:44 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
@@ -244,8 +236,8 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:40 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA3228",
