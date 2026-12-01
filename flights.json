@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T19:15:21.860Z",
+  "updated": "2026-12-01T19:30:25.886Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -172,7 +172,7 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:07 PM",
+      "actualTime": "2:18 PM",
       "status": "Delayed"
     },
     {
@@ -186,7 +186,7 @@
     {
       "airlineFlight": "Delta Airlines DL1801",
       "from": "Atlanta",
-      "baggage": "3",
+      "baggage": "5",
       "scheduledTime": "2:03 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -194,10 +194,10 @@
     {
       "airlineFlight": "United Airlines UA1462",
       "from": "Newark",
-      "baggage": "7",
+      "baggage": "3",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:17 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
@@ -220,8 +220,8 @@
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "2:32 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:26 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA3908",
