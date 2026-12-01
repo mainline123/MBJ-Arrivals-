@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-01T00:15:18.611Z",
+  "updated": "2026-12-01T00:30:20.915Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -310,8 +310,8 @@
       "checkInCounters": "31 - 40",
       "gate": "8",
       "scheduledTime": "6:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:42 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD748",
@@ -328,8 +328,8 @@
       "checkInCounters": "107 - 114",
       "gate": "4",
       "scheduledTime": "7:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:25 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Virgin Atlantic VS166",
