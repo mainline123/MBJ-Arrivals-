@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T17:15:22.640Z",
+  "updated": "2026-12-01T17:30:24.956Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -68,24 +68,24 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:13 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:19 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1311",
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:27 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61327",
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:34 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2943",
