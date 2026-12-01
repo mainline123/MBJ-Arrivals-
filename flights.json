@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-01T18:15:21.773Z",
+  "updated": "2026-12-01T18:30:25.128Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -122,7 +122,7 @@
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "1",
+      "baggage": "5",
       "scheduledTime": "12:50 PM",
       "actualTime": "12:43 PM",
       "status": "Early"
