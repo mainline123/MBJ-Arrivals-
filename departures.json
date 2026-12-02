@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-02T15:15:21.369Z",
+  "updated": "2026-12-02T15:30:27.680Z",
   "flights": [
     {
       "airlineFlight": "United Airlines UA3902",
@@ -220,8 +220,8 @@
       "checkInCounters": "23 - 30",
       "gate": "6",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
