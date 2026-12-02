@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-02T17:30:25.239Z",
+  "updated": "2026-12-02T17:45:21.048Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -74,7 +74,7 @@
     {
       "airlineFlight": "American Airlines AA1311",
       "from": "Miami",
-      "baggage": "4",
+      "baggage": "3",
       "scheduledTime": "12:24 PM",
       "actualTime": "12:13 PM",
       "status": "Early"
@@ -108,7 +108,7 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "12:50 PM",
-      "actualTime": "12:29 PM",
+      "actualTime": "12:34 PM",
       "status": "Early"
     },
     {
@@ -132,7 +132,7 @@
       "from": "Philadelphia",
       "baggage": "4",
       "scheduledTime": "1:06 PM",
-      "actualTime": "12:27 PM",
+      "actualTime": "12:39 PM",
       "status": "Early"
     },
     {
