@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-02T16:00:29.366Z",
+  "updated": "2026-12-02T16:15:21.823Z",
   "flights": [
     {
       "airlineFlight": "United Airlines UA3902",
