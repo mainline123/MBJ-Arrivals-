@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-02T20:15:23.763Z",
+  "updated": "2026-12-02T20:30:27.477Z",
   "flights": [
     {
       "airlineFlight": "United Airlines UA3902",
@@ -229,8 +229,8 @@
       "checkInCounters": "65 - 78",
       "gate": "13",
       "scheduledTime": "3:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:18 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN905",
@@ -238,8 +238,8 @@
       "checkInCounters": "115 - 126",
       "gate": "4",
       "scheduledTime": "3:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:23 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1800",
