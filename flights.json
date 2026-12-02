@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-02T21:15:19.990Z",
+  "updated": "2026-12-02T21:30:24.920Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -252,13 +252,13 @@
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "3:40 PM",
-      "status": "Early"
+      "actualTime": "4:21 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "4:52 PM",
       "actualTime": "4:35 PM",
       "status": "Early"
@@ -266,7 +266,7 @@
     {
       "airlineFlight": "Delta Airlines DL1949",
       "from": "Atlanta",
-      "baggage": "2",
+      "baggage": "1",
       "scheduledTime": "4:57 PM",
       "actualTime": "4:46 PM",
       "status": "Early"
