@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-02T16:45:22.676Z",
+  "updated": "2026-12-02T17:00:33.498Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -36,7 +36,7 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "12:00 PM",
-      "actualTime": "11:49 AM",
+      "actualTime": "11:50 AM",
       "status": "Early"
     },
     {
@@ -52,7 +52,7 @@
       "from": "Newark",
       "baggage": "3",
       "scheduledTime": "12:13 PM",
-      "actualTime": "11:48 AM",
+      "actualTime": "11:54 AM",
       "status": "Early"
     },
     {
@@ -100,7 +100,7 @@
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "12:27 PM",
-      "actualTime": "11:55 AM",
+      "actualTime": "11:52 AM",
       "status": "Early"
     },
     {
