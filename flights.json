@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-02T17:45:21.048Z",
+  "updated": "2026-12-02T18:00:30.594Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -106,7 +106,7 @@
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "2",
+      "baggage": "6",
       "scheduledTime": "12:50 PM",
       "actualTime": "12:34 PM",
       "status": "Early"
@@ -116,16 +116,16 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:47 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:50 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2939",
