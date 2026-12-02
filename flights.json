@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-02T17:15:20.085Z",
+  "updated": "2026-12-02T17:30:25.239Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -42,7 +42,7 @@
     {
       "airlineFlight": "Air Transat TS484",
       "from": "Montreal",
-      "baggage": "2",
+      "baggage": "4",
       "scheduledTime": "12:05 PM",
       "actualTime": "12:00 PM",
       "status": "Early"
@@ -58,7 +58,7 @@
     {
       "airlineFlight": "American Airlines AA1349",
       "from": "New York",
-      "baggage": "4",
+      "baggage": "5",
       "scheduledTime": "12:16 PM",
       "actualTime": "12:05 PM",
       "status": "Early"
@@ -68,8 +68,8 @@
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1311",
@@ -84,8 +84,8 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:02 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2943",
