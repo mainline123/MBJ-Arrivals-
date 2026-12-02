@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-02T17:00:33.498Z",
+  "updated": "2026-12-02T17:15:20.085Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -34,7 +34,7 @@
     {
       "airlineFlight": "Southwest Airlines WN906",
       "from": "Baltimore",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "12:00 PM",
       "actualTime": "11:50 AM",
       "status": "Early"
@@ -44,13 +44,13 @@
       "from": "Montreal",
       "baggage": "2",
       "scheduledTime": "12:05 PM",
-      "actualTime": "11:55 AM",
+      "actualTime": "12:00 PM",
       "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA2126",
       "from": "Newark",
-      "baggage": "3",
+      "baggage": "1",
       "scheduledTime": "12:13 PM",
       "actualTime": "11:54 AM",
       "status": "Early"
@@ -60,7 +60,7 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "12:16 PM",
-      "actualTime": "11:57 AM",
+      "actualTime": "12:05 PM",
       "status": "Early"
     },
     {
@@ -76,8 +76,8 @@
       "from": "Miami",
       "baggage": "4",
       "scheduledTime": "12:24 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:13 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2672",
@@ -92,7 +92,7 @@
       "from": "Charlotte",
       "baggage": "7",
       "scheduledTime": "12:26 PM",
-      "actualTime": "12:14 PM",
+      "actualTime": "12:10 PM",
       "status": "Early"
     },
     {
