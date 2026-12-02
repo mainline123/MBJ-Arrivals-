@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-02T15:00:29.133Z",
+  "updated": "2026-12-02T15:15:21.369Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -18,7 +18,7 @@
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "10:15 AM",
       "actualTime": "9:59 AM",
       "status": "Early"
@@ -28,8 +28,8 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:09 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
