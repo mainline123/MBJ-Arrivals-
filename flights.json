@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T16:45:21.305Z",
+  "updated": "2026-12-03T17:00:32.021Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -68,7 +68,7 @@
       "from": "New York",
       "baggage": "1",
       "scheduledTime": "12:16 PM",
-      "actualTime": "11:46 AM",
+      "actualTime": "11:52 AM",
       "status": "Early"
     },
     {
@@ -116,8 +116,8 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "12:50 PM",
-      "actualTime": "12:43 PM",
-      "status": "Early"
+      "actualTime": "1:28 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1804",
