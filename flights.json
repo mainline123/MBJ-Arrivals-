@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T12:00:28.525Z",
+  "updated": "2026-12-03T12:15:20.974Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -188,8 +188,8 @@
       "from": "Newark",
       "baggage": "3",
       "scheduledTime": "2:14 PM",
-      "actualTime": "5:07 PM",
-      "status": "Delayed"
+      "actualTime": "",
+      "status": "On-Time"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
