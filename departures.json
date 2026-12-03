@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-03T20:30:23.012Z",
+  "updated": "2026-12-03T20:45:19.897Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -281,7 +281,7 @@
       "airlineFlight": "BY37",
       "to": "London",
       "checkInCounters": "55 - 64",
-      "gate": "17",
+      "gate": "19",
       "scheduledTime": "5:15 PM",
       "actualTime": "7:27 PM",
       "status": "Delayed"
@@ -317,7 +317,7 @@
       "airlineFlight": "Delta Airlines DL1987",
       "to": "Atlanta",
       "checkInCounters": "87 - 98",
-      "gate": "19",
+      "gate": "16",
       "scheduledTime": "6:12 PM",
       "actualTime": "",
       "status": "On-Time"
