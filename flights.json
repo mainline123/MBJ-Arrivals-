@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T17:00:32.021Z",
+  "updated": "2026-12-03T17:15:19.900Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -44,7 +44,7 @@
       "from": "Baltimore",
       "baggage": "3",
       "scheduledTime": "12:00 PM",
-      "actualTime": "11:51 AM",
+      "actualTime": "11:53 AM",
       "status": "Early"
     },
     {
@@ -52,7 +52,7 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "12:12 PM",
-      "actualTime": "12:00 PM",
+      "actualTime": "12:01 PM",
       "status": "Early"
     },
     {
@@ -60,7 +60,7 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:13 PM",
-      "actualTime": "12:07 PM",
+      "actualTime": "12:09 PM",
       "status": "Early"
     },
     {
@@ -84,7 +84,7 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "12:24 PM",
-      "actualTime": "12:08 PM",
+      "actualTime": "12:14 PM",
       "status": "Early"
     },
     {
@@ -92,7 +92,7 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "12:25 PM",
-      "actualTime": "11:53 AM",
+      "actualTime": "11:56 AM",
       "status": "Early"
     },
     {
@@ -100,7 +100,7 @@
       "from": "Charlotte",
       "baggage": "4",
       "scheduledTime": "12:26 PM",
-      "actualTime": "12:01 PM",
+      "actualTime": "12:06 PM",
       "status": "Early"
     },
     {
@@ -108,7 +108,7 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "12:27 PM",
-      "actualTime": "12:07 PM",
+      "actualTime": "12:03 PM",
       "status": "Early"
     },
     {
