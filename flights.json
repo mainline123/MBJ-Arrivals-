@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T17:30:35.395Z",
+  "updated": "2026-12-03T17:45:22.055Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -132,7 +132,7 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "12:54 PM",
-      "actualTime": "12:37 PM",
+      "actualTime": "12:35 PM",
       "status": "Early"
     },
     {
@@ -140,7 +140,7 @@
       "from": "Philadelphia",
       "baggage": "1",
       "scheduledTime": "1:06 PM",
-      "actualTime": "12:42 PM",
+      "actualTime": "12:47 PM",
       "status": "Early"
     },
     {
