@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T18:45:25.001Z",
+  "updated": "2026-12-03T19:00:27.594Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -180,7 +180,7 @@
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:41 PM",
+      "actualTime": "3:14 PM",
       "status": "Delayed"
     },
     {
@@ -196,8 +196,8 @@
       "from": "Newark",
       "baggage": "3",
       "scheduledTime": "2:14 PM",
-      "actualTime": "1:56 PM",
-      "status": "Early"
+      "actualTime": "2:33 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
