@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T19:15:21.446Z",
+  "updated": "2026-12-03T19:30:29.528Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -172,8 +172,8 @@
       "from": "Chicago",
       "baggage": "1",
       "scheduledTime": "1:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:33 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62427",
@@ -204,15 +204,15 @@
       "from": "Baltimore",
       "baggage": "4",
       "scheduledTime": "2:25 PM",
-      "actualTime": "2:09 PM",
-      "status": "Early"
+      "actualTime": "2:27 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
       "baggage": "5",
       "scheduledTime": "2:27 PM",
-      "actualTime": "2:19 PM",
+      "actualTime": "2:21 PM",
       "status": "Early"
     },
     {
@@ -220,7 +220,7 @@
       "from": "Halifax",
       "baggage": "7",
       "scheduledTime": "2:30 PM",
-      "actualTime": "2:22 PM",
+      "actualTime": "2:16 PM",
       "status": "Early"
     },
     {
