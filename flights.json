@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T23:30:25.463Z",
+  "updated": "2026-12-03T23:45:20.190Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -300,7 +300,7 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "6:23 PM",
+      "actualTime": "6:39 PM",
       "status": "Early"
     },
     {
