@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T18:15:21.155Z",
+  "updated": "2026-12-03T18:30:24.897Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -76,7 +76,7 @@
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "12:17 PM",
-      "actualTime": "1:27 PM",
+      "actualTime": "2:40 PM",
       "status": "Delayed"
     },
     {
@@ -212,8 +212,8 @@
       "from": "Charlotte",
       "baggage": "5",
       "scheduledTime": "2:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:19 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1478",
@@ -228,8 +228,8 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:26 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA3228",
