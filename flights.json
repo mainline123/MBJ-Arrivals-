@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T14:45:20.267Z",
+  "updated": "2026-12-03T15:00:35.296Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -20,8 +20,8 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "10:15 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:57 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Copa Airlines CM146",
@@ -252,8 +252,8 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "3:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:27 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6621",
