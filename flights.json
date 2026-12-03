@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-03T16:30:26.932Z",
+  "updated": "2026-12-03T16:45:21.305Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -36,7 +36,7 @@
       "from": "Medellin",
       "baggage": "5",
       "scheduledTime": "11:46 AM",
-      "actualTime": "11:26 AM",
+      "actualTime": "11:31 AM",
       "status": "Early"
     },
     {
