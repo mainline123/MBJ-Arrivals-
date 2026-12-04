@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T15:15:18.682Z",
+  "updated": "2026-12-04T15:30:33.569Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -256,26 +256,10 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "PD745",
-      "from": "London",
-      "baggage": "",
-      "scheduledTime": "7:01 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
       "airlineFlight": "West Jet WS2568",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "West Jet WS2814",
-      "from": "Toronto",
-      "baggage": "",
-      "scheduledTime": "7:50 PM",
       "actualTime": "",
       "status": "On-Time"
     }
