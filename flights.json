@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T15:30:33.569Z",
+  "updated": "2026-12-04T15:45:20.738Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -28,8 +28,8 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "10:30 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:33 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Copa Airlines CM146",
