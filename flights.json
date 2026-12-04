@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T17:15:20.777Z",
+  "updated": "2026-12-04T17:30:25.001Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -76,15 +76,15 @@
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "12:24 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:25 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2943",
       "from": "Charlotte",
       "baggage": "5",
       "scheduledTime": "12:26 PM",
-      "actualTime": "12:07 PM",
+      "actualTime": "12:10 PM",
       "status": "Early"
     },
     {
@@ -92,7 +92,7 @@
       "from": "New York",
       "baggage": "7",
       "scheduledTime": "12:27 PM",
-      "actualTime": "12:09 PM",
+      "actualTime": "12:15 PM",
       "status": "Early"
     },
     {
@@ -220,8 +220,8 @@
       "from": "Chicago",
       "baggage": "2",
       "scheduledTime": "2:53 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:39 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6621",
