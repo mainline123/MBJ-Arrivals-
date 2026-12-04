@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T15:00:27.984Z",
+  "updated": "2026-12-04T15:15:18.682Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -20,7 +20,7 @@
       "from": "Miami",
       "baggage": "5",
       "scheduledTime": "10:15 AM",
-      "actualTime": "9:54 AM",
+      "actualTime": "9:58 AM",
       "status": "Early"
     },
     {
