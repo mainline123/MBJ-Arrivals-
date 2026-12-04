@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T02:15:19.557Z",
+  "updated": "2026-12-04T02:45:20.474Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -308,8 +308,8 @@
       "from": "Zurich",
       "baggage": "6",
       "scheduledTime": "9:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:32 PM",
+      "status": "Delayed"
     }
   ]
 }
