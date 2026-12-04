@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T17:30:25.001Z",
+  "updated": "2026-12-04T17:45:18.837Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -100,7 +100,7 @@
       "from": "Ottawa",
       "baggage": "4",
       "scheduledTime": "12:35 PM",
-      "actualTime": "12:24 PM",
+      "actualTime": "12:32 PM",
       "status": "Early"
     },
     {
@@ -116,7 +116,7 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "12:50 PM",
-      "actualTime": "12:31 PM",
+      "actualTime": "12:34 PM",
       "status": "Early"
     },
     {
@@ -132,7 +132,7 @@
       "from": "Philadelphia",
       "baggage": "3",
       "scheduledTime": "1:06 PM",
-      "actualTime": "12:35 PM",
+      "actualTime": "12:39 PM",
       "status": "Early"
     },
     {
