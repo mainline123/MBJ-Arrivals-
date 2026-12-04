@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-04T17:00:29.241Z",
+  "updated": "2026-12-04T17:15:20.777Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -220,8 +220,8 @@
       "checkInCounters": "87 - 98",
       "gate": "5",
       "scheduledTime": "3:28 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:52 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN293",
