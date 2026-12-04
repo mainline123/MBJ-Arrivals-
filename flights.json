@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T14:45:20.918Z",
+  "updated": "2026-12-04T15:00:27.984Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -36,8 +36,8 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:05 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
@@ -46,14 +46,6 @@
       "scheduledTime": "12:00 PM",
       "actualTime": "11:39 AM",
       "status": "Early"
-    },
-    {
-      "airlineFlight": "Air Transat TS484",
-      "from": "Montreal",
-      "baggage": "2",
-      "scheduledTime": "12:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
     },
     {
       "airlineFlight": "United Airlines UA2126",
@@ -108,8 +100,8 @@
       "from": "Ottawa",
       "baggage": "4",
       "scheduledTime": "12:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:24 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
@@ -124,8 +116,8 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:31 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
@@ -140,16 +132,16 @@
       "from": "Philadelphia",
       "baggage": "3",
       "scheduledTime": "1:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:35 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1834",
       "from": "Montreal",
       "baggage": "4",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:54 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6779",
