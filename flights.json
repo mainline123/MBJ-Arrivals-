@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T19:15:22.216Z",
+  "updated": "2026-12-04T19:30:28.458Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -196,16 +196,16 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "2:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:27 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "2:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:23 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
