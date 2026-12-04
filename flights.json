@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-04T20:45:18.825Z",
+  "updated": "2026-12-04T21:00:29.196Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -236,8 +236,8 @@
       "from": "Orlando",
       "baggage": "4",
       "scheduledTime": "4:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:58 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6479",
