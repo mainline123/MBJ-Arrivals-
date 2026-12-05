@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-05T16:45:19.325Z",
+  "updated": "2026-12-05T17:00:25.904Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -296,6 +296,15 @@
       "status": "On-Time"
     },
     {
+      "airlineFlight": "BY855",
+      "to": "Birmingham",
+      "checkInCounters": "99 - 106",
+      "gate": "13",
+      "scheduledTime": "4:45 PM",
+      "actualTime": "5:45 PM",
+      "status": "Delayed"
+    },
+    {
       "airlineFlight": "Jet Blue B61194",
       "to": "Boston",
       "checkInCounters": "31 - 40",
@@ -321,15 +330,6 @@
       "scheduledTime": "5:03 PM",
       "actualTime": "",
       "status": "On-Time"
-    },
-    {
-      "airlineFlight": "BY855",
-      "to": "Birmingham",
-      "checkInCounters": "99 - 106",
-      "gate": "13",
-      "scheduledTime": "5:15 PM",
-      "actualTime": "6:15 PM",
-      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6326",
