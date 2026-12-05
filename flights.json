@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T18:00:25.403Z",
+  "updated": "2026-12-05T18:15:23.168Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -76,7 +76,7 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "12:27 PM",
-      "actualTime": "1:00 PM",
+      "actualTime": "1:05 PM",
       "status": "Delayed"
     },
     {
@@ -116,7 +116,7 @@
       "from": "Houston",
       "baggage": "2",
       "scheduledTime": "1:15 PM",
-      "actualTime": "1:00 PM",
+      "actualTime": "1:02 PM",
       "status": "Early"
     },
     {
@@ -132,7 +132,7 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "1:30 PM",
-      "actualTime": "1:09 PM",
+      "actualTime": "1:12 PM",
       "status": "Early"
     },
     {
