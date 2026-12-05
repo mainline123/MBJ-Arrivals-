@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T19:45:18.561Z",
+  "updated": "2026-12-05T20:00:25.609Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -148,7 +148,7 @@
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "1:38 PM",
-      "actualTime": "1:55 PM",
+      "actualTime": "2:00 PM",
       "status": "Delayed"
     },
     {
@@ -226,7 +226,7 @@
     {
       "airlineFlight": "Wingo P57482",
       "from": "Medellin",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "2:36 PM",
       "actualTime": "2:31 PM",
       "status": "Early"
@@ -292,8 +292,8 @@
       "from": "Montreal",
       "baggage": "3",
       "scheduledTime": "4:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:13 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6621",
