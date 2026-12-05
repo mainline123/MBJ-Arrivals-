@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T19:30:22.640Z",
+  "updated": "2026-12-05T19:45:18.561Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -140,7 +140,7 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "1:35 PM",
-      "actualTime": "2:23 PM",
+      "actualTime": "2:29 PM",
       "status": "Delayed"
     },
     {
@@ -220,7 +220,7 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "2:30 PM",
-      "actualTime": "2:12 PM",
+      "actualTime": "2:13 PM",
       "status": "Early"
     },
     {
@@ -228,7 +228,7 @@
       "from": "Medellin",
       "baggage": "1",
       "scheduledTime": "2:36 PM",
-      "actualTime": "2:18 PM",
+      "actualTime": "2:31 PM",
       "status": "Early"
     },
     {
@@ -236,8 +236,8 @@
       "from": "Houston",
       "baggage": "7",
       "scheduledTime": "2:39 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:33 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "BY854",
@@ -252,7 +252,7 @@
       "from": "Chicago",
       "baggage": "2",
       "scheduledTime": "2:53 PM",
-      "actualTime": "2:24 PM",
+      "actualTime": "2:40 PM",
       "status": "Early"
     },
     {
@@ -260,7 +260,7 @@
       "from": "Minneapolis",
       "baggage": "4",
       "scheduledTime": "3:05 PM",
-      "actualTime": "2:38 PM",
+      "actualTime": "3:00 PM",
       "status": "Early"
     },
     {
