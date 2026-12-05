@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T17:45:17.166Z",
+  "updated": "2026-12-05T18:00:25.403Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -100,16 +100,16 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:58 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:56 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN1115",
@@ -284,8 +284,8 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "3:46 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2914",
