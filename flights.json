@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T21:45:20.754Z",
+  "updated": "2026-12-05T22:00:28.759Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -324,7 +324,7 @@
       "from": "Lima",
       "baggage": "1",
       "scheduledTime": "4:45 PM",
-      "actualTime": "4:55 PM",
+      "actualTime": "4:57 PM",
       "status": "Delayed"
     },
     {
@@ -340,15 +340,15 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:59 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "5:05 PM",
-      "actualTime": "4:51 PM",
+      "actualTime": "4:55 PM",
       "status": "Early"
     },
     {
