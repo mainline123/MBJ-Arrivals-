@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T22:00:28.759Z",
+  "updated": "2026-12-05T22:15:17.668Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -332,7 +332,7 @@
       "from": "Denver",
       "baggage": "7",
       "scheduledTime": "4:50 PM",
-      "actualTime": "5:07 PM",
+      "actualTime": "5:10 PM",
       "status": "Delayed"
     },
     {
@@ -356,24 +356,24 @@
       "from": "Dallas",
       "baggage": "4",
       "scheduledTime": "5:07 PM",
-      "actualTime": "4:47 PM",
-      "status": "Early"
+      "actualTime": "",
+      "status": "On-Time"
     },
     {
       "airlineFlight": "Air Canada AC1806",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:11 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2226",
       "from": "Calgary",
       "baggage": "6",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:05 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Transat TS486",
