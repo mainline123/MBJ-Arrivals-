@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-05T19:00:24.946Z",
+  "updated": "2026-12-05T19:03:42.461Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -49,8 +49,8 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:49 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2558",
@@ -112,8 +112,8 @@
       "checkInCounters": "23 - 30",
       "gate": "4",
       "scheduledTime": "2:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:57 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN1116",
