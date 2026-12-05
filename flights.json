@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T21:15:18.704Z",
+  "updated": "2026-12-05T21:30:21.753Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -242,7 +242,7 @@
     {
       "airlineFlight": "BY854",
       "from": "Birmingham",
-      "baggage": "6",
+      "baggage": "7",
       "scheduledTime": "2:40 PM",
       "actualTime": "3:54 PM",
       "status": "Delayed"
