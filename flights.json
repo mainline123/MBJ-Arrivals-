@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T18:30:21.225Z",
+  "updated": "2026-12-05T18:45:17.411Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -164,7 +164,7 @@
       "from": "Charlotte",
       "baggage": "3",
       "scheduledTime": "1:47 PM",
-      "actualTime": "1:36 PM",
+      "actualTime": "1:38 PM",
       "status": "Early"
     },
     {
@@ -172,7 +172,7 @@
       "from": "Chicago",
       "baggage": "6",
       "scheduledTime": "1:48 PM",
-      "actualTime": "1:28 PM",
+      "actualTime": "1:37 PM",
       "status": "Early"
     },
     {
@@ -186,9 +186,9 @@
     {
       "airlineFlight": "West Jet WS2672",
       "from": "Toronto",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "1:55 PM",
-      "actualTime": "1:24 PM",
+      "actualTime": "1:29 PM",
       "status": "Early"
     },
     {
@@ -196,8 +196,8 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "2:03 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:41 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
