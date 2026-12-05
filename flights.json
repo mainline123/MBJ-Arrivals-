@@ -5,22 +5,22 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T15:00:26.942Z",
+  "updated": "2026-12-05T15:15:20.356Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "9:35 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:01 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
       "baggage": "4",
       "scheduledTime": "10:15 AM",
-      "actualTime": "10:00 AM",
+      "actualTime": "10:02 AM",
       "status": "Early"
     },
     {
@@ -76,24 +76,24 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "12:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:52 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA2126",
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:27 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:22 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
@@ -132,8 +132,8 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "1:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:09 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
