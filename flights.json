@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T21:00:28.894Z",
+  "updated": "2026-12-05T21:15:18.704Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -300,15 +300,15 @@
       "from": "Orlando",
       "baggage": "4",
       "scheduledTime": "4:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:03 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1519",
       "from": "Washington",
       "baggage": "5",
       "scheduledTime": "4:19 PM",
-      "actualTime": "4:02 PM",
+      "actualTime": "4:07 PM",
       "status": "Early"
     },
     {
