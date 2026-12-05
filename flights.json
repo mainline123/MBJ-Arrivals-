@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T15:30:21.949Z",
+  "updated": "2026-12-05T15:45:23.558Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -44,8 +44,8 @@
       "from": "Fort Lauderdale",
       "baggage": "1",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:55 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1311",
@@ -76,7 +76,7 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "12:27 PM",
-      "actualTime": "12:52 PM",
+      "actualTime": "1:00 PM",
       "status": "Delayed"
     },
     {
@@ -148,8 +148,8 @@
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "1:38 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2896",
@@ -188,8 +188,8 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:24 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
