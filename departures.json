@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-05T20:30:22.588Z",
+  "updated": "2026-12-05T20:45:19.098Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -148,8 +148,8 @@
       "checkInCounters": "99 - 106",
       "gate": "8",
       "scheduledTime": "2:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:29 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2227",
@@ -166,8 +166,8 @@
       "checkInCounters": "43 - 54",
       "gate": "7",
       "scheduledTime": "2:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:42 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62126",
@@ -229,8 +229,8 @@
       "checkInCounters": "23 - 30",
       "gate": "4",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Wingo P57483",
@@ -238,8 +238,8 @@
       "checkInCounters": "107 - 114",
       "gate": "19",
       "scheduledTime": "3:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1800",
@@ -265,8 +265,8 @@
       "checkInCounters": "23 - 30",
       "gate": "9",
       "scheduledTime": "3:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:42 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA975",

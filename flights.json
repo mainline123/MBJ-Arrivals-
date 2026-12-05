@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T20:30:22.588Z",
+  "updated": "2026-12-05T20:45:19.098Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -212,8 +212,8 @@
       "from": "Newark",
       "baggage": "7",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:15 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
@@ -276,8 +276,8 @@
       "from": "Boston",
       "baggage": "1",
       "scheduledTime": "3:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:35 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -290,7 +290,7 @@
     {
       "airlineFlight": "West Jet WS2914",
       "from": "Montreal",
-      "baggage": "3",
+      "baggage": "4",
       "scheduledTime": "4:00 PM",
       "actualTime": "3:22 PM",
       "status": "Early"
@@ -316,7 +316,7 @@
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "3:33 PM",
+      "actualTime": "4:00 PM",
       "status": "Early"
     },
     {
