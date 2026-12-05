@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T20:00:25.609Z",
+  "updated": "2026-12-05T20:15:20.692Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -260,7 +260,7 @@
       "from": "Minneapolis",
       "baggage": "4",
       "scheduledTime": "3:05 PM",
-      "actualTime": "3:00 PM",
+      "actualTime": "2:54 PM",
       "status": "Early"
     },
     {
@@ -268,23 +268,23 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "3:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:01 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61193",
       "from": "Boston",
       "baggage": "1",
       "scheduledTime": "3:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:21 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1349",
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "3:46 PM",
-      "actualTime": "6:11 PM",
+      "actualTime": "6:33 PM",
       "status": "Delayed"
     },
     {
@@ -308,32 +308,32 @@
       "from": "Washington",
       "baggage": "5",
       "scheduledTime": "4:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:02 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Condor DE2162",
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:33 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "LP2446",
       "from": "Lima",
       "baggage": "1",
       "scheduledTime": "4:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1682",
       "from": "Denver",
       "baggage": "7",
       "scheduledTime": "4:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:07 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
@@ -348,7 +348,7 @@
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "5:05 PM",
-      "actualTime": "4:20 PM",
+      "actualTime": "4:51 PM",
       "status": "Early"
     },
     {
@@ -356,8 +356,8 @@
       "from": "Dallas",
       "baggage": "4",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:47 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",
@@ -380,8 +380,8 @@
       "from": "Montreal",
       "baggage": "2",
       "scheduledTime": "6:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:38 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
