@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-05T20:15:20.692Z",
+  "updated": "2026-12-05T20:30:22.588Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -256,8 +256,8 @@
       "checkInCounters": "115 - 126",
       "gate": "1",
       "scheduledTime": "3:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:22 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA223",
@@ -317,7 +317,7 @@
       "airlineFlight": "West Jet WS9461",
       "to": "Quebec",
       "checkInCounters": "43 - 54",
-      "gate": "7",
+      "gate": "12",
       "scheduledTime": "5:00 PM",
       "actualTime": "",
       "status": "On-Time"
