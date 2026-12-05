@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T18:15:23.168Z",
+  "updated": "2026-12-05T18:30:21.225Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -74,7 +74,7 @@
     {
       "airlineFlight": "Delta Airlines DL1955",
       "from": "New York",
-      "baggage": "4",
+      "baggage": "5",
       "scheduledTime": "12:27 PM",
       "actualTime": "1:05 PM",
       "status": "Delayed"
@@ -124,13 +124,13 @@
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "1:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:14 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "F82648",
       "from": "Toronto",
-      "baggage": "3",
+      "baggage": "4",
       "scheduledTime": "1:30 PM",
       "actualTime": "1:12 PM",
       "status": "Early"
@@ -180,8 +180,8 @@
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:48 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2672",
@@ -220,16 +220,16 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "2:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:12 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Wingo P57482",
       "from": "Medellin",
       "baggage": "1",
       "scheduledTime": "2:36 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:18 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1163",
@@ -348,8 +348,8 @@
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "5:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:20 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2677",
@@ -388,8 +388,8 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:38 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2568",
