@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-05T00:30:22.186Z",
+  "updated": "2026-12-05T00:45:19.305Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -283,14 +283,14 @@
       "checkInCounters": "87 - 98",
       "gate": "9",
       "scheduledTime": "6:12 PM",
-      "actualTime": "7:24 PM",
+      "actualTime": "7:19 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6580",
       "to": "New York",
       "checkInCounters": "31 - 40",
-      "gate": "7",
+      "gate": "9",
       "scheduledTime": "6:13 PM",
       "actualTime": "10:26 PM",
       "status": "Delayed"
