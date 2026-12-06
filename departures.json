@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-06T19:30:27.869Z",
+  "updated": "2026-12-06T19:45:24.779Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -265,8 +265,8 @@
       "checkInCounters": "23 - 30",
       "gate": "9",
       "scheduledTime": "3:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA975",
@@ -308,7 +308,7 @@
       "airlineFlight": "Jet Blue B6326",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
-      "gate": "10",
+      "gate": "12",
       "scheduledTime": "5:20 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -335,7 +335,7 @@
       "airlineFlight": "American Airlines AA1285",
       "to": "Miami",
       "checkInCounters": "65 - 78",
-      "gate": "12",
+      "gate": "10",
       "scheduledTime": "6:12 PM",
       "actualTime": "",
       "status": "On-Time"

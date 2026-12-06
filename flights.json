@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T19:30:27.869Z",
+  "updated": "2026-12-06T19:45:24.779Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
-      "baggage": "1",
+      "baggage": "3",
       "scheduledTime": "2:25 PM",
       "actualTime": "2:23 PM",
       "status": "Early"
@@ -220,8 +220,8 @@
       "from": "Houston",
       "baggage": "3",
       "scheduledTime": "2:39 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC2110",
