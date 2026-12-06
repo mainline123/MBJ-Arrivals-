@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-06T15:30:22.885Z",
+  "updated": "2026-12-06T15:45:19.718Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -13,8 +13,8 @@
       "checkInCounters": "31 - 40",
       "gate": "9",
       "scheduledTime": "10:40 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:38 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1651",
