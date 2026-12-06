@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T21:30:27.260Z",
+  "updated": "2026-12-06T21:45:20.320Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -276,16 +276,16 @@
       "from": "Edmonton",
       "baggage": "4",
       "scheduledTime": "4:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:32 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "LP2446",
       "from": "Lima",
       "baggage": "1",
       "scheduledTime": "4:45 PM",
-      "actualTime": "4:39 PM",
-      "status": "Early"
+      "actualTime": "5:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
