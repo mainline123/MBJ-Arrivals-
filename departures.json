@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-06T19:00:25.656Z",
+  "updated": "2026-12-06T19:15:19.808Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -121,8 +121,8 @@
       "checkInCounters": "87 - 98",
       "gate": "7",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:00 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -130,8 +130,8 @@
       "checkInCounters": "65 - 78",
       "gate": "10",
       "scheduledTime": "2:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:00 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Wingo P57479",
@@ -256,8 +256,8 @@
       "checkInCounters": "115 - 126",
       "gate": "1",
       "scheduledTime": "3:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:46 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA223",

@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T19:00:25.656Z",
+  "updated": "2026-12-06T19:15:19.808Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -130,7 +130,7 @@
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
-      "baggage": "2",
+      "baggage": "1",
       "scheduledTime": "1:17 PM",
       "actualTime": "1:53 PM",
       "status": "Delayed"
@@ -236,8 +236,8 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:46 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "BY114",
