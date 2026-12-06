@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-06T20:15:21.388Z",
+  "updated": "2026-12-06T20:30:24.246Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -211,8 +211,8 @@
       "checkInCounters": "23 - 30",
       "gate": "5",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:17 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN905",
