@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T18:30:28.616Z",
+  "updated": "2026-12-06T18:45:18.623Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -114,7 +114,7 @@
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
-      "baggage": "6",
+      "baggage": "7",
       "scheduledTime": "12:54 PM",
       "actualTime": "1:08 PM",
       "status": "Delayed"
@@ -156,7 +156,7 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "1:45 PM",
-      "actualTime": "1:21 PM",
+      "actualTime": "1:29 PM",
       "status": "Early"
     },
     {
@@ -164,7 +164,7 @@
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "1:45 PM",
-      "actualTime": "1:26 PM",
+      "actualTime": "1:38 PM",
       "status": "Early"
     },
     {
@@ -196,7 +196,7 @@
       "from": "Newark",
       "baggage": "7",
       "scheduledTime": "2:14 PM",
-      "actualTime": "1:39 PM",
+      "actualTime": "1:36 PM",
       "status": "Early"
     },
     {
@@ -212,8 +212,8 @@
       "from": "Charlotte",
       "baggage": "5",
       "scheduledTime": "2:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:56 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1163",
