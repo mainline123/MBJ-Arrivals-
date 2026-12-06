@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T18:15:32.303Z",
+  "updated": "2026-12-06T18:30:28.616Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -138,7 +138,7 @@
     {
       "airlineFlight": "Wingo P57478",
       "from": "Bogota",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "1:18 PM",
       "actualTime": "1:07 PM",
       "status": "Early"
@@ -164,7 +164,7 @@
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "1:45 PM",
-      "actualTime": "1:15 PM",
+      "actualTime": "1:26 PM",
       "status": "Early"
     },
     {
