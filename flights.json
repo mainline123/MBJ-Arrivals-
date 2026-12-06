@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-05T23:45:18.184Z",
+  "updated": "2026-12-06T00:00:25.415Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -284,7 +284,7 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "3:46 PM",
-      "actualTime": "6:33 PM",
+      "actualTime": "6:42 PM",
       "status": "Delayed"
     },
     {
@@ -356,15 +356,15 @@
       "from": "Dallas",
       "baggage": "4",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:55 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "5:20 PM",
-      "actualTime": "4:11 PM",
+      "actualTime": "5:09 PM",
       "status": "Early"
     },
     {
@@ -380,7 +380,7 @@
       "from": "Montreal",
       "baggage": "2",
       "scheduledTime": "6:05 PM",
-      "actualTime": "5:38 PM",
+      "actualTime": "5:41 PM",
       "status": "Early"
     },
     {
@@ -388,7 +388,7 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "5:38 PM",
+      "actualTime": "6:08 PM",
       "status": "Early"
     },
     {
@@ -396,8 +396,8 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:07 PM",
+      "status": "Early"
     }
   ]
 }
