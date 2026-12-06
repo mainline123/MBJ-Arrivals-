@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-06T21:15:19.102Z",
+  "updated": "2026-12-06T21:30:27.260Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -292,8 +292,8 @@
       "checkInCounters": "31 - 40",
       "gate": "6",
       "scheduledTime": "4:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:19 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "BY115",
