@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T18:45:18.623Z",
+  "updated": "2026-12-06T19:00:25.656Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -132,7 +132,7 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "1:17 PM",
-      "actualTime": "1:52 PM",
+      "actualTime": "1:53 PM",
       "status": "Delayed"
     },
     {
@@ -172,7 +172,7 @@
       "from": "Chicago",
       "baggage": "7",
       "scheduledTime": "1:48 PM",
-      "actualTime": "1:40 PM",
+      "actualTime": "1:45 PM",
       "status": "Early"
     },
     {
@@ -180,8 +180,8 @@
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:50 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
@@ -194,7 +194,7 @@
     {
       "airlineFlight": "United Airlines UA1462",
       "from": "Newark",
-      "baggage": "7",
+      "baggage": "6",
       "scheduledTime": "2:14 PM",
       "actualTime": "1:36 PM",
       "status": "Early"
