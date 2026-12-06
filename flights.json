@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T18:02:30.366Z",
+  "updated": "2026-12-06T18:15:32.303Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -116,8 +116,8 @@
       "from": "Atlanta",
       "baggage": "6",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:08 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -140,7 +140,7 @@
       "from": "Bogota",
       "baggage": "1",
       "scheduledTime": "1:18 PM",
-      "actualTime": "1:02 PM",
+      "actualTime": "1:07 PM",
       "status": "Early"
     },
     {
