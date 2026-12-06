@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T15:45:19.718Z",
+  "updated": "2026-12-06T16:00:26.051Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -28,40 +28,40 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:02 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2672",
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "11:25 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:55 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "12:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:44 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA2126",
       "from": "Newark",
       "baggage": "2",
       "scheduledTime": "12:13 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:40 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1349",
       "from": "New York",
       "baggage": "5",
       "scheduledTime": "12:16 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:01 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61327",
@@ -76,32 +76,32 @@
       "from": "Miami",
       "baggage": "4",
       "scheduledTime": "12:24 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:05 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2943",
       "from": "Charlotte",
       "baggage": "5",
       "scheduledTime": "12:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:59 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
       "from": "New York",
       "baggage": "6",
       "scheduledTime": "12:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:53 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:30 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
@@ -124,8 +124,8 @@
       "from": "Philadelphia",
       "baggage": "5",
       "scheduledTime": "1:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:48 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Frontier Airlines F9125",
@@ -148,32 +148,32 @@
       "from": "Montreal",
       "baggage": "6",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:00 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:21 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:15 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1146",
       "from": "Chicago",
       "baggage": "7",
       "scheduledTime": "1:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:40 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B62427",
@@ -196,8 +196,8 @@
       "from": "Newark",
       "baggage": "7",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:39 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
@@ -228,8 +228,8 @@
       "from": "Winnipeg",
       "baggage": "4",
       "scheduledTime": "2:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:16 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
