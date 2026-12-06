@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-06T00:00:25.415Z",
+  "updated": "2026-12-06T00:15:28.829Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -427,8 +427,8 @@
       "checkInCounters": "13 - 20",
       "gate": "12",
       "scheduledTime": "7:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:03 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2571",
