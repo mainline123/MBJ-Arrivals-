@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-06T19:15:19.808Z",
+  "updated": "2026-12-06T19:30:27.869Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -139,8 +139,8 @@
       "checkInCounters": "99 - 106",
       "gate": "1",
       "scheduledTime": "2:12 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1928",
@@ -157,8 +157,8 @@
       "checkInCounters": "55 - 64",
       "gate": "9",
       "scheduledTime": "2:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:14 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Frontier Airlines F9124",
