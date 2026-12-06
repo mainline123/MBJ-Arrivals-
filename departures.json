@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-06T18:00:28.930Z",
+  "updated": "2026-12-06T18:02:30.366Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -200,7 +200,7 @@
       "airlineFlight": "West Jet WS4171",
       "to": "Toronto",
       "checkInCounters": "",
-      "gate": "",
+      "gate": "3",
       "scheduledTime": "3:00 PM",
       "actualTime": "",
       "status": "On-Time"
