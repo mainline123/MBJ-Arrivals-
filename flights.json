@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-07T21:45:18.910Z",
+  "updated": "2026-12-07T22:00:26.133Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -250,10 +250,10 @@
     {
       "airlineFlight": "PD747",
       "from": "Toronto",
-      "baggage": "2",
+      "baggage": "1",
       "scheduledTime": "4:42 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:43 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "LP2446",
@@ -284,24 +284,24 @@
       "from": "Dallas",
       "baggage": "5",
       "scheduledTime": "5:07 PM",
-      "actualTime": "4:43 PM",
+      "actualTime": "4:56 PM",
       "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",
       "from": "Toronto",
-      "baggage": "1",
+      "baggage": "6",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:56 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Condor DE3748",
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "5:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:05 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "4Y2104",
