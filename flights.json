@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-07T16:15:25.323Z",
+  "updated": "2026-12-07T16:30:24.660Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -28,8 +28,8 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:29 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
