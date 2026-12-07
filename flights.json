@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-06T23:45:19.078Z",
+  "updated": "2026-12-07T00:00:28.791Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -322,8 +322,8 @@
     {
       "airlineFlight": "Neos Spa NO736",
       "from": "Milan",
-      "baggage": "6",
-      "scheduledTime": "7:30 PM",
+      "baggage": "",
+      "scheduledTime": "9:30 PM",
       "actualTime": "",
       "status": "On-Time"
     }
