@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-07T23:15:23.966Z",
+  "updated": "2026-12-07T23:30:22.885Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -300,7 +300,7 @@
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "5:35 PM",
-      "actualTime": "5:05 PM",
+      "actualTime": "5:10 PM",
       "status": "Early"
     },
     {
@@ -308,7 +308,7 @@
       "from": "Frankfurt",
       "baggage": "7",
       "scheduledTime": "5:55 PM",
-      "actualTime": "5:27 PM",
+      "actualTime": "5:36 PM",
       "status": "Early"
     },
     {

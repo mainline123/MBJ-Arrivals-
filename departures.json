@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-07T23:15:23.966Z",
+  "updated": "2026-12-07T23:30:22.885Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -247,8 +247,8 @@
       "checkInCounters": "99 - 106",
       "gate": "19",
       "scheduledTime": "5:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:31 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Condor DE3807",
@@ -256,8 +256,8 @@
       "checkInCounters": "81 - 86",
       "gate": "13",
       "scheduledTime": "5:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:06 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6326",
@@ -265,8 +265,8 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "LP2447",
@@ -283,8 +283,8 @@
       "checkInCounters": "13 - 20",
       "gate": "9",
       "scheduledTime": "5:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:50 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1285",
@@ -352,7 +352,7 @@
     {
       "airlineFlight": "4Y2105",
       "to": "Frankfurt",
-      "checkInCounters": "107 - 114",
+      "checkInCounters": "13 - 13",
       "gate": "19",
       "scheduledTime": "7:45 PM",
       "actualTime": "",
