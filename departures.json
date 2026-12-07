@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-07T20:15:20.168Z",
+  "updated": "2026-12-07T20:30:23.544Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -98,15 +98,6 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN273",
-      "to": "Orlando",
-      "checkInCounters": "115 - 126",
-      "gate": "2",
-      "scheduledTime": "1:50 PM",
-      "actualTime": "2:19 PM",
-      "status": "Delayed"
-    },
-    {
       "airlineFlight": "Air Canada AC1805",
       "to": "Toronto",
       "checkInCounters": "55 - 64",
@@ -114,6 +105,15 @@
       "scheduledTime": "1:50 PM",
       "actualTime": "1:46 PM",
       "status": "Early"
+    },
+    {
+      "airlineFlight": "Southwest Airlines WN273",
+      "to": "Orlando",
+      "checkInCounters": "115 - 126",
+      "gate": "2",
+      "scheduledTime": "1:50 PM",
+      "actualTime": "2:19 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1957",
@@ -193,8 +193,8 @@
       "checkInCounters": "65 - 78",
       "gate": "9",
       "scheduledTime": "3:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:19 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN905",
@@ -364,15 +364,6 @@
       "checkInCounters": "55 - 64",
       "gate": "9",
       "scheduledTime": "7:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "PD746",
-      "to": "London",
-      "checkInCounters": "13 - 20",
-      "gate": "",
-      "scheduledTime": "8:00 PM",
       "actualTime": "",
       "status": "On-Time"
     },
