@@ -5,20 +5,20 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-07T14:15:20.455Z",
+  "updated": "2026-12-07T14:30:28.416Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
       "from": "Fort Lauderdale",
-      "baggage": "6",
+      "baggage": "1",
       "scheduledTime": "9:35 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:17 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "4",
+      "baggage": "1",
       "scheduledTime": "10:15 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -98,7 +98,7 @@
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "3",
+      "baggage": "1",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "Southwest Airlines WN292",
       "from": "Orlando",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "2:45 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -226,7 +226,7 @@
     {
       "airlineFlight": "Condor DE3806",
       "from": "Frankfurt",
-      "baggage": "",
+      "baggage": "7",
       "scheduledTime": "3:15 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -242,7 +242,7 @@
     {
       "airlineFlight": "Condor DE3924",
       "from": "Dusseldorf",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "4:40 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -266,7 +266,7 @@
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
-      "baggage": "1",
+      "baggage": "7",
       "scheduledTime": "4:52 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -298,7 +298,7 @@
     {
       "airlineFlight": "Condor DE3748",
       "from": "Frankfurt",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "5:35 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -306,7 +306,7 @@
     {
       "airlineFlight": "4Y2104",
       "from": "Frankfurt",
-      "baggage": "",
+      "baggage": "7",
       "scheduledTime": "5:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -330,7 +330,7 @@
     {
       "airlineFlight": "Air Canada AC2092",
       "from": "Edmonton",
-      "baggage": "5",
+      "baggage": "1",
       "scheduledTime": "6:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -338,7 +338,7 @@
     {
       "airlineFlight": "PD745",
       "from": "London",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "7:01 PM",
       "actualTime": "",
       "status": "On-Time"
