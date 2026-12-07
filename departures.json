@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-07T15:30:27.080Z",
+  "updated": "2026-12-07T15:45:20.412Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -13,8 +13,8 @@
       "checkInCounters": "31 - 40",
       "gate": "12",
       "scheduledTime": "10:40 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:36 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1651",
@@ -110,7 +110,7 @@
       "airlineFlight": "Air Canada AC1805",
       "to": "Toronto",
       "checkInCounters": "55 - 64",
-      "gate": "13",
+      "gate": "12",
       "scheduledTime": "1:50 PM",
       "actualTime": "",
       "status": "On-Time"
