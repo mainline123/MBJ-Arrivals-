@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-07T19:45:23.864Z",
+  "updated": "2026-12-07T20:15:20.168Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -204,7 +204,7 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "2:45 PM",
-      "actualTime": "2:58 PM",
+      "actualTime": "2:57 PM",
       "status": "Delayed"
     },
     {
@@ -244,8 +244,8 @@
       "from": "Dusseldorf",
       "baggage": "6",
       "scheduledTime": "4:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:50 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD747",
