@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-07T15:15:22.102Z",
+  "updated": "2026-12-07T15:30:27.080Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
