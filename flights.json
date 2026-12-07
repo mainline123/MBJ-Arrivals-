@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-07T17:15:21.231Z",
+  "updated": "2026-12-07T17:30:24.190Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -60,8 +60,8 @@
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:27 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1311",
@@ -76,8 +76,8 @@
       "from": "Charlotte",
       "baggage": "4",
       "scheduledTime": "12:24 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:23 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2672",
@@ -132,8 +132,8 @@
       "from": "Montreal",
       "baggage": "1",
       "scheduledTime": "1:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:29 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6779",
