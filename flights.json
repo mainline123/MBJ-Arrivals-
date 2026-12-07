@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-07T21:00:28.524Z",
+  "updated": "2026-12-07T21:15:19.346Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -236,15 +236,15 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "4:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:08 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Condor DE3924",
       "from": "Dusseldorf",
       "baggage": "6",
       "scheduledTime": "4:40 PM",
-      "actualTime": "3:50 PM",
+      "actualTime": "3:54 PM",
       "status": "Early"
     },
     {
