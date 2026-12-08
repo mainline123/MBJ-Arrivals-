@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T17:45:23.698Z",
+  "updated": "2026-12-08T18:00:30.664Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -76,7 +76,7 @@
       "from": "Miami",
       "baggage": "2",
       "scheduledTime": "12:24 PM",
-      "actualTime": "12:47 PM",
+      "actualTime": "12:41 PM",
       "status": "Delayed"
     },
     {
@@ -108,8 +108,8 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:47 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1804",
@@ -132,8 +132,8 @@
       "from": "Philadelphia",
       "baggage": "2",
       "scheduledTime": "1:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:54 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
