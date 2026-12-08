@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T16:45:21.173Z",
+  "updated": "2026-12-08T17:00:30.336Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -52,16 +52,16 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:13 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:47 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1349",
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "12:16 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:52 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61327",
@@ -92,8 +92,8 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:58 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
