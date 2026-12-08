@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-08T00:45:19.535Z",
+  "updated": "2026-12-08T01:00:26.555Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -364,8 +364,8 @@
       "checkInCounters": "55 - 64",
       "gate": "9",
       "scheduledTime": "7:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:47 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Virgin Atlantic VS166",
