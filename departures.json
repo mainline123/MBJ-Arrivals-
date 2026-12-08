@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-08T15:45:22.395Z",
+  "updated": "2026-12-08T16:00:26.596Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -22,8 +22,8 @@
       "checkInCounters": "65 - 78",
       "gate": "13",
       "scheduledTime": "11:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:52 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Copa Airlines CM147",
