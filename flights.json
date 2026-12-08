@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T19:00:28.435Z",
+  "updated": "2026-12-08T19:15:19.651Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -172,8 +172,8 @@
       "from": "Montreal",
       "baggage": "5",
       "scheduledTime": "2:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:17 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
@@ -212,8 +212,8 @@
       "from": "Birmingham",
       "baggage": "7",
       "scheduledTime": "2:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:13 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
