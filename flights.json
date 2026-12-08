@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T21:45:21.449Z",
+  "updated": "2026-12-08T22:00:28.281Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -250,7 +250,7 @@
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "4:52 PM",
       "actualTime": "4:40 PM",
       "status": "Early"
@@ -268,16 +268,16 @@
       "from": "Dallas",
       "baggage": "3",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:58 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2226",
       "from": "Calgary",
       "baggage": "4",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:54 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "TUI Fly - NL OR511",
