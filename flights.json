@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T20:00:28.319Z",
+  "updated": "2026-12-08T20:15:20.398Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -162,9 +162,9 @@
     {
       "airlineFlight": "Jet Blue B62427",
       "from": "Fort Lauderdale",
-      "baggage": "3",
+      "baggage": "4",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:37 PM",
+      "actualTime": "2:41 PM",
       "status": "Delayed"
     },
     {
@@ -194,7 +194,7 @@
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "2:22 PM",
       "actualTime": "2:32 PM",
       "status": "Delayed"
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "2:25 PM",
       "actualTime": "2:42 PM",
       "status": "Delayed"
@@ -218,7 +218,7 @@
     {
       "airlineFlight": "Southwest Airlines WN292",
       "from": "Orlando",
-      "baggage": "2",
+      "baggage": "5",
       "scheduledTime": "2:45 PM",
       "actualTime": "2:49 PM",
       "status": "Delayed"
@@ -228,8 +228,8 @@
       "from": "Chicago",
       "baggage": "1",
       "scheduledTime": "2:53 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:31 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Wingo P57482",
