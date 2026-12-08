@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T19:45:27.915Z",
+  "updated": "2026-12-08T19:52:40.672Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -220,8 +220,8 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:49 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA3228",
