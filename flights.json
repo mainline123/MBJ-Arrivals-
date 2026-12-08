@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T12:45:19.144Z",
+  "updated": "2026-12-08T13:00:27.791Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -226,7 +226,7 @@
     {
       "airlineFlight": "Wingo P57482",
       "from": "Medellin",
-      "baggage": "",
+      "baggage": "4",
       "scheduledTime": "3:29 PM",
       "actualTime": "",
       "status": "On-Time"

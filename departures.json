@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-08T12:45:19.144Z",
+  "updated": "2026-12-08T13:00:27.791Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA1651",
@@ -236,7 +236,7 @@
       "airlineFlight": "Wingo P57483",
       "to": "Medellin",
       "checkInCounters": "13 - 20",
-      "gate": "",
+      "gate": "3",
       "scheduledTime": "4:19 PM",
       "actualTime": "",
       "status": "On-Time"
