@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T17:00:30.336Z",
+  "updated": "2026-12-08T17:15:21.349Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -76,8 +76,8 @@
       "from": "Miami",
       "baggage": "2",
       "scheduledTime": "12:24 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:47 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2943",
@@ -100,8 +100,8 @@
       "from": "New York",
       "baggage": "7",
       "scheduledTime": "12:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:13 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
