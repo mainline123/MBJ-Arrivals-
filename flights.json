@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-08T18:30:21.676Z",
+  "updated": "2026-12-08T18:45:23.963Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -145,7 +145,7 @@
     },
     {
       "airlineFlight": "Jet Blue B6779",
-      "from": "Fort Lauderdale",
+      "from": "New York",
       "baggage": "3",
       "scheduledTime": "1:38 PM",
       "actualTime": "1:23 PM",
@@ -188,8 +188,8 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:40 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2250",
