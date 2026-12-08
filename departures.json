@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-08T17:30:33.309Z",
+  "updated": "2026-12-08T17:45:23.698Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -244,7 +244,7 @@
     {
       "airlineFlight": "Wingo P57483",
       "to": "Medellin",
-      "checkInCounters": "13 - 20",
+      "checkInCounters": "79 - 86",
       "gate": "3",
       "scheduledTime": "4:19 PM",
       "actualTime": "",
