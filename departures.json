@@ -5,16 +5,16 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-09T15:30:32.075Z",
+  "updated": "2026-12-09T15:45:27.464Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
-      "gate": "",
+      "gate": "8",
       "scheduledTime": "10:40 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:33 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1651",
