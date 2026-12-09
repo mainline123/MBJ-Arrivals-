@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-09T21:45:20.870Z",
+  "updated": "2026-12-09T22:15:23.550Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -250,7 +250,7 @@
     {
       "airlineFlight": "Condor DE2162",
       "from": "Frankfurt",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "4:20 PM",
       "actualTime": "4:43 PM",
       "status": "Delayed"
