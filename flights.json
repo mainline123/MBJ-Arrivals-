@@ -5,8 +5,16 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-09T12:45:20.250Z",
+  "updated": "2026-12-09T13:00:30.638Z",
   "flights": [
+    {
+      "airlineFlight": "Jet Blue B61727",
+      "from": "Fort Lauderdale",
+      "baggage": "",
+      "scheduledTime": "9:35 AM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
@@ -20,14 +28,6 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Air Transat TS516",
-      "from": "Toronto",
-      "baggage": "5",
-      "scheduledTime": "11:15 AM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -104,17 +104,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN272",
-      "from": "Orlando",
-      "baggage": "2",
+      "airlineFlight": "Air Canada AC1804",
+      "from": "Toronto",
+      "baggage": "1",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC1804",
-      "from": "Toronto",
-      "baggage": "1",
+      "airlineFlight": "Southwest Airlines WN272",
+      "from": "Orlando",
+      "baggage": "2",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -250,7 +250,7 @@
     {
       "airlineFlight": "Condor DE2162",
       "from": "Frankfurt",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "4:20 PM",
       "actualTime": "",
       "status": "On-Time"
