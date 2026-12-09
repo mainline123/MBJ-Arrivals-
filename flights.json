@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-09T21:15:20.038Z",
+  "updated": "2026-12-09T21:30:23.001Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -244,8 +244,8 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "4:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:13 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Condor DE2162",
@@ -268,8 +268,8 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2677",
