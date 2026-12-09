@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-09T18:45:21.638Z",
+  "updated": "2026-12-09T19:00:33.992Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -49,8 +49,8 @@
       "checkInCounters": "99 - 106",
       "gate": "12",
       "scheduledTime": "1:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:43 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -112,8 +112,8 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:48 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1805",
@@ -121,8 +121,8 @@
       "checkInCounters": "55 - 64",
       "gate": "13",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:51 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1957",
@@ -130,8 +130,8 @@
       "checkInCounters": "87 - 98",
       "gate": "6",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:58 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2673",
