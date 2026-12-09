@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-09T18:30:23.260Z",
+  "updated": "2026-12-09T18:45:21.638Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -138,10 +138,10 @@
     {
       "airlineFlight": "PD747",
       "from": "Toronto",
-      "baggage": "4",
+      "baggage": "1",
       "scheduledTime": "1:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -154,7 +154,7 @@
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "Fort Lauderdale",
-      "baggage": "1",
+      "baggage": "4",
       "scheduledTime": "1:38 PM",
       "actualTime": "1:25 PM",
       "status": "Early"
@@ -164,7 +164,7 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "1:45 PM",
-      "actualTime": "1:27 PM",
+      "actualTime": "1:33 PM",
       "status": "Early"
     },
     {
@@ -196,8 +196,8 @@
       "from": "Newark",
       "baggage": "5",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:43 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2250",
