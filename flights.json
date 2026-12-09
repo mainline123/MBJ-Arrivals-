@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-09T17:00:28.014Z",
+  "updated": "2026-12-09T17:15:21.565Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -52,8 +52,8 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:13 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:02 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -76,7 +76,7 @@
       "from": "Charlotte",
       "baggage": "5",
       "scheduledTime": "12:24 PM",
-      "actualTime": "12:16 PM",
+      "actualTime": "12:11 PM",
       "status": "Early"
     },
     {
@@ -84,8 +84,8 @@
       "from": "Miami",
       "baggage": "5",
       "scheduledTime": "12:24 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:14 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2672",
