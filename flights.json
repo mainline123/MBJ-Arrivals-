@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-09T13:00:30.638Z",
+  "updated": "2026-12-09T13:15:28.392Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -72,16 +72,16 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "American Airlines AA1311",
-      "from": "Miami",
+      "airlineFlight": "American Airlines AA2943",
+      "from": "Charlotte",
       "baggage": "5",
       "scheduledTime": "12:24 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "American Airlines AA2943",
-      "from": "Charlotte",
+      "airlineFlight": "American Airlines AA1311",
+      "from": "Miami",
       "baggage": "5",
       "scheduledTime": "12:24 PM",
       "actualTime": "",
@@ -284,14 +284,6 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "PD741",
-      "from": "Ottawa",
-      "baggage": "5",
-      "scheduledTime": "6:55 PM",
       "actualTime": "",
       "status": "On-Time"
     }
