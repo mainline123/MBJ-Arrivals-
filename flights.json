@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-09T19:15:28.209Z",
+  "updated": "2026-12-09T19:30:23.764Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -172,7 +172,7 @@
       "from": "Chicago",
       "baggage": "3",
       "scheduledTime": "1:48 PM",
-      "actualTime": "2:14 PM",
+      "actualTime": "2:23 PM",
       "status": "Delayed"
     },
     {
@@ -204,23 +204,23 @@
       "from": "Charlotte",
       "baggage": "1",
       "scheduledTime": "2:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:58 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
       "baggage": "2",
       "scheduledTime": "2:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:33 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "BY138",
       "from": "Manchester",
       "baggage": "6",
       "scheduledTime": "2:35 PM",
-      "actualTime": "2:21 PM",
+      "actualTime": "2:30 PM",
       "status": "Early"
     },
     {
@@ -236,8 +236,8 @@
       "from": "Chicago",
       "baggage": "1",
       "scheduledTime": "2:53 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:23 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6621",
