@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T23:00:27.240Z",
+  "updated": "2026-12-10T23:15:19.649Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -244,7 +244,7 @@
       "from": "Bogota",
       "baggage": "2",
       "scheduledTime": "3:03 PM",
-      "actualTime": "8:00 PM",
+      "actualTime": "8:06 PM",
       "status": "Delayed"
     },
     {
@@ -268,8 +268,8 @@
       "from": "Lima",
       "baggage": "2",
       "scheduledTime": "4:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:31 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6479",
