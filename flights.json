@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T21:45:24.153Z",
+  "updated": "2026-12-10T22:00:30.241Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -276,24 +276,24 @@
       "from": "New York",
       "baggage": "5",
       "scheduledTime": "4:52 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:59 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:51 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2677",
       "from": "Dallas",
       "baggage": "4",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
