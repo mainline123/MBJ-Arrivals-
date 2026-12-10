@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T15:45:24.982Z",
+  "updated": "2026-12-10T16:00:27.577Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -28,8 +28,8 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:52 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD747",
