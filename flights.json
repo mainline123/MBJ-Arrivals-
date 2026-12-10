@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T16:15:20.291Z",
+  "updated": "2026-12-10T16:30:25.105Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -36,16 +36,16 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "11:15 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Wingo P57482",
       "from": "Medellin",
       "baggage": "3",
       "scheduledTime": "11:46 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:35 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
@@ -92,8 +92,8 @@
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "12:24 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:45 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2672",
@@ -140,8 +140,8 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "1:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:00 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -220,8 +220,8 @@
       "from": "Halifax",
       "baggage": "3",
       "scheduledTime": "2:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
@@ -244,8 +244,8 @@
       "from": "Bogota",
       "baggage": "2",
       "scheduledTime": "3:03 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:00 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "BY036",
