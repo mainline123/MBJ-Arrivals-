@@ -5,12 +5,20 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T14:00:29.756Z",
+  "updated": "2026-12-10T14:15:22.206Z",
   "flights": [
+    {
+      "airlineFlight": "Jet Blue B61727",
+      "from": "Fort Lauderdale",
+      "baggage": "5",
+      "scheduledTime": "9:35 AM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "10:15 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -26,7 +34,7 @@
     {
       "airlineFlight": "PD747",
       "from": "Toronto",
-      "baggage": "2",
+      "baggage": "5",
       "scheduledTime": "11:15 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -58,7 +66,7 @@
     {
       "airlineFlight": "American Airlines AA1349",
       "from": "New York",
-      "baggage": "2",
+      "baggage": "5",
       "scheduledTime": "12:16 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -72,17 +80,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "American Airlines AA2943",
-      "from": "Charlotte",
-      "baggage": "2",
+      "airlineFlight": "American Airlines AA1311",
+      "from": "Miami",
+      "baggage": "5",
       "scheduledTime": "12:24 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "American Airlines AA1311",
-      "from": "Miami",
-      "baggage": "5",
+      "airlineFlight": "American Airlines AA2943",
+      "from": "Charlotte",
+      "baggage": "2",
       "scheduledTime": "12:24 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -106,7 +114,7 @@
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "1",
+      "baggage": "4",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -162,7 +170,7 @@
     {
       "airlineFlight": "United Airlines UA1146",
       "from": "Chicago",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "1:48 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -170,7 +178,7 @@
     {
       "airlineFlight": "Jet Blue B62427",
       "from": "Fort Lauderdale",
-      "baggage": "7",
+      "baggage": "5",
       "scheduledTime": "1:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -202,7 +210,7 @@
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
-      "baggage": "3",
+      "baggage": "4",
       "scheduledTime": "2:27 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -210,7 +218,7 @@
     {
       "airlineFlight": "Air Canada AC1478",
       "from": "Halifax",
-      "baggage": "4",
+      "baggage": "3",
       "scheduledTime": "2:30 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -226,7 +234,7 @@
     {
       "airlineFlight": "American Airlines AA3228",
       "from": "Chicago",
-      "baggage": "2",
+      "baggage": "5",
       "scheduledTime": "2:53 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -234,7 +242,7 @@
     {
       "airlineFlight": "Wingo P57478",
       "from": "Bogota",
-      "baggage": "5",
+      "baggage": "2",
       "scheduledTime": "3:03 PM",
       "actualTime": "",
       "status": "On-Time"
