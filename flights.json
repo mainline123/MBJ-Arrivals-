@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-09T23:45:22.126Z",
+  "updated": "2026-12-10T00:00:32.059Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -244,7 +244,7 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "4:06 PM",
-      "actualTime": "5:13 PM",
+      "actualTime": "5:18 PM",
       "status": "Delayed"
     },
     {
@@ -252,7 +252,7 @@
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "4:43 PM",
+      "actualTime": "4:48 PM",
       "status": "Delayed"
     },
     {
@@ -276,16 +276,16 @@
       "from": "Dallas",
       "baggage": "3",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1806",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:56 PM",
+      "status": "Early"
     }
   ]
 }
