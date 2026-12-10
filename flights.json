@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T20:15:19.745Z",
+  "updated": "2026-12-10T20:30:24.918Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -218,7 +218,7 @@
     {
       "airlineFlight": "Air Canada AC1478",
       "from": "Halifax",
-      "baggage": "3",
+      "baggage": "6",
       "scheduledTime": "2:30 PM",
       "actualTime": "3:04 PM",
       "status": "Delayed"
