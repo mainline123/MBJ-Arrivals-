@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T18:30:24.088Z",
+  "updated": "2026-12-10T18:45:21.642Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -36,7 +36,7 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "11:15 AM",
-      "actualTime": "1:38 PM",
+      "actualTime": "1:36 PM",
       "status": "Delayed"
     },
     {
@@ -156,8 +156,8 @@
       "from": "Fort Lauderdale",
       "baggage": "1",
       "scheduledTime": "1:38 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:36 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
