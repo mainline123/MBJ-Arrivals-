@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T17:00:29.940Z",
+  "updated": "2026-12-10T17:15:19.718Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -52,8 +52,8 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "12:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:03 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA2126",
@@ -68,8 +68,8 @@
       "from": "New York",
       "baggage": "5",
       "scheduledTime": "12:16 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:14 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61327",
