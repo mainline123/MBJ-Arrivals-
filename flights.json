@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T21:15:21.504Z",
+  "updated": "2026-12-10T21:30:24.165Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -252,7 +252,7 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "3:15 PM",
-      "actualTime": "3:41 PM",
+      "actualTime": "4:00 PM",
       "status": "Delayed"
     },
     {
@@ -260,8 +260,8 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "4:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:00 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "LP2446",
