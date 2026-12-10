@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-10T19:45:26.333Z",
+  "updated": "2026-12-10T20:00:24.936Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -94,7 +94,7 @@
       "checkInCounters": "43 - 54",
       "gate": "17",
       "scheduledTime": "1:26 PM",
-      "actualTime": "1:58 PM",
+      "actualTime": "2:21 PM",
       "status": "Delayed"
     },
     {
@@ -121,7 +121,7 @@
       "checkInCounters": "55 - 64",
       "gate": "17",
       "scheduledTime": "1:50 PM",
-      "actualTime": "3:19 PM",
+      "actualTime": "3:02 PM",
       "status": "Delayed"
     },
     {
@@ -130,7 +130,7 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "1:50 PM",
-      "actualTime": "2:18 PM",
+      "actualTime": "2:37 PM",
       "status": "Delayed"
     },
     {
@@ -139,8 +139,8 @@
       "checkInCounters": "87 - 98",
       "gate": "7",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:45 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1928",
@@ -148,8 +148,8 @@
       "checkInCounters": "87 - 98",
       "gate": "19",
       "scheduledTime": "2:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:42 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Frontier Airlines F9124",
@@ -175,8 +175,8 @@
       "checkInCounters": "31 - 40",
       "gate": "8",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:49 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2567",
@@ -236,9 +236,9 @@
       "airlineFlight": "Air Canada AC1479",
       "to": "Halifax",
       "checkInCounters": "55 - 64",
-      "gate": "9",
+      "gate": "12",
       "scheduledTime": "3:30 PM",
-      "actualTime": "4:01 PM",
+      "actualTime": "3:52 PM",
       "status": "Delayed"
     },
     {
@@ -247,8 +247,8 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "3:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA975",

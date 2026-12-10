@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T19:45:26.333Z",
+  "updated": "2026-12-10T20:00:24.936Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -116,7 +116,7 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "12:50 PM",
-      "actualTime": "2:19 PM",
+      "actualTime": "2:02 PM",
       "status": "Delayed"
     },
     {
@@ -162,7 +162,7 @@
     {
       "airlineFlight": "West Jet WS2566",
       "from": "Toronto",
-      "baggage": "4",
+      "baggage": "3",
       "scheduledTime": "1:45 PM",
       "actualTime": "2:30 PM",
       "status": "Delayed"
@@ -220,7 +220,7 @@
       "from": "Halifax",
       "baggage": "3",
       "scheduledTime": "2:30 PM",
-      "actualTime": "3:01 PM",
+      "actualTime": "2:52 PM",
       "status": "Delayed"
     },
     {
@@ -228,16 +228,16 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA3228",
       "from": "Chicago",
       "baggage": "5",
       "scheduledTime": "2:53 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:50 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Wingo P57478",
