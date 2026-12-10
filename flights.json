@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T23:15:19.649Z",
+  "updated": "2026-12-10T23:30:24.100Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -300,8 +300,8 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:30 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Edelweiss Air WK22",
