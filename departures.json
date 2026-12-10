@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-10T17:30:26.965Z",
+  "updated": "2026-12-10T17:45:24.715Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -40,8 +40,8 @@
       "checkInCounters": "1 - 8",
       "gate": "13",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:28 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Wingo P57483",
