@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-10T16:00:27.577Z",
+  "updated": "2026-12-10T16:15:20.291Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -100,8 +100,8 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
@@ -116,8 +116,8 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
@@ -164,8 +164,8 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:27 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1146",
@@ -252,8 +252,8 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "3:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:41 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6621",
