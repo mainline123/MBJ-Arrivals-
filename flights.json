@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-11T21:45:19.265Z",
+  "updated": "2026-12-11T22:00:28.356Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -252,16 +252,16 @@
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:39 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2677",
       "from": "Dallas",
       "baggage": "6",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:51 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2568",
