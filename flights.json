@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-11T17:15:18.701Z",
+  "updated": "2026-12-11T17:30:25.430Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -100,8 +100,8 @@
       "from": "Ottawa",
       "baggage": "7",
       "scheduledTime": "12:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:21 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1804",
@@ -124,8 +124,8 @@
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:27 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1834",
