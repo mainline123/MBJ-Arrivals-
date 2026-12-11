@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-11T19:30:30.988Z",
+  "updated": "2026-12-11T19:45:20.471Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -172,7 +172,7 @@
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:31 PM",
+      "actualTime": "2:37 PM",
       "status": "Delayed"
     },
     {
@@ -196,8 +196,8 @@
       "from": "Baltimore",
       "baggage": "4",
       "scheduledTime": "2:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:35 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
