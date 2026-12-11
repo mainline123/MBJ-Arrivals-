@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-11T00:00:28.582Z",
+  "updated": "2026-12-11T00:15:21.291Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -292,7 +292,7 @@
       "from": "Dallas",
       "baggage": "4",
       "scheduledTime": "5:07 PM",
-      "actualTime": "7:22 PM",
+      "actualTime": "7:07 PM",
       "status": "Delayed"
     },
     {
