@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-11T21:15:20.477Z",
+  "updated": "2026-12-11T21:30:23.736Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -244,8 +244,8 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "4:52 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:19 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
