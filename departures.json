@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-11T02:15:21.483Z",
+  "updated": "2026-12-11T02:30:23.395Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -337,8 +337,8 @@
       "checkInCounters": "55 - 64",
       "gate": "",
       "scheduledTime": "9:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:12 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Edelweiss Air WK22",
