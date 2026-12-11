@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-11T14:30:26.112Z",
+  "updated": "2026-12-11T14:45:20.014Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -44,14 +44,6 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "12:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Air Transat TS484",
-      "from": "Montreal",
-      "baggage": "",
-      "scheduledTime": "12:05 PM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -112,17 +104,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN272",
-      "from": "Orlando",
-      "baggage": "1",
+      "airlineFlight": "Air Canada AC1804",
+      "from": "Toronto",
+      "baggage": "6",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC1804",
-      "from": "Toronto",
-      "baggage": "6",
+      "airlineFlight": "Southwest Airlines WN272",
+      "from": "Orlando",
+      "baggage": "1",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -272,26 +264,10 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "PD745",
-      "from": "London",
-      "baggage": "",
-      "scheduledTime": "7:01 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
       "airlineFlight": "West Jet WS2568",
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "West Jet WS2814",
-      "from": "Toronto",
-      "baggage": "",
-      "scheduledTime": "7:50 PM",
       "actualTime": "",
       "status": "On-Time"
     }
