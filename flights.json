@@ -5,15 +5,15 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-11T14:15:27.832Z",
+  "updated": "2026-12-11T14:30:26.112Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "9:35 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:28 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1651",
