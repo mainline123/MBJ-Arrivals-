@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-11T19:15:19.833Z",
+  "updated": "2026-12-11T19:30:30.988Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -148,7 +148,7 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "1:38 PM",
-      "actualTime": "2:15 PM",
+      "actualTime": "2:20 PM",
       "status": "Delayed"
     },
     {
@@ -220,8 +220,8 @@
       "from": "Chicago",
       "baggage": "5",
       "scheduledTime": "2:53 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:22 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "BY52",
