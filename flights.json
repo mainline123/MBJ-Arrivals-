@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T18:00:29.614Z",
+  "updated": "2026-12-12T18:15:25.622Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -92,7 +92,7 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:03 PM",
+      "actualTime": "1:06 PM",
       "status": "Delayed"
     },
     {
@@ -116,7 +116,7 @@
       "from": "Houston",
       "baggage": "1",
       "scheduledTime": "1:15 PM",
-      "actualTime": "1:07 PM",
+      "actualTime": "1:12 PM",
       "status": "Early"
     },
     {
