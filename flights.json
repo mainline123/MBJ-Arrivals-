@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T21:15:20.630Z",
+  "updated": "2026-12-12T21:30:21.778Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -244,7 +244,7 @@
       "from": "Birmingham",
       "baggage": "6",
       "scheduledTime": "2:40 PM",
-      "actualTime": "4:10 PM",
+      "actualTime": "4:18 PM",
       "status": "Delayed"
     },
     {
@@ -308,8 +308,16 @@
       "from": "Washington",
       "baggage": "5",
       "scheduledTime": "4:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:15 PM",
+      "status": "Early"
+    },
+    {
+      "airlineFlight": "Condor DE2162",
+      "from": "Frankfurt",
+      "baggage": "",
+      "scheduledTime": "4:20 PM",
+      "actualTime": "4:16 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "LP2446",
@@ -352,20 +360,20 @@
       "status": "Early"
     },
     {
-      "airlineFlight": "Air Canada AC1806",
-      "from": "Toronto",
-      "baggage": "",
-      "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
       "airlineFlight": "West Jet WS2226",
       "from": "Calgary",
       "baggage": "5",
       "scheduledTime": "5:20 PM",
       "actualTime": "6:13 PM",
       "status": "Delayed"
+    },
+    {
+      "airlineFlight": "Air Canada AC1806",
+      "from": "Toronto",
+      "baggage": "",
+      "scheduledTime": "5:20 PM",
+      "actualTime": "",
+      "status": "On-Time"
     },
     {
       "airlineFlight": "Air Transat TS486",
