@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T20:15:20.921Z",
+  "updated": "2026-12-12T20:30:26.520Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -220,7 +220,7 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "2:30 PM",
-      "actualTime": "3:03 PM",
+      "actualTime": "3:06 PM",
       "status": "Delayed"
     },
     {
@@ -268,16 +268,16 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "3:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61193",
       "from": "Boston",
       "baggage": "1",
       "scheduledTime": "3:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:25 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1349",
