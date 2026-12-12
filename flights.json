@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T16:00:30.125Z",
+  "updated": "2026-12-12T16:15:19.788Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -18,7 +18,7 @@
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "2",
+      "baggage": "1",
       "scheduledTime": "10:15 AM",
       "actualTime": "10:51 AM",
       "status": "Delayed"
