@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T18:15:25.622Z",
+  "updated": "2026-12-12T18:30:23.053Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -124,15 +124,15 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "1:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "F82648",
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:30 PM",
-      "actualTime": "1:17 PM",
+      "actualTime": "1:24 PM",
       "status": "Early"
     },
     {
@@ -148,7 +148,7 @@
       "from": "New York",
       "baggage": "5",
       "scheduledTime": "1:38 PM",
-      "actualTime": "1:18 PM",
+      "actualTime": "1:26 PM",
       "status": "Early"
     },
     {
@@ -156,7 +156,7 @@
       "from": "Quebec",
       "baggage": "6",
       "scheduledTime": "1:40 PM",
-      "actualTime": "1:17 PM",
+      "actualTime": "1:15 PM",
       "status": "Early"
     },
     {
