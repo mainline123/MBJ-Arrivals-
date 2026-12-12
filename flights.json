@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T19:30:24.322Z",
+  "updated": "2026-12-12T19:45:19.510Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -220,8 +220,8 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "2:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:03 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Wingo P57482",
@@ -300,8 +300,8 @@
       "from": "Orlando",
       "baggage": "4",
       "scheduledTime": "4:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:50 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1519",
@@ -332,24 +332,24 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:34 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "5:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:40 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2677",
       "from": "Dallas",
       "baggage": "4",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:40 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",
@@ -364,32 +364,32 @@
       "from": "Calgary",
       "baggage": "5",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:13 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Transat TS486",
       "from": "Montreal",
       "baggage": "4",
       "scheduledTime": "6:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:57 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC2306",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "6:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:58 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:00 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2568",
