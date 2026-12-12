@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T20:45:20.247Z",
+  "updated": "2026-12-12T21:00:24.646Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -266,7 +266,7 @@
     {
       "airlineFlight": "PD747",
       "from": "Toronto",
-      "baggage": "3",
+      "baggage": "1",
       "scheduledTime": "3:15 PM",
       "actualTime": "3:22 PM",
       "status": "Delayed"
@@ -274,7 +274,7 @@
     {
       "airlineFlight": "Jet Blue B61193",
       "from": "Boston",
-      "baggage": "1",
+      "baggage": "3",
       "scheduledTime": "3:40 PM",
       "actualTime": "3:29 PM",
       "status": "Early"
@@ -300,7 +300,7 @@
       "from": "Orlando",
       "baggage": "4",
       "scheduledTime": "4:06 PM",
-      "actualTime": "3:50 PM",
+      "actualTime": "3:55 PM",
       "status": "Early"
     },
     {
