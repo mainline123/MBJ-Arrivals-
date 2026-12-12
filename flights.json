@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T17:30:23.928Z",
+  "updated": "2026-12-12T17:45:19.956Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -50,7 +50,7 @@
     {
       "airlineFlight": "American Airlines AA1311",
       "from": "Miami",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "12:24 PM",
       "actualTime": "12:23 PM",
       "status": "Early"
@@ -84,7 +84,7 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:48 PM",
-      "actualTime": "12:31 PM",
+      "actualTime": "12:36 PM",
       "status": "Early"
     },
     {
@@ -92,15 +92,15 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:03 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "12:50 PM",
-      "actualTime": "12:28 PM",
+      "actualTime": "12:31 PM",
       "status": "Early"
     },
     {
@@ -108,16 +108,16 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:41 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN1115",
       "from": "Houston",
       "baggage": "1",
       "scheduledTime": "1:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:07 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Frontier Airlines F9125",
@@ -164,8 +164,8 @@
       "from": "Charlotte",
       "baggage": "3",
       "scheduledTime": "1:47 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:54 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1146",
@@ -196,8 +196,8 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "2:03 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:42 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
@@ -212,8 +212,8 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:57 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
@@ -252,8 +252,8 @@
       "from": "Chicago",
       "baggage": "2",
       "scheduledTime": "2:53 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:22 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1915",

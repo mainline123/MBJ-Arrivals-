@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-12T17:30:23.928Z",
+  "updated": "2026-12-12T17:45:19.956Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -94,8 +94,8 @@
       "checkInCounters": "115 - 126",
       "gate": "7",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:03 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1957",
@@ -173,7 +173,7 @@
       "airlineFlight": "Jet Blue B62126",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
-      "gate": "10",
+      "gate": "13",
       "scheduledTime": "2:45 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -182,7 +182,7 @@
       "airlineFlight": "American Airlines AA2250",
       "to": "Charlotte",
       "checkInCounters": "65 - 78",
-      "gate": "13",
+      "gate": "10",
       "scheduledTime": "2:47 PM",
       "actualTime": "",
       "status": "On-Time"
