@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T16:15:19.788Z",
+  "updated": "2026-12-12T16:30:21.944Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -28,8 +28,8 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:27 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
