@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T19:15:19.711Z",
+  "updated": "2026-12-12T19:30:24.322Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -162,7 +162,7 @@
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
-      "baggage": "3",
+      "baggage": "5",
       "scheduledTime": "1:47 PM",
       "actualTime": "2:01 PM",
       "status": "Delayed"
@@ -178,7 +178,7 @@
     {
       "airlineFlight": "Jet Blue B62427",
       "from": "Fort Lauderdale",
-      "baggage": "1",
+      "baggage": "3",
       "scheduledTime": "1:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "Southwest Airlines WN906",
       "from": "Baltimore",
-      "baggage": "2",
+      "baggage": "1",
       "scheduledTime": "2:05 PM",
       "actualTime": "1:56 PM",
       "status": "Early"
@@ -228,16 +228,16 @@
       "from": "Medellin",
       "baggage": "1",
       "scheduledTime": "2:36 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:20 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1163",
       "from": "Houston",
       "baggage": "4",
       "scheduledTime": "2:39 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:21 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "BY854",
@@ -252,7 +252,7 @@
       "from": "Chicago",
       "baggage": "2",
       "scheduledTime": "2:53 PM",
-      "actualTime": "2:22 PM",
+      "actualTime": "2:24 PM",
       "status": "Early"
     },
     {
