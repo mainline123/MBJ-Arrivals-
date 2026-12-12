@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T15:15:19.678Z",
+  "updated": "2026-12-12T15:30:24.903Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -36,8 +36,8 @@
       "from": "Philadelphia",
       "baggage": "2",
       "scheduledTime": "11:13 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:35 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61327",
@@ -60,32 +60,32 @@
       "from": "Baltimore",
       "baggage": "3",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:48 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2943",
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "12:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:59 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "12:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:51 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA2126",
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:31 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
@@ -100,8 +100,8 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:28 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
@@ -132,8 +132,8 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "1:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:17 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
@@ -148,16 +148,16 @@
       "from": "New York",
       "baggage": "5",
       "scheduledTime": "1:38 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:18 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2896",
       "from": "Quebec",
       "baggage": "4",
       "scheduledTime": "1:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:17 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2250",
@@ -188,8 +188,8 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:40 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
@@ -228,14 +228,6 @@
       "from": "Medellin",
       "baggage": "1",
       "scheduledTime": "2:36 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Sun Country (Seasonal) SY725",
-      "from": "Minneapolis",
-      "baggage": "4",
-      "scheduledTime": "2:37 PM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -360,17 +352,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC1806",
-      "from": "Toronto",
-      "baggage": "7",
+      "airlineFlight": "West Jet WS2226",
+      "from": "Calgary",
+      "baggage": "5",
       "scheduledTime": "5:20 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "West Jet WS2226",
-      "from": "Calgary",
-      "baggage": "5",
+      "airlineFlight": "Air Canada AC1806",
+      "from": "Toronto",
+      "baggage": "7",
       "scheduledTime": "5:20 PM",
       "actualTime": "",
       "status": "On-Time"
