@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T17:00:27.027Z",
+  "updated": "2026-12-12T17:15:20.477Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -68,7 +68,7 @@
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "12:26 PM",
-      "actualTime": "11:59 AM",
+      "actualTime": "12:06 PM",
       "status": "Early"
     },
     {
@@ -352,17 +352,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "West Jet WS2226",
-      "from": "Calgary",
-      "baggage": "5",
+      "airlineFlight": "Air Canada AC1806",
+      "from": "Toronto",
+      "baggage": "",
       "scheduledTime": "5:20 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC1806",
-      "from": "Toronto",
-      "baggage": "7",
+      "airlineFlight": "West Jet WS2226",
+      "from": "Calgary",
+      "baggage": "5",
       "scheduledTime": "5:20 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -372,6 +372,14 @@
       "from": "Montreal",
       "baggage": "1",
       "scheduledTime": "6:05 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
+      "airlineFlight": "Air Canada AC2306",
+      "from": "Toronto",
+      "baggage": "",
+      "scheduledTime": "6:25 PM",
       "actualTime": "",
       "status": "On-Time"
     },
