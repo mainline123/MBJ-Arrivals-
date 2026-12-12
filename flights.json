@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T18:30:23.053Z",
+  "updated": "2026-12-12T18:45:21.607Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -124,7 +124,7 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "1:17 PM",
-      "actualTime": "1:30 PM",
+      "actualTime": "1:29 PM",
       "status": "Delayed"
     },
     {
@@ -140,8 +140,8 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "1:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:43 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6779",
@@ -188,8 +188,8 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "1:55 PM",
-      "actualTime": "1:40 PM",
-      "status": "Early"
+      "actualTime": "",
+      "status": "On-Time"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
