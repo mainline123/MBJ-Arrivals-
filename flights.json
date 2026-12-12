@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T00:15:19.706Z",
+  "updated": "2026-12-12T00:30:26.378Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -268,7 +268,7 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "7:35 PM",
-      "actualTime": "7:21 PM",
+      "actualTime": "7:20 PM",
       "status": "Early"
     }
   ]
