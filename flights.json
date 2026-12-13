@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T17:00:30.392Z",
+  "updated": "2026-12-13T17:15:17.668Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -52,8 +52,8 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "12:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA2126",
@@ -68,8 +68,8 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "12:16 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:12 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61327",
@@ -100,7 +100,7 @@
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "12:27 PM",
-      "actualTime": "12:01 PM",
+      "actualTime": "12:02 PM",
       "status": "Early"
     },
     {
@@ -200,6 +200,14 @@
       "status": "On-Time"
     },
     {
+      "airlineFlight": "Air Canada AC1390",
+      "from": "Ottawa",
+      "baggage": "4",
+      "scheduledTime": "2:20 PM",
+      "actualTime": "1:56 PM",
+      "status": "Early"
+    },
+    {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
       "baggage": "1",
@@ -278,14 +286,6 @@
       "scheduledTime": "3:12 PM",
       "actualTime": "",
       "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Air Canada AC1390",
-      "from": "Ottawa",
-      "baggage": "4",
-      "scheduledTime": "3:20 PM",
-      "actualTime": "1:56 PM",
-      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6621",
