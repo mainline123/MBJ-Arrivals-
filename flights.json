@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T18:30:23.996Z",
+  "updated": "2026-12-13T18:45:18.135Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -116,7 +116,7 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:50 PM",
+      "actualTime": "1:31 PM",
       "status": "Delayed"
     },
     {
@@ -164,8 +164,8 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:26 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1146",
@@ -180,8 +180,8 @@
       "from": "Fort Lauderdale",
       "baggage": "7",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
