@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T17:30:23.969Z",
+  "updated": "2026-12-13T17:45:19.315Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -90,7 +90,7 @@
     {
       "airlineFlight": "American Airlines AA2943",
       "from": "Charlotte",
-      "baggage": "2",
+      "baggage": "5",
       "scheduledTime": "12:24 PM",
       "actualTime": "12:15 PM",
       "status": "Early"
@@ -124,7 +124,7 @@
       "from": "Atlanta",
       "baggage": "6",
       "scheduledTime": "12:54 PM",
-      "actualTime": "12:31 PM",
+      "actualTime": "12:35 PM",
       "status": "Early"
     },
     {
