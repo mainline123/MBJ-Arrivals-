@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-13T00:30:22.801Z",
+  "updated": "2026-12-13T00:45:21.985Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -409,7 +409,7 @@
       "checkInCounters": "43 - 54",
       "gate": "5",
       "scheduledTime": "6:20 PM",
-      "actualTime": "7:16 PM",
+      "actualTime": "7:42 PM",
       "status": "Delayed"
     },
     {
@@ -427,8 +427,8 @@
       "checkInCounters": "",
       "gate": "13",
       "scheduledTime": "7:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:28 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Transat TS487",
@@ -436,8 +436,8 @@
       "checkInCounters": "13 - 20",
       "gate": "12",
       "scheduledTime": "7:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2571",
