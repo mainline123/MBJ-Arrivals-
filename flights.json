@@ -5,20 +5,20 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T14:30:22.007Z",
+  "updated": "2026-12-13T14:45:19.802Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
       "from": "Fort Lauderdale",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "9:35 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:23 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "10:15 AM",
       "actualTime": "",
       "status": "On-Time"
