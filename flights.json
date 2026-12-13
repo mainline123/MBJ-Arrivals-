@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T19:45:19.681Z",
+  "updated": "2026-12-13T20:00:27.260Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -178,7 +178,7 @@
     {
       "airlineFlight": "Jet Blue B62427",
       "from": "Fort Lauderdale",
-      "baggage": "7",
+      "baggage": "4",
       "scheduledTime": "1:55 PM",
       "actualTime": "2:19 PM",
       "status": "Delayed"
@@ -218,7 +218,7 @@
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
-      "baggage": "3",
+      "baggage": "1",
       "scheduledTime": "2:27 PM",
       "actualTime": "2:37 PM",
       "status": "Delayed"
@@ -228,8 +228,8 @@
       "from": "Houston",
       "baggage": "7",
       "scheduledTime": "2:39 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:37 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC2110",
@@ -258,7 +258,7 @@
     {
       "airlineFlight": "American Airlines AA3228",
       "from": "Chicago",
-      "baggage": "5",
+      "baggage": "3",
       "scheduledTime": "2:53 PM",
       "actualTime": "2:30 PM",
       "status": "Early"
@@ -268,7 +268,7 @@
       "from": "Bogota",
       "baggage": "1",
       "scheduledTime": "3:08 PM",
-      "actualTime": "2:44 PM",
+      "actualTime": "2:54 PM",
       "status": "Early"
     },
     {
@@ -276,7 +276,7 @@
       "from": "Dusseldorf",
       "baggage": "",
       "scheduledTime": "3:10 PM",
-      "actualTime": "2:54 PM",
+      "actualTime": "3:00 PM",
       "status": "Early"
     },
     {
