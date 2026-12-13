@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T19:30:24.026Z",
+  "updated": "2026-12-13T19:45:19.681Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -194,7 +194,7 @@
     {
       "airlineFlight": "United Airlines UA1462",
       "from": "Newark",
-      "baggage": "6",
+      "baggage": "7",
       "scheduledTime": "2:14 PM",
       "actualTime": "2:04 PM",
       "status": "Early"
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "Air Canada AC1390",
       "from": "Ottawa",
-      "baggage": "4",
+      "baggage": "5",
       "scheduledTime": "2:20 PM",
       "actualTime": "2:03 PM",
       "status": "Early"
@@ -210,7 +210,7 @@
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "2:25 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -220,7 +220,7 @@
       "from": "Charlotte",
       "baggage": "3",
       "scheduledTime": "2:27 PM",
-      "actualTime": "2:36 PM",
+      "actualTime": "2:37 PM",
       "status": "Delayed"
     },
     {
@@ -260,7 +260,7 @@
       "from": "Chicago",
       "baggage": "5",
       "scheduledTime": "2:53 PM",
-      "actualTime": "2:33 PM",
+      "actualTime": "2:30 PM",
       "status": "Early"
     },
     {
@@ -268,7 +268,7 @@
       "from": "Bogota",
       "baggage": "1",
       "scheduledTime": "3:08 PM",
-      "actualTime": "2:29 PM",
+      "actualTime": "2:44 PM",
       "status": "Early"
     },
     {
