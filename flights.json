@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-12T23:45:18.850Z",
+  "updated": "2026-12-13T00:00:27.662Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -362,7 +362,7 @@
     {
       "airlineFlight": "West Jet WS2226",
       "from": "Calgary",
-      "baggage": "5",
+      "baggage": "7",
       "scheduledTime": "5:20 PM",
       "actualTime": "6:16 PM",
       "status": "Delayed"
