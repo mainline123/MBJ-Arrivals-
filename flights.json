@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T15:45:21.894Z",
+  "updated": "2026-12-13T16:00:26.997Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -124,8 +124,8 @@
       "from": "Atlanta",
       "baggage": "6",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:31 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Frontier Airlines F9125",
@@ -242,7 +242,7 @@
     {
       "airlineFlight": "BY114",
       "from": "Manchester",
-      "baggage": "7",
+      "baggage": "6",
       "scheduledTime": "2:45 PM",
       "actualTime": "4:30 PM",
       "status": "Delayed"
@@ -252,8 +252,8 @@
       "from": "Chicago",
       "baggage": "5",
       "scheduledTime": "2:53 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:25 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Wingo P57478",
@@ -266,7 +266,7 @@
     {
       "airlineFlight": "Condor DE3834",
       "from": "Dusseldorf",
-      "baggage": "6",
+      "baggage": "",
       "scheduledTime": "3:10 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -284,8 +284,8 @@
       "from": "Ottawa",
       "baggage": "4",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:56 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6621",
@@ -298,7 +298,7 @@
     {
       "airlineFlight": "4Y2004",
       "from": "Frankfurt",
-      "baggage": "6",
+      "baggage": "",
       "scheduledTime": "4:20 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -346,7 +346,7 @@
     {
       "airlineFlight": "Condor DE3758",
       "from": "Frankfurt",
-      "baggage": "6",
+      "baggage": "",
       "scheduledTime": "5:25 PM",
       "actualTime": "",
       "status": "On-Time"
