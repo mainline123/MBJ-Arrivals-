@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T18:00:27.259Z",
+  "updated": "2026-12-13T18:15:25.797Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -44,7 +44,7 @@
       "from": "Winnipeg",
       "baggage": "3",
       "scheduledTime": "11:45 AM",
-      "actualTime": "12:50 PM",
+      "actualTime": "12:59 PM",
       "status": "Delayed"
     },
     {
@@ -122,7 +122,7 @@
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
-      "baggage": "6",
+      "baggage": "3",
       "scheduledTime": "12:54 PM",
       "actualTime": "12:35 PM",
       "status": "Early"
@@ -148,7 +148,7 @@
       "from": "Philadelphia",
       "baggage": "4",
       "scheduledTime": "1:26 PM",
-      "actualTime": "12:58 PM",
+      "actualTime": "1:05 PM",
       "status": "Early"
     },
     {
