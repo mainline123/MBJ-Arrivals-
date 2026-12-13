@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T18:45:18.135Z",
+  "updated": "2026-12-13T19:00:29.625Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -114,7 +114,7 @@
     {
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "12:50 PM",
       "actualTime": "1:31 PM",
       "status": "Delayed"
@@ -130,7 +130,7 @@
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
-      "baggage": "2",
+      "baggage": "1",
       "scheduledTime": "1:17 PM",
       "actualTime": "1:20 PM",
       "status": "Delayed"
@@ -140,7 +140,7 @@
       "from": "Montreal",
       "baggage": "3",
       "scheduledTime": "1:25 PM",
-      "actualTime": "1:46 PM",
+      "actualTime": "1:44 PM",
       "status": "Delayed"
     },
     {
@@ -156,8 +156,8 @@
       "from": "Fort Lauderdale",
       "baggage": "1",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:44 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
@@ -186,9 +186,9 @@
     {
       "airlineFlight": "Delta Airlines DL1801",
       "from": "Atlanta",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "2:03 PM",
-      "actualTime": "1:36 PM",
+      "actualTime": "1:47 PM",
       "status": "Early"
     },
     {
