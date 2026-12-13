@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-13T16:00:26.997Z",
+  "updated": "2026-12-13T16:15:20.917Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -197,6 +197,15 @@
       "status": "On-Time"
     },
     {
+      "airlineFlight": "Air Canada AC1391",
+      "to": "Ottawa",
+      "checkInCounters": "55 - 64",
+      "gate": "8",
+      "scheduledTime": "3:20 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
       "airlineFlight": "United Airlines UA1206",
       "to": "Newark",
       "checkInCounters": "23 - 30",
@@ -215,19 +224,19 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "American Airlines AA2250",
-      "to": "Charlotte",
-      "checkInCounters": "65 - 78",
-      "gate": "10",
+      "airlineFlight": "Delta Airlines DL1800",
+      "to": "Atlanta",
+      "checkInCounters": "87 - 98",
+      "gate": "7",
       "scheduledTime": "3:28 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Delta Airlines DL1800",
-      "to": "Atlanta",
-      "checkInCounters": "87 - 98",
-      "gate": "7",
+      "airlineFlight": "American Airlines AA2250",
+      "to": "Charlotte",
+      "checkInCounters": "65 - 78",
+      "gate": "10",
       "scheduledTime": "3:28 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -283,15 +292,6 @@
       "checkInCounters": "13 - 20",
       "gate": "4",
       "scheduledTime": "4:12 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Air Canada AC1391",
-      "to": "Ottawa",
-      "checkInCounters": "55 - 64",
-      "gate": "8",
-      "scheduledTime": "4:20 PM",
       "actualTime": "",
       "status": "On-Time"
     },
