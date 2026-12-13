@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-13T22:30:24.139Z",
+  "updated": "2026-12-13T22:45:21.659Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -406,7 +406,7 @@
     {
       "airlineFlight": "Neos Spa NO736",
       "to": "Milan",
-      "checkInCounters": "23 - 30",
+      "checkInCounters": "81 - 88",
       "gate": "19",
       "scheduledTime": "9:00 PM",
       "actualTime": "",
