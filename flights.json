@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T17:45:19.315Z",
+  "updated": "2026-12-13T18:00:27.259Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -84,7 +84,7 @@
       "from": "Miami",
       "baggage": "5",
       "scheduledTime": "12:24 PM",
-      "actualTime": "12:58 PM",
+      "actualTime": "12:49 PM",
       "status": "Delayed"
     },
     {
@@ -268,16 +268,16 @@
       "from": "Bogota",
       "baggage": "1",
       "scheduledTime": "3:08 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:29 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Condor DE3834",
       "from": "Dusseldorf",
       "baggage": "",
       "scheduledTime": "3:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:54 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD747",
@@ -348,8 +348,8 @@
       "from": "Frankfurt",
       "baggage": "",
       "scheduledTime": "5:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:02 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD741",
