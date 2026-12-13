@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T18:15:25.797Z",
+  "updated": "2026-12-13T18:30:23.996Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -42,7 +42,7 @@
     {
       "airlineFlight": "West Jet WS2332",
       "from": "Winnipeg",
-      "baggage": "3",
+      "baggage": "2",
       "scheduledTime": "11:45 AM",
       "actualTime": "12:59 PM",
       "status": "Delayed"
@@ -132,8 +132,8 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "1:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:20 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1834",
