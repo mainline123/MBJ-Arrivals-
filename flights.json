@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T23:00:26.756Z",
+  "updated": "2026-12-14T23:15:20.871Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -100,7 +100,7 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "5:37 PM",
+      "actualTime": "6:11 PM",
       "status": "Delayed"
     },
     {
@@ -212,7 +212,7 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "2:45 PM",
-      "actualTime": "6:29 PM",
+      "actualTime": "8:00 PM",
       "status": "Delayed"
     },
     {
@@ -268,7 +268,7 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "4:57 PM",
-      "actualTime": "6:24 PM",
+      "actualTime": "6:05 PM",
       "status": "Delayed"
     },
     {
@@ -284,16 +284,16 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:25 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:07 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC2092",
