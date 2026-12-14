@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T19:45:23.332Z",
+  "updated": "2026-12-14T20:00:27.675Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -100,13 +100,13 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:33 PM",
+      "actualTime": "5:37 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "1",
+      "baggage": "",
       "scheduledTime": "12:50 PM",
       "actualTime": "5:50 PM",
       "status": "Delayed"
@@ -140,8 +140,8 @@
       "from": "Fort Lauderdale",
       "baggage": "1",
       "scheduledTime": "1:38 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2566",
@@ -156,7 +156,7 @@
       "from": "Chicago",
       "baggage": "4",
       "scheduledTime": "1:48 PM",
-      "actualTime": "2:10 PM",
+      "actualTime": "2:36 PM",
       "status": "Delayed"
     },
     {
@@ -204,7 +204,7 @@
       "from": "Baltimore",
       "baggage": "2",
       "scheduledTime": "2:25 PM",
-      "actualTime": "2:47 PM",
+      "actualTime": "3:21 PM",
       "status": "Delayed"
     },
     {
@@ -212,7 +212,7 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "2:45 PM",
-      "actualTime": "6:00 PM",
+      "actualTime": "6:29 PM",
       "status": "Delayed"
     },
     {
@@ -260,8 +260,8 @@
       "from": "New York",
       "baggage": "1",
       "scheduledTime": "4:52 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:04 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
@@ -300,14 +300,6 @@
       "from": "Edmonton",
       "baggage": "5",
       "scheduledTime": "6:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "PD745",
-      "from": "London",
-      "baggage": "3",
-      "scheduledTime": "7:01 PM",
       "actualTime": "",
       "status": "On-Time"
     }
