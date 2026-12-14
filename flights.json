@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T20:00:27.675Z",
+  "updated": "2026-12-14T20:15:21.380Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -300,6 +300,14 @@
       "from": "Edmonton",
       "baggage": "5",
       "scheduledTime": "6:55 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
+      "airlineFlight": "Condor DE4659",
+      "from": "Madrid",
+      "baggage": "",
+      "scheduledTime": "8:45 PM",
       "actualTime": "",
       "status": "On-Time"
     }
