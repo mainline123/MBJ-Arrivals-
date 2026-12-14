@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T19:30:26.108Z",
+  "updated": "2026-12-14T19:45:23.332Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -124,8 +124,8 @@
       "from": "Montreal",
       "baggage": "5",
       "scheduledTime": "12:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:45 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -178,7 +178,7 @@
     {
       "airlineFlight": "Delta Airlines DL1801",
       "from": "Atlanta",
-      "baggage": "7",
+      "baggage": "",
       "scheduledTime": "2:03 PM",
       "actualTime": "4:39 PM",
       "status": "Delayed"
