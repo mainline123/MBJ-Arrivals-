@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T22:00:27.230Z",
+  "updated": "2026-12-14T22:15:22.303Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -260,7 +260,7 @@
       "from": "New York",
       "baggage": "1",
       "scheduledTime": "4:52 PM",
-      "actualTime": "5:04 PM",
+      "actualTime": "5:06 PM",
       "status": "Delayed"
     },
     {
@@ -276,8 +276,8 @@
       "from": "Dallas",
       "baggage": "5",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:59 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",
