@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T18:00:27.903Z",
+  "updated": "2026-12-14T18:15:21.484Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -82,7 +82,7 @@
     {
       "airlineFlight": "West Jet WS2672",
       "from": "Toronto",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "12:25 PM",
       "actualTime": "12:42 PM",
       "status": "Delayed"
