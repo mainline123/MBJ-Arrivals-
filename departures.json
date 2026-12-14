@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-14T00:00:29.320Z",
+  "updated": "2026-12-14T00:15:20.890Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -388,8 +388,8 @@
     {
       "airlineFlight": "Condor DE3759",
       "to": "Frankfurt",
-      "checkInCounters": "81 - 86",
-      "gate": "13",
+      "checkInCounters": "",
+      "gate": "",
       "scheduledTime": "7:25 PM",
       "actualTime": "",
       "status": "On-Time"
