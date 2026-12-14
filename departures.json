@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-14T22:15:22.303Z",
+  "updated": "2026-12-14T22:30:24.663Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -157,7 +157,7 @@
       "checkInCounters": "31 - 40",
       "gate": "12",
       "scheduledTime": "2:45 PM",
-      "actualTime": "5:20 PM",
+      "actualTime": "5:25 PM",
       "status": "Delayed"
     },
     {
@@ -202,7 +202,7 @@
       "checkInCounters": "65 - 78",
       "gate": "9",
       "scheduledTime": "3:22 PM",
-      "actualTime": "5:16 PM",
+      "actualTime": "5:23 PM",
       "status": "Delayed"
     },
     {
@@ -263,7 +263,7 @@
       "airlineFlight": "Jet Blue B6326",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
-      "gate": "13",
+      "gate": "10",
       "scheduledTime": "5:20 PM",
       "actualTime": "7:15 PM",
       "status": "Delayed"
@@ -344,7 +344,7 @@
       "airlineFlight": "Condor DE3759",
       "to": "Frankfurt",
       "checkInCounters": "79 - 86",
-      "gate": "",
+      "gate": "19",
       "scheduledTime": "11:15 PM",
       "actualTime": "",
       "status": "On-Time"
