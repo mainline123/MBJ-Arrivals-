@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T18:30:29.369Z",
+  "updated": "2026-12-14T18:45:20.798Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -132,8 +132,8 @@
       "from": "Philadelphia",
       "baggage": "2",
       "scheduledTime": "1:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:32 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6779",
