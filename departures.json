@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-14T19:15:24.228Z",
+  "updated": "2026-12-14T19:30:26.108Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -121,8 +121,8 @@
       "checkInCounters": "87 - 98",
       "gate": "6",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:26 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2673",
@@ -136,8 +136,8 @@
     {
       "airlineFlight": "Delta Airlines DL1928",
       "to": "Atlanta",
-      "checkInCounters": "87 - 98",
-      "gate": "19",
+      "checkInCounters": "",
+      "gate": "",
       "scheduledTime": "2:19 PM",
       "actualTime": "3:05 PM",
       "status": "Delayed"
@@ -283,8 +283,8 @@
       "checkInCounters": "13 - 20",
       "gate": "9",
       "scheduledTime": "5:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:37 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1285",

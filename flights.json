@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T19:15:24.228Z",
+  "updated": "2026-12-14T19:30:26.108Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -114,7 +114,7 @@
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
-      "baggage": "6",
+      "baggage": "",
       "scheduledTime": "12:54 PM",
       "actualTime": "1:40 PM",
       "status": "Delayed"
@@ -188,8 +188,8 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:17 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
@@ -244,8 +244,8 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "4:42 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:34 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "LP2446",
