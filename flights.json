@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T21:15:20.361Z",
+  "updated": "2026-12-14T21:30:24.376Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -196,7 +196,7 @@
       "from": "Charlotte",
       "baggage": "1",
       "scheduledTime": "2:22 PM",
-      "actualTime": "4:28 PM",
+      "actualTime": "4:16 PM",
       "status": "Delayed"
     },
     {
@@ -236,8 +236,8 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "4:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD747",
@@ -268,8 +268,8 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:24 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2677",
