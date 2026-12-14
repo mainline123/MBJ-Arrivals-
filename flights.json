@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-13T23:45:20.914Z",
+  "updated": "2026-12-14T00:00:29.320Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -356,8 +356,8 @@
       "from": "Ottawa",
       "baggage": "5",
       "scheduledTime": "6:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:57 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Neos Spa NO736",
