@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T00:45:24.219Z",
+  "updated": "2026-12-14T01:00:27.075Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -364,8 +364,8 @@
       "from": "Milan",
       "baggage": "6",
       "scheduledTime": "7:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:46 PM",
+      "status": "Delayed"
     }
   ]
 }
