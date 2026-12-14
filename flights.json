@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T14:45:27.326Z",
+  "updated": "2026-12-14T15:00:31.836Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -36,8 +36,8 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "12:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:35 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA2126",
@@ -84,8 +84,8 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:42 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
