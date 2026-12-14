@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T18:15:21.484Z",
+  "updated": "2026-12-14T18:30:29.369Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -76,7 +76,7 @@
       "from": "Charlotte",
       "baggage": "4",
       "scheduledTime": "12:24 PM",
-      "actualTime": "1:24 PM",
+      "actualTime": "1:27 PM",
       "status": "Delayed"
     },
     {
