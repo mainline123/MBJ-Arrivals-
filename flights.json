@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-14T21:30:24.376Z",
+  "updated": "2026-12-14T21:45:23.208Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -138,7 +138,7 @@
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "Fort Lauderdale",
-      "baggage": "1",
+      "baggage": "3",
       "scheduledTime": "1:38 PM",
       "actualTime": "4:13 PM",
       "status": "Delayed"
@@ -220,7 +220,7 @@
       "from": "Chicago",
       "baggage": "1",
       "scheduledTime": "2:53 PM",
-      "actualTime": "4:44 PM",
+      "actualTime": "4:38 PM",
       "status": "Delayed"
     },
     {
