@@ -5,15 +5,15 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T14:45:24.678Z",
+  "updated": "2026-12-15T15:00:32.588Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "9:35 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:38 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1651",
@@ -26,7 +26,7 @@
     {
       "airlineFlight": "Southwest Airlines WN8805",
       "from": "Orlando",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "10:30 AM",
       "actualTime": "9:42 AM",
       "status": "Early"
@@ -188,8 +188,8 @@
       "from": "Montreal",
       "baggage": "3",
       "scheduledTime": "2:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:15 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
