@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T16:30:29.091Z",
+  "updated": "2026-12-15T16:45:26.916Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -20,7 +20,7 @@
       "from": "Miami",
       "baggage": "6",
       "scheduledTime": "10:15 AM",
-      "actualTime": "11:46 AM",
+      "actualTime": "12:51 PM",
       "status": "Delayed"
     },
     {
@@ -44,8 +44,8 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "11:15 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:32 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
@@ -68,8 +68,8 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "12:16 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:44 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61327",
