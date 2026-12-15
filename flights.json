@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T02:45:25.731Z",
+  "updated": "2026-12-15T03:00:27.055Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -308,8 +308,8 @@
       "from": "Madrid",
       "baggage": "",
       "scheduledTime": "8:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:50 PM",
+      "status": "Delayed"
     }
   ]
 }
