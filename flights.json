@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T21:15:18.963Z",
+  "updated": "2026-12-15T21:30:25.214Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -250,7 +250,7 @@
     {
       "airlineFlight": "Wingo P57482",
       "from": "Medellin",
-      "baggage": "4",
+      "baggage": "1",
       "scheduledTime": "3:29 PM",
       "actualTime": "3:52 PM",
       "status": "Delayed"
@@ -260,7 +260,7 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "4:06 PM",
-      "actualTime": "6:00 PM",
+      "actualTime": "6:10 PM",
       "status": "Delayed"
     },
     {
@@ -268,8 +268,8 @@
       "from": "New York",
       "baggage": "5",
       "scheduledTime": "4:52 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
