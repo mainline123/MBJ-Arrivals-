@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-15T20:00:34.183Z",
+  "updated": "2026-12-15T20:15:22.746Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -175,16 +175,16 @@
       "checkInCounters": "43 - 54",
       "gate": "3",
       "scheduledTime": "2:35 PM",
-      "actualTime": "3:37 PM",
+      "actualTime": "3:40 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62126",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
-      "gate": "19",
+      "gate": "10",
       "scheduledTime": "2:45 PM",
-      "actualTime": "4:08 PM",
+      "actualTime": "3:45 PM",
       "status": "Delayed"
     },
     {
@@ -245,7 +245,7 @@
       "airlineFlight": "Southwest Airlines WN293",
       "to": "Orlando",
       "checkInCounters": "107 - 118",
-      "gate": "",
+      "gate": "1",
       "scheduledTime": "3:45 PM",
       "actualTime": "4:30 PM",
       "status": "Delayed"
@@ -272,7 +272,7 @@
       "airlineFlight": "Jet Blue B6922",
       "to": "Orlando",
       "checkInCounters": "",
-      "gate": "10",
+      "gate": "19",
       "scheduledTime": "4:30 PM",
       "actualTime": "6:07 PM",
       "status": "Delayed"
