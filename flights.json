@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T21:00:31.661Z",
+  "updated": "2026-12-15T21:15:18.963Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -162,7 +162,7 @@
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "Fort Lauderdale",
-      "baggage": "2",
+      "baggage": "4",
       "scheduledTime": "1:38 PM",
       "actualTime": "3:20 PM",
       "status": "Delayed"
@@ -218,7 +218,7 @@
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
-      "baggage": "2",
+      "baggage": "7",
       "scheduledTime": "2:25 PM",
       "actualTime": "2:53 PM",
       "status": "Delayed"
@@ -234,7 +234,7 @@
     {
       "airlineFlight": "Southwest Airlines WN292",
       "from": "Orlando",
-      "baggage": "2",
+      "baggage": "6",
       "scheduledTime": "2:45 PM",
       "actualTime": "3:32 PM",
       "status": "Delayed"
@@ -260,8 +260,8 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "4:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:00 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
