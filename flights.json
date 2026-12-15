@@ -5,14 +5,14 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T15:30:29.236Z",
+  "updated": "2026-12-15T15:45:20.729Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "9:35 AM",
-      "actualTime": "10:38 AM",
+      "actualTime": "10:39 AM",
       "status": "Delayed"
     },
     {
