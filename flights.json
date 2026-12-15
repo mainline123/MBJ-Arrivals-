@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T19:30:23.370Z",
+  "updated": "2026-12-15T19:45:21.567Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -76,7 +76,7 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "12:17 PM",
-      "actualTime": "1:56 PM",
+      "actualTime": "2:00 PM",
       "status": "Delayed"
     },
     {
@@ -116,13 +116,13 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:57 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "12:50 PM",
       "actualTime": "1:56 PM",
       "status": "Delayed"
@@ -140,7 +140,7 @@
       "from": "Philadelphia",
       "baggage": "2",
       "scheduledTime": "1:26 PM",
-      "actualTime": "1:55 PM",
+      "actualTime": "2:16 PM",
       "status": "Delayed"
     },
     {
@@ -148,7 +148,7 @@
       "from": "Toronto",
       "baggage": "1",
       "scheduledTime": "1:30 PM",
-      "actualTime": "2:05 PM",
+      "actualTime": "2:11 PM",
       "status": "Delayed"
     },
     {
@@ -172,8 +172,8 @@
       "from": "Chicago",
       "baggage": "5",
       "scheduledTime": "1:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:28 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62427",
@@ -210,7 +210,7 @@
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
-      "baggage": "1",
+      "baggage": "5",
       "scheduledTime": "2:22 PM",
       "actualTime": "",
       "status": "On-Time"
