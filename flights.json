@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T18:15:22.117Z",
+  "updated": "2026-12-15T18:30:23.909Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -18,7 +18,7 @@
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "6",
+      "baggage": "5",
       "scheduledTime": "10:15 AM",
       "actualTime": "12:55 PM",
       "status": "Delayed"
@@ -114,7 +114,7 @@
     {
       "airlineFlight": "Air Canada AC2304",
       "from": "Toronto",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -124,16 +124,16 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:40 PM",
+      "actualTime": "1:59 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
-      "baggage": "6",
+      "baggage": "4",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:07 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
