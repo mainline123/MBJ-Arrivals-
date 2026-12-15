@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-15T20:45:23.890Z",
+  "updated": "2026-12-15T21:00:31.661Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -247,7 +247,7 @@
       "checkInCounters": "107 - 118",
       "gate": "1",
       "scheduledTime": "3:45 PM",
-      "actualTime": "4:30 PM",
+      "actualTime": "4:32 PM",
       "status": "Delayed"
     },
     {
@@ -265,8 +265,8 @@
       "checkInCounters": "99 - 106",
       "gate": "4",
       "scheduledTime": "4:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:42 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6922",
@@ -274,7 +274,7 @@
       "checkInCounters": "",
       "gate": "19",
       "scheduledTime": "4:30 PM",
-      "actualTime": "6:07 PM",
+      "actualTime": "6:12 PM",
       "status": "Delayed"
     },
     {
@@ -334,7 +334,7 @@
     {
       "airlineFlight": "TUI Fly - NL OR511",
       "to": "Amsterdam",
-      "checkInCounters": "99 - 106",
+      "checkInCounters": "79 - 86",
       "gate": "19",
       "scheduledTime": "7:05 PM",
       "actualTime": "",
