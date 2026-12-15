@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-15T12:30:31.080Z",
+  "updated": "2026-12-15T12:45:21.647Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -106,7 +106,7 @@
     {
       "airlineFlight": "Air Canada AC2304",
       "from": "Toronto",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -115,14 +115,6 @@
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
       "baggage": "1",
-      "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Air Canada AC1804",
-      "from": "Toronto",
-      "baggage": "5",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -250,7 +242,7 @@
     {
       "airlineFlight": "Wingo P57482",
       "from": "Medellin",
-      "baggage": "",
+      "baggage": "4",
       "scheduledTime": "3:29 PM",
       "actualTime": "",
       "status": "On-Time"
