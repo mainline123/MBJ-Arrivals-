@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T18:45:22.206Z",
+  "updated": "2026-12-16T19:00:27.010Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -146,7 +146,7 @@
     {
       "airlineFlight": "PD747",
       "from": "Toronto",
-      "baggage": "4",
+      "baggage": "1",
       "scheduledTime": "1:15 PM",
       "actualTime": "1:40 PM",
       "status": "Delayed"
@@ -178,7 +178,7 @@
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "Fort Lauderdale",
-      "baggage": "2",
+      "baggage": "4",
       "scheduledTime": "1:38 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -212,8 +212,8 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "2:03 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:58 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1462",
