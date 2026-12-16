@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T18:30:23.574Z",
+  "updated": "2026-12-16T18:45:22.206Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -148,7 +148,7 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "1:15 PM",
-      "actualTime": "1:46 PM",
+      "actualTime": "1:40 PM",
       "status": "Delayed"
     },
     {
@@ -172,8 +172,8 @@
       "from": "Toronto",
       "baggage": "1",
       "scheduledTime": "1:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:02 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6779",
@@ -188,16 +188,16 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:28 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1146",
       "from": "Chicago",
       "baggage": "6",
       "scheduledTime": "1:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:37 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B62427",
