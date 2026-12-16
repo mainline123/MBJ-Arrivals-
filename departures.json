@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-16T18:00:37.368Z",
+  "updated": "2026-12-16T18:15:20.849Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA4321",
@@ -130,8 +130,8 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1805",
@@ -191,7 +191,7 @@
       "airlineFlight": "American Airlines AA2939",
       "to": "Philadelphia",
       "checkInCounters": "65 - 78",
-      "gate": "10",
+      "gate": "15",
       "scheduledTime": "2:26 PM",
       "actualTime": "",
       "status": "On-Time"

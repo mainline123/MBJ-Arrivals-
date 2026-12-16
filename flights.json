@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T18:00:37.368Z",
+  "updated": "2026-12-16T18:15:20.849Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -74,7 +74,7 @@
     {
       "airlineFlight": "Jet Blue B61327",
       "from": "Fort Lauderdale",
-      "baggage": "4",
+      "baggage": "3",
       "scheduledTime": "12:17 PM",
       "actualTime": "12:34 PM",
       "status": "Delayed"
@@ -116,8 +116,8 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1804",
@@ -132,16 +132,16 @@
       "from": "Atlanta",
       "baggage": "6",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:50 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2914",
       "from": "Montreal",
       "baggage": "3",
       "scheduledTime": "1:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD747",
@@ -156,7 +156,7 @@
       "from": "Montreal",
       "baggage": "5",
       "scheduledTime": "1:25 PM",
-      "actualTime": "1:00 PM",
+      "actualTime": "1:06 PM",
       "status": "Early"
     },
     {
