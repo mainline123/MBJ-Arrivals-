@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-16T05:45:21.643Z",
+  "updated": "2026-12-16T06:00:29.519Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA4321",
