@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-16T03:30:24.388Z",
+  "updated": "2026-12-16T03:45:21.552Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
