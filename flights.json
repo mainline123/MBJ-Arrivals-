@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T19:00:27.010Z",
+  "updated": "2026-12-16T19:15:28.021Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -122,7 +122,7 @@
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "1",
+      "baggage": "6",
       "scheduledTime": "12:50 PM",
       "actualTime": "1:50 PM",
       "status": "Delayed"
@@ -180,8 +180,8 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "1:38 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:49 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2566",
