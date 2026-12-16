@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T23:30:28.501Z",
+  "updated": "2026-12-16T23:38:09.009Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -276,7 +276,7 @@
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "5:50 PM",
+      "actualTime": "5:46 PM",
       "status": "Delayed"
     },
     {
@@ -300,8 +300,8 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:12 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2677",
@@ -316,8 +316,8 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:06 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD741",
