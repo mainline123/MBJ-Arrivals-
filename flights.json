@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T16:00:31.777Z",
+  "updated": "2026-12-16T16:15:21.791Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -34,10 +34,10 @@
     {
       "airlineFlight": "Air Transat TS516",
       "from": "Toronto",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "11:15 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:06 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
