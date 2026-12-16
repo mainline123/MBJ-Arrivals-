@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T21:30:26.546Z",
+  "updated": "2026-12-16T21:45:20.626Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -284,16 +284,16 @@
       "from": "Edmonton",
       "baggage": "2",
       "scheduledTime": "4:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:33 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
-      "baggage": "5",
+      "baggage": "4",
       "scheduledTime": "4:52 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:44 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
@@ -306,10 +306,10 @@
     {
       "airlineFlight": "American Airlines AA2677",
       "from": "Dallas",
-      "baggage": "4",
+      "baggage": "5",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:38 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",
@@ -332,8 +332,8 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:20 PM",
+      "status": "Delayed"
     }
   ]
 }
