@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T19:30:27.052Z",
+  "updated": "2026-12-16T19:45:19.771Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -164,8 +164,8 @@
       "from": "Philadelphia",
       "baggage": "7",
       "scheduledTime": "1:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:06 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "F82648",
@@ -218,7 +218,7 @@
     {
       "airlineFlight": "United Airlines UA1462",
       "from": "Newark",
-      "baggage": "6",
+      "baggage": "7",
       "scheduledTime": "2:14 PM",
       "actualTime": "2:19 PM",
       "status": "Delayed"
@@ -226,10 +226,10 @@
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
-      "baggage": "1",
+      "baggage": "5",
       "scheduledTime": "2:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:33 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
@@ -244,8 +244,8 @@
       "from": "Manchester",
       "baggage": "7",
       "scheduledTime": "2:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:30 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
@@ -260,8 +260,8 @@
       "from": "Chicago",
       "baggage": "5",
       "scheduledTime": "2:53 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:28 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6621",
