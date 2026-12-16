@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-16T15:15:25.823Z",
+  "updated": "2026-12-16T15:30:30.187Z",
   "flights": [
     {
       "airlineFlight": "American Airlines AA4321",
@@ -139,8 +139,8 @@
       "checkInCounters": "55 - 64",
       "gate": "13",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:20 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1957",
