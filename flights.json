@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T19:45:19.771Z",
+  "updated": "2026-12-16T20:00:29.790Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -204,7 +204,7 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:39 PM",
+      "actualTime": "2:46 PM",
       "status": "Delayed"
     },
     {
@@ -242,7 +242,7 @@
     {
       "airlineFlight": "BY138",
       "from": "Manchester",
-      "baggage": "7",
+      "baggage": "6",
       "scheduledTime": "2:35 PM",
       "actualTime": "2:30 PM",
       "status": "Early"
