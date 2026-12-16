@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-16T00:45:22.460Z",
+  "updated": "2026-12-16T01:00:30.229Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -260,7 +260,7 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "4:06 PM",
-      "actualTime": "6:10 PM",
+      "actualTime": "6:15 PM",
       "status": "Delayed"
     },
     {
@@ -276,31 +276,31 @@
       "from": "Atlanta",
       "baggage": "2",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:58 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2677",
       "from": "Dallas",
       "baggage": "3",
       "scheduledTime": "5:07 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:01 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2226",
       "from": "Calgary",
       "baggage": "4",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:19 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "TUI Fly - NL OR511",
       "from": "Amsterdam",
       "baggage": "6",
       "scheduledTime": "5:45 PM",
-      "actualTime": "5:55 PM",
+      "actualTime": "5:52 PM",
       "status": "Delayed"
     },
     {
@@ -308,8 +308,8 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:46 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2814",
