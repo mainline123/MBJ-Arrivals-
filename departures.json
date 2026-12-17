@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-17T15:30:31.222Z",
+  "updated": "2026-12-17T15:45:24.759Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -22,8 +22,8 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "10:40 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:37 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA550",
@@ -355,6 +355,15 @@
       "checkInCounters": "87 - 98",
       "gate": "19",
       "scheduledTime": "6:12 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
+      "airlineFlight": "American Airlines AA1238",
+      "to": "Miami",
+      "checkInCounters": "65 - 78",
+      "gate": "",
+      "scheduledTime": "6:20 PM",
       "actualTime": "",
       "status": "On-Time"
     },
