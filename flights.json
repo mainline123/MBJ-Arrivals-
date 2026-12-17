@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T18:15:20.532Z",
+  "updated": "2026-12-17T18:30:42.160Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -130,7 +130,7 @@
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "6",
+      "baggage": "4",
       "scheduledTime": "12:50 PM",
       "actualTime": "12:45 PM",
       "status": "Early"
@@ -162,7 +162,7 @@
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "New York",
-      "baggage": "4",
+      "baggage": "5",
       "scheduledTime": "1:21 PM",
       "actualTime": "1:07 PM",
       "status": "Early"
@@ -180,16 +180,16 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "1:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:27 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "1:44 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:28 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
