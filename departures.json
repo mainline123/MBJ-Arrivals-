@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-17T17:15:39.051Z",
+  "updated": "2026-12-17T17:30:25.351Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -58,8 +58,8 @@
       "checkInCounters": "1 - 8",
       "gate": "13",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:20 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Wingo P57483",
@@ -85,8 +85,8 @@
       "checkInCounters": "115 - 126",
       "gate": "3",
       "scheduledTime": "1:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:16 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -101,10 +101,10 @@
       "airlineFlight": "Jet Blue B6780",
       "to": "New York",
       "checkInCounters": "31 - 40",
-      "gate": "16",
+      "gate": "",
       "scheduledTime": "1:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS9467",
@@ -157,8 +157,8 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:13 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1957",
