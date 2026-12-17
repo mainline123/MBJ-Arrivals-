@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T16:30:46.840Z",
+  "updated": "2026-12-17T16:45:20.980Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -84,8 +84,8 @@
       "from": "New York",
       "baggage": "6",
       "scheduledTime": "12:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:42 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA2126",
