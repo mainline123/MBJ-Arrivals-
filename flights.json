@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T21:00:30.922Z",
+  "updated": "2026-12-17T21:15:43.336Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -316,7 +316,7 @@
       "from": "Boston",
       "baggage": "5",
       "scheduledTime": "3:20 PM",
-      "actualTime": "4:08 PM",
+      "actualTime": "4:10 PM",
       "status": "Delayed"
     },
     {
@@ -324,8 +324,8 @@
       "from": "Washington",
       "baggage": "5",
       "scheduledTime": "4:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:07 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "LP2446",
