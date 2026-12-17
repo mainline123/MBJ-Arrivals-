@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T23:30:26.785Z",
+  "updated": "2026-12-17T23:45:30.147Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -340,16 +340,16 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:34 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2812",
       "from": "Dallas",
       "baggage": "5",
       "scheduledTime": "5:11 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:57 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6479",
