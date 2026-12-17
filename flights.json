@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T19:45:22.054Z",
+  "updated": "2026-12-17T20:00:30.982Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -196,7 +196,7 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:45 PM",
-      "actualTime": "2:46 PM",
+      "actualTime": "2:28 PM",
       "status": "Delayed"
     },
     {
@@ -236,7 +236,7 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "2:19 PM",
-      "actualTime": "3:30 PM",
+      "actualTime": "3:56 PM",
       "status": "Delayed"
     },
     {
@@ -316,8 +316,8 @@
       "from": "Boston",
       "baggage": "5",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:08 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1519",
