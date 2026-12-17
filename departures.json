@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-17T16:15:21.544Z",
+  "updated": "2026-12-17T16:30:46.840Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -40,8 +40,8 @@
       "checkInCounters": "65 - 78",
       "gate": "12",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:19 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD748",
