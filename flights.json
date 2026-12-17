@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T17:45:22.711Z",
+  "updated": "2026-12-17T18:00:26.923Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -132,8 +132,8 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:45 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
@@ -156,8 +156,8 @@
       "from": "Philadelphia",
       "baggage": "3",
       "scheduledTime": "1:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:52 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6779",
@@ -170,7 +170,7 @@
     {
       "airlineFlight": "West Jet WS2914",
       "from": "Montreal",
-      "baggage": "2",
+      "baggage": "6",
       "scheduledTime": "1:30 PM",
       "actualTime": "12:29 PM",
       "status": "Early"
