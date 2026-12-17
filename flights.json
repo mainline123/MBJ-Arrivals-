@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T20:15:27.347Z",
+  "updated": "2026-12-17T20:30:30.399Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -308,8 +308,8 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "3:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:25 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61193",
