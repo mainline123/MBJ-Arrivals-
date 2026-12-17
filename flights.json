@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T17:30:25.351Z",
+  "updated": "2026-12-17T17:45:22.711Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -148,8 +148,8 @@
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "12:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:34 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -172,8 +172,8 @@
       "from": "Montreal",
       "baggage": "2",
       "scheduledTime": "1:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:29 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "F82648",
@@ -268,8 +268,8 @@
       "from": "Chicago",
       "baggage": "7",
       "scheduledTime": "2:32 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
