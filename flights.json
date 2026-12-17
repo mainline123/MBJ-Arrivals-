@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T16:00:34.355Z",
+  "updated": "2026-12-17T16:15:21.544Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -44,8 +44,8 @@
       "from": "Panama City",
       "baggage": "1",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:10 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD747",
@@ -128,17 +128,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN272",
-      "from": "Orlando",
-      "baggage": "2",
+      "airlineFlight": "Air Canada AC1804",
+      "from": "Toronto",
+      "baggage": "6",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC1804",
-      "from": "Toronto",
-      "baggage": "6",
+      "airlineFlight": "Southwest Airlines WN272",
+      "from": "Orlando",
+      "baggage": "2",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -168,17 +168,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "F82648",
-      "from": "Toronto",
-      "baggage": "1",
+      "airlineFlight": "West Jet WS2914",
+      "from": "Montreal",
+      "baggage": "2",
       "scheduledTime": "1:30 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "West Jet WS2914",
-      "from": "Montreal",
-      "baggage": "2",
+      "airlineFlight": "F82648",
+      "from": "Toronto",
+      "baggage": "6",
       "scheduledTime": "1:30 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -196,6 +196,14 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:45 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
+      "airlineFlight": "United Airlines UA1146",
+      "from": "Chicago",
+      "baggage": "1",
+      "scheduledTime": "1:48 PM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -304,6 +312,14 @@
       "status": "On-Time"
     },
     {
+      "airlineFlight": "United Airlines UA1519",
+      "from": "Washington",
+      "baggage": "5",
+      "scheduledTime": "4:19 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
       "airlineFlight": "LP2446",
       "from": "Lima",
       "baggage": "6",
@@ -322,7 +338,7 @@
     {
       "airlineFlight": "American Airlines AA2812",
       "from": "Dallas",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "5:11 PM",
       "actualTime": "",
       "status": "On-Time"
