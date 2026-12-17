@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T00:30:20.963Z",
+  "updated": "2026-12-17T00:45:25.188Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61727",
@@ -324,8 +324,8 @@
       "from": "Ottawa",
       "baggage": "5",
       "scheduledTime": "6:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:43 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2568",
