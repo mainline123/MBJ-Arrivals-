@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T19:30:22.362Z",
+  "updated": "2026-12-17T19:45:22.054Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -236,8 +236,8 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "2:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
@@ -258,7 +258,7 @@
     {
       "airlineFlight": "Air Canada AC1478",
       "from": "Halifax",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "2:30 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -270,6 +270,14 @@
       "scheduledTime": "2:32 PM",
       "actualTime": "4:05 PM",
       "status": "Delayed"
+    },
+    {
+      "airlineFlight": "United Airlines UA1163",
+      "from": "Houston",
+      "baggage": "",
+      "scheduledTime": "2:39 PM",
+      "actualTime": "",
+      "status": "On-Time"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
