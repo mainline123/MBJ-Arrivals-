@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-17T18:00:26.923Z",
+  "updated": "2026-12-17T18:15:20.532Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -94,16 +94,16 @@
       "checkInCounters": "65 - 78",
       "gate": "15",
       "scheduledTime": "1:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:05 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6780",
       "to": "New York",
       "checkInCounters": "31 - 40",
-      "gate": "",
+      "gate": "16",
       "scheduledTime": "1:22 PM",
-      "actualTime": "2:22 PM",
+      "actualTime": "3:05 PM",
       "status": "Delayed"
     },
     {
@@ -235,8 +235,8 @@
     {
       "airlineFlight": "Jet Blue B6922",
       "to": "Orlando",
-      "checkInCounters": "31 - 40",
-      "gate": "16",
+      "checkInCounters": "",
+      "gate": "",
       "scheduledTime": "3:00 PM",
       "actualTime": "",
       "status": "On-Time"

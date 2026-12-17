@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T18:00:26.923Z",
+  "updated": "2026-12-17T18:15:20.532Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -100,7 +100,7 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "12:17 PM",
-      "actualTime": "1:17 PM",
+      "actualTime": "2:00 PM",
       "status": "Delayed"
     },
     {
@@ -164,8 +164,8 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "1:21 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:07 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2914",
@@ -210,7 +210,7 @@
     {
       "airlineFlight": "Jet Blue B62427",
       "from": "Fort Lauderdale",
-      "baggage": "3",
+      "baggage": "",
       "scheduledTime": "1:55 PM",
       "actualTime": "",
       "status": "On-Time"
