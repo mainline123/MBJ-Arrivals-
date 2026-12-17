@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-16T23:45:23.996Z",
+  "updated": "2026-12-17T00:00:33.962Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B626",
@@ -328,8 +328,8 @@
       "checkInCounters": "65 - 78",
       "gate": "7",
       "scheduledTime": "6:12 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:35 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -337,8 +337,8 @@
       "checkInCounters": "87 - 98",
       "gate": "4",
       "scheduledTime": "6:12 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:47 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6580",
