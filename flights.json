@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T17:00:30.271Z",
+  "updated": "2026-12-17T17:15:39.051Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -60,7 +60,7 @@
       "from": "Medellin",
       "baggage": "3",
       "scheduledTime": "11:46 AM",
-      "actualTime": "11:56 AM",
+      "actualTime": "12:03 PM",
       "status": "Delayed"
     },
     {
@@ -116,8 +116,8 @@
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "12:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:13 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2943",
