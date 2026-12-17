@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T20:45:22.373Z",
+  "updated": "2026-12-17T20:58:50.039Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -236,7 +236,7 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "2:19 PM",
-      "actualTime": "3:56 PM",
+      "actualTime": "3:54 PM",
       "status": "Delayed"
     },
     {
@@ -268,7 +268,7 @@
       "from": "Chicago",
       "baggage": "7",
       "scheduledTime": "2:32 PM",
-      "actualTime": "4:05 PM",
+      "actualTime": "3:50 PM",
       "status": "Delayed"
     },
     {
