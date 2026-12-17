@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T20:00:30.982Z",
+  "updated": "2026-12-17T20:15:27.347Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -228,7 +228,7 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "2:14 PM",
-      "actualTime": "2:55 PM",
+      "actualTime": "3:00 PM",
       "status": "Delayed"
     },
     {
@@ -244,24 +244,24 @@
       "from": "Charlotte",
       "baggage": "1",
       "scheduledTime": "2:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:19 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
       "baggage": "2",
       "scheduledTime": "2:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:15 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1478",
       "from": "Halifax",
       "baggage": "6",
       "scheduledTime": "2:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:08 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA3228",
@@ -274,34 +274,34 @@
     {
       "airlineFlight": "United Airlines UA1163",
       "from": "Houston",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "2:39 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:29 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:19 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6621",
       "from": "Orlando",
       "baggage": "4",
       "scheduledTime": "2:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:43 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Wingo P57478",
       "from": "Bogota",
-      "baggage": "1",
+      "baggage": "5",
       "scheduledTime": "3:03 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:46 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "BY036",
