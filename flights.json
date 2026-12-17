@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T16:45:20.980Z",
+  "updated": "2026-12-17T16:59:53.970Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -60,24 +60,24 @@
       "from": "Medellin",
       "baggage": "3",
       "scheduledTime": "11:46 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:56 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1311",
       "from": "Miami",
       "baggage": "5",
       "scheduledTime": "11:59 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:55 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
       "from": "Baltimore",
       "baggage": "2",
       "scheduledTime": "12:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -92,8 +92,8 @@
       "from": "Newark",
       "baggage": "1",
       "scheduledTime": "12:13 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:58 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61327",
@@ -196,8 +196,8 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:46 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1146",
@@ -228,8 +228,8 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1651",

@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-17T16:45:20.980Z",
+  "updated": "2026-12-17T16:59:53.970Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -211,8 +211,8 @@
       "checkInCounters": "43 - 54",
       "gate": "6",
       "scheduledTime": "2:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:51 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1160",
@@ -256,8 +256,8 @@
       "checkInCounters": "23 - 30",
       "gate": "3",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
