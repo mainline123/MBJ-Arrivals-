@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-17T18:45:22.089Z",
+  "updated": "2026-12-17T19:00:33.771Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -166,8 +166,8 @@
       "checkInCounters": "87 - 98",
       "gate": "7",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:50 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -190,8 +190,8 @@
     {
       "airlineFlight": "Jet Blue B62126",
       "to": "Fort Lauderdale",
-      "checkInCounters": "31 - 40",
-      "gate": "15",
+      "checkInCounters": "",
+      "gate": "",
       "scheduledTime": "2:26 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -235,7 +235,7 @@
     {
       "airlineFlight": "Jet Blue B6922",
       "to": "Orlando",
-      "checkInCounters": "",
+      "checkInCounters": "31 - 40",
       "gate": "",
       "scheduledTime": "3:00 PM",
       "actualTime": "",

@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T18:45:22.089Z",
+  "updated": "2026-12-17T19:00:33.771Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -204,8 +204,8 @@
       "from": "Chicago",
       "baggage": "1",
       "scheduledTime": "1:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62427",
@@ -220,8 +220,8 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "2:03 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:48 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1462",
