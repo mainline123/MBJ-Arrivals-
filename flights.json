@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T15:15:23.724Z",
+  "updated": "2026-12-17T15:30:31.222Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -25,7 +25,7 @@
     },
     {
       "airlineFlight": "American Airlines AA550",
-      "from": "Miami",
+      "from": "Charlotte",
       "baggage": "5",
       "scheduledTime": "10:11 AM",
       "actualTime": "10:02 AM",
@@ -36,8 +36,8 @@
       "from": "Miami",
       "baggage": "6",
       "scheduledTime": "10:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:24 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Copa Airlines CM146",
