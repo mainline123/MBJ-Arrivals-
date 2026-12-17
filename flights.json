@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-17T15:00:30.702Z",
+  "updated": "2026-12-17T15:15:23.724Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -28,8 +28,8 @@
       "from": "Miami",
       "baggage": "5",
       "scheduledTime": "10:11 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:02 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1277",
