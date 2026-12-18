@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T21:30:30.739Z",
+  "updated": "2026-12-18T21:45:25.732Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -398,7 +398,7 @@
       "airlineFlight": "PD746",
       "to": "London",
       "checkInCounters": "13 - 20",
-      "gate": "4",
+      "gate": "16",
       "scheduledTime": "8:00 PM",
       "actualTime": "",
       "status": "On-Time"
