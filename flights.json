@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T19:15:34.036Z",
+  "updated": "2026-12-18T19:30:29.607Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -228,7 +228,7 @@
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:15 PM",
+      "actualTime": "2:19 PM",
       "status": "Delayed"
     },
     {
@@ -260,16 +260,16 @@
       "from": "Charlotte",
       "baggage": "4",
       "scheduledTime": "2:22 PM",
-      "actualTime": "2:06 PM",
+      "actualTime": "2:15 PM",
       "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA3228",
       "from": "Chicago",
-      "baggage": "5",
+      "baggage": "3",
       "scheduledTime": "2:32 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:14 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1163",
@@ -292,8 +292,8 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:16 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "BY52",

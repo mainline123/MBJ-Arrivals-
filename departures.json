@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T19:15:34.036Z",
+  "updated": "2026-12-18T19:30:29.607Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -76,7 +76,7 @@
       "checkInCounters": "65 - 78",
       "gate": "5",
       "scheduledTime": "12:59 PM",
-      "actualTime": "1:45 PM",
+      "actualTime": "1:54 PM",
       "status": "Delayed"
     },
     {
@@ -148,8 +148,8 @@
       "checkInCounters": "55 - 64",
       "gate": "17",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:42 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN273",
@@ -157,8 +157,8 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1957",
@@ -166,8 +166,8 @@
       "checkInCounters": "87 - 98",
       "gate": "6",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL2266",
@@ -175,8 +175,8 @@
       "checkInCounters": "87 - 98",
       "gate": "9",
       "scheduledTime": "2:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:55 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -184,8 +184,8 @@
       "checkInCounters": "65 - 78",
       "gate": "13",
       "scheduledTime": "2:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:13 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1835",
@@ -202,8 +202,8 @@
       "checkInCounters": "87 - 98",
       "gate": "19",
       "scheduledTime": "2:21 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:23 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62126",
@@ -256,7 +256,7 @@
       "checkInCounters": "31 - 40",
       "gate": "2",
       "scheduledTime": "3:00 PM",
-      "actualTime": "3:20 PM",
+      "actualTime": "3:24 PM",
       "status": "Delayed"
     },
     {
