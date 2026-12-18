@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T00:00:32.422Z",
+  "updated": "2026-12-18T00:13:42.185Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
