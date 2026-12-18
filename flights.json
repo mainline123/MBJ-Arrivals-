@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T12:15:32.627Z",
+  "updated": "2026-12-18T12:30:27.581Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -20,6 +20,14 @@
       "from": "Grand Cayman Island",
       "baggage": "5",
       "scheduledTime": "8:25 AM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
+      "airlineFlight": "Jet Blue B61727",
+      "from": "Fort Lauderdale",
+      "baggage": "6",
+      "scheduledTime": "9:35 AM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -128,17 +136,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC1804",
-      "from": "Toronto",
-      "baggage": "6",
+      "airlineFlight": "Southwest Airlines WN272",
+      "from": "Orlando",
+      "baggage": "1",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN272",
-      "from": "Orlando",
-      "baggage": "1",
+      "airlineFlight": "Air Canada AC1804",
+      "from": "Toronto",
+      "baggage": "6",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -272,17 +280,17 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN918",
-      "from": "Baltimore",
-      "baggage": "1",
+      "airlineFlight": "Southwest Airlines WN292",
+      "from": "Orlando",
+      "baggage": "2",
       "scheduledTime": "2:45 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN292",
-      "from": "Orlando",
-      "baggage": "2",
+      "airlineFlight": "Southwest Airlines WN918",
+      "from": "Baltimore",
+      "baggage": "1",
       "scheduledTime": "2:45 PM",
       "actualTime": "",
       "status": "On-Time"
