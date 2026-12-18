@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T19:30:29.607Z",
+  "updated": "2026-12-18T19:45:42.967Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -84,7 +84,7 @@
       "from": "Montreal",
       "baggage": "6",
       "scheduledTime": "12:05 PM",
-      "actualTime": "2:05 PM",
+      "actualTime": "2:14 PM",
       "status": "Delayed"
     },
     {
@@ -276,8 +276,8 @@
       "from": "Houston",
       "baggage": "7",
       "scheduledTime": "2:39 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:35 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
