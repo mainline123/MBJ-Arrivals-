@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T23:30:35.616Z",
+  "updated": "2026-12-18T23:45:27.315Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -252,7 +252,7 @@
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "2:19 PM",
-      "actualTime": "6:16 PM",
+      "actualTime": "6:20 PM",
       "status": "Delayed"
     },
     {
@@ -316,8 +316,8 @@
       "from": "Milan",
       "baggage": "6",
       "scheduledTime": "4:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:32 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1519",
@@ -332,8 +332,8 @@
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "4:57 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:44 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2812",
@@ -348,8 +348,8 @@
       "from": "New York",
       "baggage": "6",
       "scheduledTime": "6:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:17 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD745",
