@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T00:45:19.963Z",
+  "updated": "2026-12-18T01:00:31.356Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -356,24 +356,24 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "6:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:40 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:22 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2568",
       "from": "Toronto",
-      "baggage": "4",
+      "baggage": "",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:27 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Edelweiss Air WK22",
