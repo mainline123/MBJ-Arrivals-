@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T17:03:42.114Z",
+  "updated": "2026-12-18T17:15:26.508Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -58,8 +58,8 @@
       "checkInCounters": "99 - 106",
       "gate": "7",
       "scheduledTime": "11:40 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Copa Airlines CM147",
@@ -85,8 +85,8 @@
       "checkInCounters": "115 - 126",
       "gate": "3",
       "scheduledTime": "1:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:36 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -112,8 +112,8 @@
       "checkInCounters": "31 - 40",
       "gate": "16",
       "scheduledTime": "1:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:58 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1628",
@@ -211,8 +211,8 @@
       "checkInCounters": "31 - 40",
       "gate": "1",
       "scheduledTime": "2:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:45 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "F82649",
@@ -227,7 +227,7 @@
       "airlineFlight": "West Jet WS2649",
       "to": "Ottawa",
       "checkInCounters": "43 - 54",
-      "gate": "16",
+      "gate": "10",
       "scheduledTime": "2:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -254,7 +254,7 @@
       "airlineFlight": "Jet Blue B6922",
       "to": "Orlando",
       "checkInCounters": "31 - 40",
-      "gate": "10",
+      "gate": "12",
       "scheduledTime": "3:00 PM",
       "actualTime": "",
       "status": "On-Time"

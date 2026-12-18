@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T17:03:42.114Z",
+  "updated": "2026-12-18T17:15:26.508Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -76,8 +76,8 @@
       "from": "Baltimore",
       "baggage": "1",
       "scheduledTime": "12:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:36 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Transat TS484",
@@ -108,16 +108,16 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:53 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "12:27 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:04 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2943",
@@ -156,8 +156,8 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
@@ -180,8 +180,8 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "1:21 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:40 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1834",
