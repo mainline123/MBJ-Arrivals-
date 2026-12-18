@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T15:00:35.277Z",
+  "updated": "2026-12-18T15:15:28.618Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -13,8 +13,8 @@
       "checkInCounters": "31 - 40",
       "gate": "13",
       "scheduledTime": "9:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:09 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Cayman Airways KX2621",

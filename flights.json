@@ -5,15 +5,15 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T15:00:35.277Z",
+  "updated": "2026-12-18T15:15:28.618Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
       "from": "Orlando",
       "baggage": "6",
       "scheduledTime": "8:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:12 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Cayman Airways KX2620",
@@ -28,8 +28,8 @@
       "from": "Fort Lauderdale",
       "baggage": "6",
       "scheduledTime": "9:35 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:39 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA550",
@@ -44,8 +44,8 @@
       "from": "Miami",
       "baggage": "5",
       "scheduledTime": "10:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:10 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Transat TS516",
