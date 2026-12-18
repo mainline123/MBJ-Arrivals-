@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T18:30:28.971Z",
+  "updated": "2026-12-18T18:45:26.450Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -101,7 +101,7 @@
       "airlineFlight": "Air Transat TS485",
       "to": "Montreal",
       "checkInCounters": "99 - 106",
-      "gate": "",
+      "gate": "12",
       "scheduledTime": "1:15 PM",
       "actualTime": "3:15 PM",
       "status": "Delayed"
