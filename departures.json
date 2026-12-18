@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T17:15:26.508Z",
+  "updated": "2026-12-18T17:30:26.087Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -254,7 +254,7 @@
       "airlineFlight": "Jet Blue B6922",
       "to": "Orlando",
       "checkInCounters": "31 - 40",
-      "gate": "12",
+      "gate": "16",
       "scheduledTime": "3:00 PM",
       "actualTime": "",
       "status": "On-Time"

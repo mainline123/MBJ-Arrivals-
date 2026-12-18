@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T17:15:26.508Z",
+  "updated": "2026-12-18T17:30:26.087Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -148,8 +148,8 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:20 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
