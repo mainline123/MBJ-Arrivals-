@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T23:15:25.581Z",
+  "updated": "2026-12-18T23:30:35.616Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -300,8 +300,8 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "3:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:03 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6621",
@@ -356,8 +356,8 @@
       "from": "London",
       "baggage": "4",
       "scheduledTime": "7:01 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:02 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2568",
