@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T14:45:26.290Z",
+  "updated": "2026-12-18T15:00:35.277Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -84,8 +84,8 @@
       "from": "Montreal",
       "baggage": "6",
       "scheduledTime": "12:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -180,8 +180,8 @@
       "from": "Montreal",
       "baggage": "6",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:57 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "F82648",
@@ -252,8 +252,8 @@
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "2:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:18 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
