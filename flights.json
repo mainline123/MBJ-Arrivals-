@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T18:00:35.876Z",
+  "updated": "2026-12-18T18:15:22.223Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -156,7 +156,7 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:01 PM",
+      "actualTime": "1:05 PM",
       "status": "Delayed"
     },
     {
@@ -164,16 +164,16 @@
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "12:56 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:09 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
       "from": "Philadelphia",
       "baggage": "3",
       "scheduledTime": "1:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:59 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6779",
