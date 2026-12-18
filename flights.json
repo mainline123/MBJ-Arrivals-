@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T14:15:27.303Z",
+  "updated": "2026-12-18T14:30:30.417Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -20,8 +20,8 @@
       "from": "Grand Cayman Island",
       "baggage": "5",
       "scheduledTime": "8:25 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:08 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61727",
