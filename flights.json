@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T19:45:42.967Z",
+  "updated": "2026-12-18T20:00:33.395Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -284,8 +284,8 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "2:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
@@ -308,8 +308,8 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "3:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:54 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Neos Spa NO573",
