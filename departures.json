@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T15:15:28.618Z",
+  "updated": "2026-12-18T15:30:28.678Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -217,7 +217,7 @@
     {
       "airlineFlight": "F82649",
       "to": "Toronto",
-      "checkInCounters": "107 - 114",
+      "checkInCounters": "1 - 8",
       "gate": "15",
       "scheduledTime": "2:30 PM",
       "actualTime": "",
