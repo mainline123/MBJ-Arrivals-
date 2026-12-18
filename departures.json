@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T02:00:25.328Z",
+  "updated": "2026-12-18T02:15:19.115Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -400,8 +400,8 @@
       "checkInCounters": "31 - 40",
       "gate": "6",
       "scheduledTime": "7:59 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:03 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2571",
