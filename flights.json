@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T19:00:45.047Z",
+  "updated": "2026-12-18T19:15:34.036Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -108,7 +108,7 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "12:17 PM",
-      "actualTime": "12:53 PM",
+      "actualTime": "12:55 PM",
       "status": "Delayed"
     },
     {
@@ -186,7 +186,7 @@
     {
       "airlineFlight": "Air Canada AC1834",
       "from": "Montreal",
-      "baggage": "6",
+      "baggage": "5",
       "scheduledTime": "1:25 PM",
       "actualTime": "1:58 PM",
       "status": "Delayed"
@@ -194,7 +194,7 @@
     {
       "airlineFlight": "F82648",
       "from": "Toronto",
-      "baggage": "1",
+      "baggage": "7",
       "scheduledTime": "1:30 PM",
       "actualTime": "1:44 PM",
       "status": "Delayed"
@@ -244,8 +244,8 @@
       "from": "Newark",
       "baggage": "1",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:58 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1651",
@@ -260,8 +260,8 @@
       "from": "Charlotte",
       "baggage": "4",
       "scheduledTime": "2:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:06 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA3228",
