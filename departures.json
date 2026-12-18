@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-18T16:30:29.200Z",
+  "updated": "2026-12-18T16:45:27.205Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61022",
@@ -175,8 +175,8 @@
       "checkInCounters": "87 - 98",
       "gate": "3",
       "scheduledTime": "2:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",

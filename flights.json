@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T16:30:29.200Z",
+  "updated": "2026-12-18T16:45:27.205Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -136,17 +136,25 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN272",
-      "from": "Orlando",
-      "baggage": "1",
-      "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "airlineFlight": "Delta Airlines DL1750",
+      "from": "Detroit",
+      "baggage": "7",
+      "scheduledTime": "12:38 PM",
+      "actualTime": "1:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
       "baggage": "6",
+      "scheduledTime": "12:50 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
+      "airlineFlight": "Southwest Airlines WN272",
+      "from": "Orlando",
+      "baggage": "1",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -188,14 +196,6 @@
       "from": "Toronto",
       "baggage": "1",
       "scheduledTime": "1:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Delta Airlines DL1750",
-      "from": "Detroit",
-      "baggage": "7",
-      "scheduledTime": "1:38 PM",
       "actualTime": "",
       "status": "On-Time"
     },
