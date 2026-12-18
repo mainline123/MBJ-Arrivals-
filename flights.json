@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-18T22:45:26.075Z",
+  "updated": "2026-12-18T23:15:25.581Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -252,7 +252,7 @@
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "2:19 PM",
-      "actualTime": "3:18 PM",
+      "actualTime": "6:16 PM",
       "status": "Delayed"
     },
     {
@@ -340,8 +340,8 @@
       "from": "Dallas",
       "baggage": "6",
       "scheduledTime": "5:11 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:00 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
