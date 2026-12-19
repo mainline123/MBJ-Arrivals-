@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T18:15:26.219Z",
+  "updated": "2026-12-19T18:30:30.794Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -138,7 +138,7 @@
     {
       "airlineFlight": "MX2178",
       "from": "Tampa",
-      "baggage": "6",
+      "baggage": "4",
       "scheduledTime": "12:45 PM",
       "actualTime": "12:52 PM",
       "status": "Delayed"
@@ -180,7 +180,7 @@
       "from": "Fort Lauderdale",
       "baggage": "1",
       "scheduledTime": "1:21 PM",
-      "actualTime": "1:09 PM",
+      "actualTime": "1:15 PM",
       "status": "Early"
     },
     {
@@ -212,7 +212,7 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:35 PM",
-      "actualTime": "1:25 PM",
+      "actualTime": "1:24 PM",
       "status": "Early"
     },
     {
