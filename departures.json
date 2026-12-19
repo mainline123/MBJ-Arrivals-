@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-19T23:15:25.875Z",
+  "updated": "2026-12-19T23:30:24.979Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -526,8 +526,8 @@
       "checkInCounters": "43 - 54",
       "gate": "10",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:21 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1238",
@@ -535,8 +535,8 @@
       "checkInCounters": "65 - 78",
       "gate": "5",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:16 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Transat TS487",
