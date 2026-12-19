@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T23:30:24.979Z",
+  "updated": "2026-12-19T23:45:22.796Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -162,7 +162,7 @@
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
-      "baggage": "4",
+      "baggage": "3",
       "scheduledTime": "12:56 PM",
       "actualTime": "6:07 PM",
       "status": "Delayed"
@@ -292,7 +292,7 @@
       "from": "Miami",
       "baggage": "3",
       "scheduledTime": "2:19 PM",
-      "actualTime": "6:41 PM",
+      "actualTime": "8:00 PM",
       "status": "Delayed"
     },
     {
@@ -468,7 +468,7 @@
       "from": "Montreal",
       "baggage": "5",
       "scheduledTime": "6:05 PM",
-      "actualTime": "6:29 PM",
+      "actualTime": "6:38 PM",
       "status": "Delayed"
     },
     {
@@ -476,24 +476,24 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "6:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:30 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:35 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "F82644",
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "7:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:43 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
