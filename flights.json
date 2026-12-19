@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T19:45:25.029Z",
+  "updated": "2026-12-19T20:00:31.864Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -268,7 +268,7 @@
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:31 PM",
+      "actualTime": "2:58 PM",
       "status": "Delayed"
     },
     {
@@ -308,8 +308,8 @@
       "from": "Charlotte",
       "baggage": "4",
       "scheduledTime": "2:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:40 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
@@ -324,8 +324,8 @@
       "from": "Medellin",
       "baggage": "7",
       "scheduledTime": "2:36 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:53 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Sun Country (Seasonal) SY725",
@@ -340,8 +340,8 @@
       "from": "Houston",
       "baggage": "2",
       "scheduledTime": "2:39 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:50 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "BY854",
@@ -364,8 +364,8 @@
       "from": "Winnipeg",
       "baggage": "4",
       "scheduledTime": "2:50 PM",
-      "actualTime": "2:20 PM",
-      "status": "Early"
+      "actualTime": "2:56 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61193",
