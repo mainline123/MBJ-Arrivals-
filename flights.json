@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T19:15:23.750Z",
+  "updated": "2026-12-19T19:30:00.229Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -172,7 +172,7 @@
       "from": "Philadelphia",
       "baggage": "5",
       "scheduledTime": "1:09 PM",
-      "actualTime": "2:16 PM",
+      "actualTime": "2:18 PM",
       "status": "Delayed"
     },
     {
@@ -186,7 +186,7 @@
     {
       "airlineFlight": "Southwest Airlines WN1831",
       "from": "St Louis",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "1:25 PM",
       "actualTime": "1:37 PM",
       "status": "Delayed"
@@ -242,7 +242,7 @@
     {
       "airlineFlight": "Southwest Airlines WN1115",
       "from": "Houston",
-      "baggage": "5",
+      "baggage": "4",
       "scheduledTime": "1:50 PM",
       "actualTime": "2:07 PM",
       "status": "Delayed"
@@ -252,7 +252,7 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:05 PM",
+      "actualTime": "2:08 PM",
       "status": "Delayed"
     },
     {
@@ -332,7 +332,7 @@
       "from": "Minneapolis",
       "baggage": "3",
       "scheduledTime": "2:37 PM",
-      "actualTime": "2:30 PM",
+      "actualTime": "2:18 PM",
       "status": "Early"
     },
     {
