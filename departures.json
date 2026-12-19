@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-19T16:45:26.142Z",
+  "updated": "2026-12-19T17:00:34.170Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -189,7 +189,7 @@
     },
     {
       "airlineFlight": "United Airlines UA1683",
-      "to": "Newark",
+      "to": "Denver",
       "checkInCounters": "23 - 30",
       "gate": "6",
       "scheduledTime": "2:00 PM",
@@ -227,7 +227,7 @@
       "airlineFlight": "Jet Blue B62126",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
-      "gate": "14",
+      "gate": "8",
       "scheduledTime": "2:26 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -316,8 +316,8 @@
     {
       "airlineFlight": "Jet Blue B6922",
       "to": "Orlando",
-      "checkInCounters": "31 - 41",
-      "gate": "14",
+      "checkInCounters": "31 - 40",
+      "gate": "",
       "scheduledTime": "3:00 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -371,7 +371,7 @@
       "airlineFlight": "Sun Country (Seasonal) SY726",
       "to": "Minneapolis",
       "checkInCounters": "9 - 10",
-      "gate": "8",
+      "gate": "14",
       "scheduledTime": "3:40 PM",
       "actualTime": "",
       "status": "On-Time"
