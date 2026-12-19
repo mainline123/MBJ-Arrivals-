@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-19T20:30:25.465Z",
+  "updated": "2026-12-19T20:45:33.383Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -477,7 +477,7 @@
     },
     {
       "airlineFlight": "United Airlines UA653",
-      "to": "Houston",
+      "to": "Washington",
       "checkInCounters": "23 - 30",
       "gate": "3",
       "scheduledTime": "5:21 PM",
@@ -544,8 +544,8 @@
       "checkInCounters": "",
       "gate": "15",
       "scheduledTime": "7:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:49 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6580",
