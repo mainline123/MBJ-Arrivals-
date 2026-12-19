@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-19T16:00:30.330Z",
+  "updated": "2026-12-19T16:15:27.040Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -121,8 +121,8 @@
       "checkInCounters": "115 - 126",
       "gate": "1",
       "scheduledTime": "1:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:57 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -227,17 +227,8 @@
       "airlineFlight": "Jet Blue B62126",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
-      "gate": "1",
-      "scheduledTime": "2:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "F82649",
-      "to": "Toronto",
-      "checkInCounters": "",
       "gate": "",
-      "scheduledTime": "2:30 PM",
+      "scheduledTime": "2:26 PM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -287,19 +278,19 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Delta Airlines DL1893",
-      "to": "Minneapolis",
-      "checkInCounters": "87 - 98",
-      "gate": "5",
+      "airlineFlight": "Southwest Airlines WN905",
+      "to": "Baltimore",
+      "checkInCounters": "115 - 126",
+      "gate": "7",
       "scheduledTime": "2:55 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN905",
-      "to": "Baltimore",
-      "checkInCounters": "115 - 126",
-      "gate": "7",
+      "airlineFlight": "Delta Airlines DL1893",
+      "to": "Minneapolis",
+      "checkInCounters": "87 - 98",
+      "gate": "5",
       "scheduledTime": "2:55 PM",
       "actualTime": "",
       "status": "On-Time"
