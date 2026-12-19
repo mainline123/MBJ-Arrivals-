@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T19:00:31.338Z",
+  "updated": "2026-12-19T19:15:23.750Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -244,8 +244,8 @@
       "from": "Houston",
       "baggage": "5",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:07 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2672",
@@ -284,8 +284,8 @@
       "from": "Newark",
       "baggage": "2",
       "scheduledTime": "2:14 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:07 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1651",
@@ -332,7 +332,7 @@
       "from": "Minneapolis",
       "baggage": "3",
       "scheduledTime": "2:37 PM",
-      "actualTime": "2:00 PM",
+      "actualTime": "2:30 PM",
       "status": "Early"
     },
     {
