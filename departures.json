@@ -5,13 +5,13 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-19T14:15:37.283Z",
+  "updated": "2026-12-19T14:30:28.920Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
       "to": "Atlanta",
       "checkInCounters": "",
-      "gate": "9",
+      "gate": "",
       "scheduledTime": "8:00 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -22,13 +22,13 @@
       "checkInCounters": "31 - 40",
       "gate": "9",
       "scheduledTime": "9:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:02 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B626",
       "to": "Fort Lauderdale",
-      "checkInCounters": "31 - 41",
+      "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "10:40 AM",
       "actualTime": "",
@@ -40,8 +40,8 @@
       "checkInCounters": "65 - 78",
       "gate": "12",
       "scheduledTime": "11:11 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:46 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1277",
@@ -82,7 +82,7 @@
     {
       "airlineFlight": "Jet Blue B6680",
       "to": "New York",
-      "checkInCounters": "31 - 41",
+      "checkInCounters": "31 - 40",
       "gate": "6",
       "scheduledTime": "12:20 PM",
       "actualTime": "",
@@ -134,6 +134,15 @@
       "status": "On-Time"
     },
     {
+      "airlineFlight": "Southwest Airlines WN1043",
+      "to": "Chicago",
+      "checkInCounters": "115 - 126",
+      "gate": "2",
+      "scheduledTime": "1:40 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
       "airlineFlight": "Delta Airlines DL1957",
       "to": "New York",
       "checkInCounters": "87 - 98",
@@ -143,11 +152,11 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN1043",
-      "to": "Chicago",
-      "checkInCounters": "115 - 126",
-      "gate": "2",
-      "scheduledTime": "1:40 PM",
+      "airlineFlight": "MX2179",
+      "to": "Tampa",
+      "checkInCounters": "99 - 106",
+      "gate": "16",
+      "scheduledTime": "1:45 PM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -220,15 +229,6 @@
       "checkInCounters": "",
       "gate": "",
       "scheduledTime": "2:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "MX2179",
-      "to": "Tampa",
-      "checkInCounters": "99 - 106",
-      "gate": "16",
-      "scheduledTime": "2:31 PM",
       "actualTime": "",
       "status": "On-Time"
     },

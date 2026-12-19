@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T14:15:37.283Z",
+  "updated": "2026-12-19T14:30:28.920Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -28,20 +28,20 @@
       "from": "Charlotte",
       "baggage": "",
       "scheduledTime": "10:11 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:46 AM",
+      "status": "Delayed"
     },
     {
-      "airlineFlight": "American Airlines AA1277",
-      "from": "Miami",
+      "airlineFlight": "Wingo P57013",
+      "from": "Havana",
       "baggage": "",
       "scheduledTime": "10:12 AM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Wingo P57013",
-      "from": "Havana",
+      "airlineFlight": "American Airlines AA1277",
+      "from": "Miami",
       "baggage": "",
       "scheduledTime": "10:12 AM",
       "actualTime": "",
@@ -136,6 +136,14 @@
       "status": "On-Time"
     },
     {
+      "airlineFlight": "MX2178",
+      "from": "Tampa",
+      "baggage": "",
+      "scheduledTime": "12:45 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
       "airlineFlight": "United Airlines UA2126",
       "from": "Newark",
       "baggage": "",
@@ -216,14 +224,6 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "MX2178",
-      "from": "Tampa",
-      "baggage": "",
-      "scheduledTime": "1:36 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
       "airlineFlight": "West Jet WS2896",
       "from": "Quebec",
       "baggage": "",
@@ -264,16 +264,16 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN918",
-      "from": "Baltimore",
+      "airlineFlight": "West Jet WS2672",
+      "from": "Toronto",
       "baggage": "",
       "scheduledTime": "1:55 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "West Jet WS2672",
-      "from": "Toronto",
+      "airlineFlight": "Southwest Airlines WN918",
+      "from": "Baltimore",
       "baggage": "",
       "scheduledTime": "1:55 PM",
       "actualTime": "",
@@ -360,16 +360,16 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Delta Airlines DL1915",
-      "from": "Minneapolis",
+      "airlineFlight": "West Jet WS2332",
+      "from": "Winnipeg",
       "baggage": "",
       "scheduledTime": "2:50 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "West Jet WS2332",
-      "from": "Winnipeg",
+      "airlineFlight": "Delta Airlines DL1915",
+      "from": "Minneapolis",
       "baggage": "",
       "scheduledTime": "2:50 PM",
       "actualTime": "",
