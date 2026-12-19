@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T17:00:34.170Z",
+  "updated": "2026-12-19T17:15:23.401Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -28,7 +28,7 @@
       "from": "Charlotte",
       "baggage": "1",
       "scheduledTime": "10:11 AM",
-      "actualTime": "11:46 AM",
+      "actualTime": "11:45 AM",
       "status": "Delayed"
     },
     {
@@ -84,21 +84,21 @@
       "from": "Miami",
       "baggage": "2",
       "scheduledTime": "11:59 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:12 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "12:10 PM",
-      "actualTime": "12:57 PM",
+      "actualTime": "1:20 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
       "from": "New York",
-      "baggage": "1",
+      "baggage": "3",
       "scheduledTime": "12:12 PM",
       "actualTime": "11:57 AM",
       "status": "Early"
@@ -108,8 +108,8 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "12:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:01 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61327",
@@ -188,8 +188,8 @@
       "from": "St Louis",
       "baggage": "2",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:44 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1890",
@@ -276,8 +276,8 @@
       "from": "Chicago",
       "baggage": "1",
       "scheduledTime": "2:13 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:45 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1462",
