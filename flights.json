@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T23:00:32.619Z",
+  "updated": "2026-12-19T23:15:25.875Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -164,7 +164,7 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "12:56 PM",
-      "actualTime": "6:10 PM",
+      "actualTime": "6:07 PM",
       "status": "Delayed"
     },
     {
