@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T20:15:25.727Z",
+  "updated": "2026-12-19T20:30:25.465Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -228,7 +228,7 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "1:44 PM",
-      "actualTime": "2:22 PM",
+      "actualTime": "2:56 PM",
       "status": "Delayed"
     },
     {
@@ -356,15 +356,15 @@
       "from": "Minneapolis",
       "baggage": "5",
       "scheduledTime": "2:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:17 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2332",
       "from": "Winnipeg",
-      "baggage": "4",
+      "baggage": "6",
       "scheduledTime": "2:50 PM",
-      "actualTime": "3:06 PM",
+      "actualTime": "3:11 PM",
       "status": "Delayed"
     },
     {
@@ -372,8 +372,8 @@
       "from": "Boston",
       "baggage": "1",
       "scheduledTime": "3:06 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:29 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD747",
@@ -388,16 +388,16 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:32 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
       "from": "Baltimore",
       "baggage": "3",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:21 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2914",
