@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-19T13:45:24.808Z",
+  "updated": "2026-12-19T14:00:32.445Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -55,7 +55,7 @@
     {
       "airlineFlight": "Wingo P57013",
       "to": "Bogota",
-      "checkInCounters": "",
+      "checkInCounters": "107 - 114",
       "gate": "",
       "scheduledTime": "11:22 AM",
       "actualTime": "",
