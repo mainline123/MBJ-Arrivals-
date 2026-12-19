@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T21:15:23.958Z",
+  "updated": "2026-12-19T21:30:26.815Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -164,7 +164,7 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "12:56 PM",
-      "actualTime": "3:00 PM",
+      "actualTime": "6:10 PM",
       "status": "Delayed"
     },
     {
@@ -412,8 +412,8 @@
       "from": "Washington",
       "baggage": "2",
       "scheduledTime": "4:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:15 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Condor DE2162",
