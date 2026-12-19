@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T15:15:22.784Z",
+  "updated": "2026-12-19T15:30:44.346Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -44,8 +44,8 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "10:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:22 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Frontier Airlines F949",
