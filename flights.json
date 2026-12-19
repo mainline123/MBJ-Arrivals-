@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T21:30:26.815Z",
+  "updated": "2026-12-19T21:45:24.240Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -410,7 +410,7 @@
     {
       "airlineFlight": "United Airlines UA1519",
       "from": "Washington",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "4:19 PM",
       "actualTime": "4:15 PM",
       "status": "Early"
@@ -436,8 +436,8 @@
       "from": "Denver",
       "baggage": "3",
       "scheduledTime": "4:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:38 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",
