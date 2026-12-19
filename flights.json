@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T20:45:33.383Z",
+  "updated": "2026-12-19T21:00:40.892Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -314,7 +314,7 @@
     {
       "airlineFlight": "Southwest Airlines WN292",
       "from": "Orlando",
-      "baggage": "5",
+      "baggage": "4",
       "scheduledTime": "2:35 PM",
       "actualTime": "3:27 PM",
       "status": "Delayed"
@@ -386,7 +386,7 @@
     {
       "airlineFlight": "Jet Blue B6621",
       "from": "Orlando",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "3:20 PM",
       "actualTime": "3:32 PM",
       "status": "Delayed"
@@ -402,7 +402,7 @@
     {
       "airlineFlight": "West Jet WS2914",
       "from": "Montreal",
-      "baggage": "1",
+      "baggage": "6",
       "scheduledTime": "4:00 PM",
       "actualTime": "3:31 PM",
       "status": "Early"
