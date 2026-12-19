@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T16:15:27.040Z",
+  "updated": "2026-12-19T16:30:26.847Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -76,7 +76,7 @@
       "from": "Panama City",
       "baggage": "4",
       "scheduledTime": "11:12 AM",
-      "actualTime": "11:18 AM",
+      "actualTime": "11:30 AM",
       "status": "Delayed"
     },
     {
@@ -156,8 +156,8 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:39 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
@@ -212,8 +212,8 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:25 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2896",
@@ -228,8 +228,8 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "1:44 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:53 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1146",
@@ -252,8 +252,8 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
@@ -300,8 +300,8 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "2:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:44 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
@@ -332,8 +332,8 @@
       "from": "Minneapolis",
       "baggage": "3",
       "scheduledTime": "2:37 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:00 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1163",
@@ -364,8 +364,8 @@
       "from": "Winnipeg",
       "baggage": "4",
       "scheduledTime": "2:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:20 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61193",
