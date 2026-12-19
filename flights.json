@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T15:00:29.469Z",
+  "updated": "2026-12-19T15:15:22.784Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -124,8 +124,8 @@
       "from": "Charlotte",
       "baggage": "1",
       "scheduledTime": "12:32 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:08 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN1042",
@@ -172,8 +172,8 @@
       "from": "Philadelphia",
       "baggage": "5",
       "scheduledTime": "1:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:16 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6779",
@@ -300,8 +300,8 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "2:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:41 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1801",
