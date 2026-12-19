@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T17:15:23.401Z",
+  "updated": "2026-12-19T17:30:39.302Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -84,7 +84,7 @@
       "from": "Miami",
       "baggage": "2",
       "scheduledTime": "11:59 AM",
-      "actualTime": "12:12 PM",
+      "actualTime": "12:08 PM",
       "status": "Delayed"
     },
     {
@@ -116,8 +116,8 @@
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2943",
@@ -228,7 +228,7 @@
       "from": "Atlanta",
       "baggage": "4",
       "scheduledTime": "1:44 PM",
-      "actualTime": "1:53 PM",
+      "actualTime": "2:22 PM",
       "status": "Delayed"
     },
     {
@@ -268,8 +268,8 @@
       "from": "Fort Lauderdale",
       "baggage": "3",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:31 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA3228",
@@ -316,8 +316,8 @@
       "from": "Orlando",
       "baggage": "5",
       "scheduledTime": "2:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:52 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Wingo P57482",
