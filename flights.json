@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T18:00:33.392Z",
+  "updated": "2026-12-19T18:15:26.219Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -92,7 +92,7 @@
       "from": "Orlando",
       "baggage": "3",
       "scheduledTime": "12:10 PM",
-      "actualTime": "1:20 PM",
+      "actualTime": "1:06 PM",
       "status": "Delayed"
     },
     {
@@ -124,7 +124,7 @@
       "from": "Charlotte",
       "baggage": "1",
       "scheduledTime": "12:32 PM",
-      "actualTime": "1:08 PM",
+      "actualTime": "1:04 PM",
       "status": "Delayed"
     },
     {
@@ -154,7 +154,7 @@
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "3",
+      "baggage": "6",
       "scheduledTime": "12:50 PM",
       "actualTime": "12:51 PM",
       "status": "Delayed"
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "Delta Airlines DL1750",
       "from": "Detroit",
-      "baggage": "6",
+      "baggage": "5",
       "scheduledTime": "1:34 PM",
       "actualTime": "12:54 PM",
       "status": "Early"
