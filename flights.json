@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-19T21:45:24.240Z",
+  "updated": "2026-12-19T22:00:31.106Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -346,7 +346,7 @@
     {
       "airlineFlight": "BY854",
       "from": "Birmingham",
-      "baggage": "6",
+      "baggage": "",
       "scheduledTime": "2:40 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -372,7 +372,7 @@
       "from": "Boston",
       "baggage": "1",
       "scheduledTime": "3:06 PM",
-      "actualTime": "3:29 PM",
+      "actualTime": "3:48 PM",
       "status": "Delayed"
     },
     {
@@ -388,7 +388,7 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "3:20 PM",
-      "actualTime": "3:32 PM",
+      "actualTime": "3:37 PM",
       "status": "Delayed"
     },
     {
@@ -420,16 +420,16 @@
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:47 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "LP2446",
       "from": "Lima",
       "baggage": "1",
       "scheduledTime": "4:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:44 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "United Airlines UA1682",
