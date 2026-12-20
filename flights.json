@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T21:00:26.857Z",
+  "updated": "2026-12-20T21:15:25.702Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -412,7 +412,7 @@
       "from": "Edmonton",
       "baggage": "6",
       "scheduledTime": "4:30 PM",
-      "actualTime": "4:07 PM",
+      "actualTime": "4:09 PM",
       "status": "Early"
     },
     {
