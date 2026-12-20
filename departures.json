@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-20T12:30:28.764Z",
+  "updated": "2026-12-20T12:45:23.482Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
