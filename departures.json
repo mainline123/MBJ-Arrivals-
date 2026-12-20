@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-20T14:30:27.705Z",
+  "updated": "2026-12-20T14:45:25.483Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -67,8 +67,8 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "11:23 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:08 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Copa Airlines CM147",
@@ -94,8 +94,8 @@
       "checkInCounters": "87 - 98",
       "gate": "15",
       "scheduledTime": "12:32 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:21 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2673",
