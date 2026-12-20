@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T20:15:24.361Z",
+  "updated": "2026-12-20T20:30:27.226Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -250,7 +250,7 @@
     {
       "airlineFlight": "Jet Blue B62427",
       "from": "Fort Lauderdale",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "1:55 PM",
       "actualTime": "2:45 PM",
       "status": "Delayed"
@@ -258,9 +258,9 @@
     {
       "airlineFlight": "United Airlines UA1462",
       "from": "Newark",
-      "baggage": "3",
+      "baggage": "6",
       "scheduledTime": "2:14 PM",
-      "actualTime": "2:33 PM",
+      "actualTime": "3:08 PM",
       "status": "Delayed"
     },
     {
@@ -276,7 +276,7 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "2:19 PM",
-      "actualTime": "2:39 PM",
+      "actualTime": "3:09 PM",
       "status": "Delayed"
     },
     {
@@ -314,10 +314,10 @@
     {
       "airlineFlight": "United Airlines UA1163",
       "from": "Houston",
-      "baggage": "3",
+      "baggage": "1",
       "scheduledTime": "2:39 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC2110",
@@ -332,7 +332,7 @@
       "from": "Orlando",
       "baggage": "1",
       "scheduledTime": "2:45 PM",
-      "actualTime": "3:27 PM",
+      "actualTime": "3:30 PM",
       "status": "Delayed"
     },
     {
@@ -346,10 +346,10 @@
     {
       "airlineFlight": "Delta Airlines DL1915",
       "from": "Minneapolis",
-      "baggage": "2",
+      "baggage": "5",
       "scheduledTime": "2:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:00 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Wingo P57478",
@@ -362,10 +362,10 @@
     {
       "airlineFlight": "Condor DE3834",
       "from": "Dusseldorf",
-      "baggage": "6",
+      "baggage": "",
       "scheduledTime": "3:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:19 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD747",
@@ -402,7 +402,7 @@
     {
       "airlineFlight": "West Jet WS2518",
       "from": "London",
-      "baggage": "7",
+      "baggage": "5",
       "scheduledTime": "4:25 PM",
       "actualTime": "4:55 PM",
       "status": "Delayed"
@@ -418,7 +418,7 @@
     {
       "airlineFlight": "LP2446",
       "from": "Lima",
-      "baggage": "1",
+      "baggage": "4",
       "scheduledTime": "4:45 PM",
       "actualTime": "4:28 PM",
       "status": "Early"
@@ -474,7 +474,7 @@
     {
       "airlineFlight": "West Jet WS2568",
       "from": "Toronto",
-      "baggage": "6",
+      "baggage": "5",
       "scheduledTime": "7:35 PM",
       "actualTime": "",
       "status": "On-Time"
