@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T15:45:22.841Z",
+  "updated": "2026-12-20T16:00:28.221Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -76,7 +76,7 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "11:25 AM",
-      "actualTime": "10:47 AM",
+      "actualTime": "10:49 AM",
       "status": "Early"
     },
     {
@@ -92,16 +92,16 @@
       "from": "Winnipeg",
       "baggage": "7",
       "scheduledTime": "11:45 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:15 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA1311",
       "from": "Miami",
       "baggage": "6",
       "scheduledTime": "11:59 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:33 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN906",
@@ -172,16 +172,16 @@
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "12:56 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:28 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2939",
       "from": "Philadelphia",
       "baggage": "6",
       "scheduledTime": "1:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:53 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6779",
