@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T20:30:27.226Z",
+  "updated": "2026-12-20T20:45:33.958Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -274,7 +274,7 @@
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "2:19 PM",
       "actualTime": "3:09 PM",
       "status": "Delayed"
@@ -388,7 +388,7 @@
       "from": "Washington",
       "baggage": "3",
       "scheduledTime": "4:19 PM",
-      "actualTime": "3:33 PM",
+      "actualTime": "3:39 PM",
       "status": "Early"
     },
     {
@@ -436,8 +436,8 @@
       "from": "Frankfurt",
       "baggage": "",
       "scheduledTime": "5:25 PM",
-      "actualTime": "5:17 PM",
-      "status": "Early"
+      "actualTime": "5:45 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "BY854",
