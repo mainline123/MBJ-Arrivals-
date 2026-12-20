@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T19:15:21.308Z",
+  "updated": "2026-12-20T19:30:29.055Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -268,8 +268,8 @@
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "2:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:26 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1651",
@@ -284,8 +284,8 @@
       "from": "Ottawa",
       "baggage": "7",
       "scheduledTime": "2:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:24 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
@@ -300,8 +300,8 @@
       "from": "Baltimore",
       "baggage": "4",
       "scheduledTime": "2:25 PM",
-      "actualTime": "2:04 PM",
-      "status": "Early"
+      "actualTime": "",
+      "status": "On-Time"
     },
     {
       "airlineFlight": "American Airlines AA3228",
@@ -420,8 +420,8 @@
       "from": "Lima",
       "baggage": "1",
       "scheduledTime": "4:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:28 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2812",
