@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T19:45:24.446Z",
+  "updated": "2026-12-20T20:00:34.083Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -226,7 +226,7 @@
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
-      "baggage": "1",
+      "baggage": "2",
       "scheduledTime": "1:44 PM",
       "actualTime": "1:35 PM",
       "status": "Early"
@@ -252,7 +252,7 @@
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "1:55 PM",
-      "actualTime": "2:11 PM",
+      "actualTime": "2:45 PM",
       "status": "Delayed"
     },
     {
@@ -292,13 +292,13 @@
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "2:22 PM",
-      "actualTime": "2:10 PM",
-      "status": "Early"
+      "actualTime": "2:35 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
-      "baggage": "4",
+      "baggage": "3",
       "scheduledTime": "2:25 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -324,8 +324,8 @@
       "from": "Winnipeg",
       "baggage": "7",
       "scheduledTime": "2:40 PM",
-      "actualTime": "2:18 PM",
-      "status": "Early"
+      "actualTime": "2:52 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
@@ -354,7 +354,7 @@
     {
       "airlineFlight": "Wingo P57478",
       "from": "Bogota",
-      "baggage": "1",
+      "baggage": "",
       "scheduledTime": "3:08 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -412,8 +412,8 @@
       "from": "Edmonton",
       "baggage": "6",
       "scheduledTime": "4:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:07 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "LP2446",
@@ -436,8 +436,8 @@
       "from": "Frankfurt",
       "baggage": "",
       "scheduledTime": "5:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:17 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "BY854",
