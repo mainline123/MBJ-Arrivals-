@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T18:45:26.193Z",
+  "updated": "2026-12-20T19:00:28.724Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -162,7 +162,7 @@
     {
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
-      "baggage": "3",
+      "baggage": "4",
       "scheduledTime": "12:50 PM",
       "actualTime": "1:25 PM",
       "status": "Delayed"
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "Delta Airlines DL1890",
       "from": "Boston",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "1:27 PM",
       "actualTime": "1:34 PM",
       "status": "Delayed"
@@ -218,7 +218,7 @@
     {
       "airlineFlight": "Delta Airlines DL1750",
       "from": "Detroit",
-      "baggage": "4",
+      "baggage": "5",
       "scheduledTime": "1:34 PM",
       "actualTime": "1:29 PM",
       "status": "Early"
@@ -280,6 +280,14 @@
       "status": "Delayed"
     },
     {
+      "airlineFlight": "Air Canada AC1390",
+      "from": "Ottawa",
+      "baggage": "7",
+      "scheduledTime": "2:20 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
       "baggage": "2",
@@ -300,7 +308,7 @@
       "from": "Chicago",
       "baggage": "5",
       "scheduledTime": "2:32 PM",
-      "actualTime": "1:50 PM",
+      "actualTime": "1:53 PM",
       "status": "Early"
     },
     {
@@ -320,17 +328,17 @@
       "status": "Early"
     },
     {
-      "airlineFlight": "BY114",
-      "from": "Manchester",
-      "baggage": "",
+      "airlineFlight": "Southwest Airlines WN292",
+      "from": "Orlando",
+      "baggage": "1",
       "scheduledTime": "2:45 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN292",
-      "from": "Orlando",
-      "baggage": "1",
+      "airlineFlight": "BY114",
+      "from": "Manchester",
+      "baggage": "",
       "scheduledTime": "2:45 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -366,14 +374,6 @@
       "scheduledTime": "3:12 PM",
       "actualTime": "5:10 PM",
       "status": "Delayed"
-    },
-    {
-      "airlineFlight": "Air Canada AC1390",
-      "from": "Ottawa",
-      "baggage": "7",
-      "scheduledTime": "3:20 PM",
-      "actualTime": "2:20 PM",
-      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6621",
