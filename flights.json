@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T17:35:31.265Z",
+  "updated": "2026-12-20T17:45:26.181Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -130,7 +130,7 @@
     {
       "airlineFlight": "Delta Airlines DL1955",
       "from": "New York",
-      "baggage": "2",
+      "baggage": "5",
       "scheduledTime": "12:15 PM",
       "actualTime": "12:04 PM",
       "status": "Early"
@@ -172,7 +172,7 @@
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "12:56 PM",
-      "actualTime": "12:28 PM",
+      "actualTime": "12:30 PM",
       "status": "Early"
     },
     {

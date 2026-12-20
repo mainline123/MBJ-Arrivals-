@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-20T17:35:31.265Z",
+  "updated": "2026-12-20T17:45:26.181Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -112,8 +112,8 @@
       "checkInCounters": "43 - 54",
       "gate": "3",
       "scheduledTime": "12:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:44 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2558",
