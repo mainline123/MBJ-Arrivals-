@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T20:54:30.429Z",
+  "updated": "2026-12-20T21:00:26.857Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -330,7 +330,7 @@
     {
       "airlineFlight": "Southwest Airlines WN292",
       "from": "Orlando",
-      "baggage": "1",
+      "baggage": "4",
       "scheduledTime": "2:45 PM",
       "actualTime": "3:30 PM",
       "status": "Delayed"
