@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T19:00:28.724Z",
+  "updated": "2026-12-20T19:15:21.308Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -226,7 +226,7 @@
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
-      "baggage": "6",
+      "baggage": "1",
       "scheduledTime": "1:44 PM",
       "actualTime": "1:35 PM",
       "status": "Early"
@@ -236,7 +236,7 @@
       "from": "Toronto",
       "baggage": "7",
       "scheduledTime": "1:45 PM",
-      "actualTime": "2:15 PM",
+      "actualTime": "2:04 PM",
       "status": "Delayed"
     },
     {
@@ -292,7 +292,7 @@
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "2:22 PM",
-      "actualTime": "1:54 PM",
+      "actualTime": "2:10 PM",
       "status": "Early"
     },
     {
@@ -300,7 +300,7 @@
       "from": "Baltimore",
       "baggage": "4",
       "scheduledTime": "2:25 PM",
-      "actualTime": "2:00 PM",
+      "actualTime": "2:04 PM",
       "status": "Early"
     },
     {
