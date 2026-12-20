@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T16:00:28.221Z",
+  "updated": "2026-12-20T16:15:27.861Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -84,7 +84,7 @@
       "from": "Boston",
       "baggage": "2",
       "scheduledTime": "11:31 AM",
-      "actualTime": "11:08 AM",
+      "actualTime": "11:11 AM",
       "status": "Early"
     },
     {
