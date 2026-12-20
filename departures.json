@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-20T14:00:47.224Z",
+  "updated": "2026-12-20T14:30:27.705Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -26,20 +26,20 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Transat TS367",
-      "to": "Halifax",
-      "checkInCounters": "99 - 106",
-      "gate": "9",
-      "scheduledTime": "9:55 AM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
       "airlineFlight": "Jet Blue B6626",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
       "gate": "12",
       "scheduledTime": "10:40 AM",
+      "actualTime": "11:01 AM",
+      "status": "Delayed"
+    },
+    {
+      "airlineFlight": "Air Transat TS367",
+      "to": "Halifax",
+      "checkInCounters": "99 - 106",
+      "gate": "13",
+      "scheduledTime": "10:55 AM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -206,15 +206,6 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "PD748",
-      "to": "Toronto",
-      "checkInCounters": "13 - 20",
-      "gate": "4",
-      "scheduledTime": "2:15 PM",
-      "actualTime": "4:12 PM",
-      "status": "Delayed"
-    },
-    {
       "airlineFlight": "Air Canada AC1835",
       "to": "Montreal",
       "checkInCounters": "55 - 64",
@@ -251,19 +242,19 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "West Jet WS2567",
-      "to": "Toronto",
-      "checkInCounters": "43 - 54",
-      "gate": "13",
+      "airlineFlight": "Delta Airlines DL1814",
+      "to": "Detroit",
+      "checkInCounters": "87 - 98",
+      "gate": "12",
       "scheduledTime": "2:50 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Delta Airlines DL1814",
-      "to": "Detroit",
-      "checkInCounters": "87 - 98",
-      "gate": "12",
+      "airlineFlight": "West Jet WS2567",
+      "to": "Toronto",
+      "checkInCounters": "43 - 54",
+      "gate": "13",
       "scheduledTime": "2:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -341,19 +332,19 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC2111",
-      "to": "Winnipeg",
-      "checkInCounters": "55 - 64",
-      "gate": "19",
+      "airlineFlight": "Delta Airlines DL1800",
+      "to": "Atlanta",
+      "checkInCounters": "87 - 98",
+      "gate": "7",
       "scheduledTime": "3:40 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Delta Airlines DL1800",
-      "to": "Atlanta",
-      "checkInCounters": "87 - 98",
-      "gate": "7",
+      "airlineFlight": "Air Canada AC2111",
+      "to": "Winnipeg",
+      "checkInCounters": "55 - 64",
+      "gate": "19",
       "scheduledTime": "3:40 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -386,13 +377,13 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Delta Airlines DL1893",
-      "to": "Minneapolis",
-      "checkInCounters": "87 - 98",
-      "gate": "15",
-      "scheduledTime": "4:15 PM",
-      "actualTime": "2:55 PM",
-      "status": "Early"
+      "airlineFlight": "PD748",
+      "to": "Toronto",
+      "checkInCounters": "13 - 20",
+      "gate": "4",
+      "scheduledTime": "4:12 PM",
+      "actualTime": "",
+      "status": "On-Time"
     },
     {
       "airlineFlight": "Delta Airlines DL1823",
@@ -402,6 +393,15 @@
       "scheduledTime": "4:15 PM",
       "actualTime": "",
       "status": "On-Time"
+    },
+    {
+      "airlineFlight": "Delta Airlines DL1893",
+      "to": "Minneapolis",
+      "checkInCounters": "87 - 98",
+      "gate": "15",
+      "scheduledTime": "4:15 PM",
+      "actualTime": "2:55 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1391",
