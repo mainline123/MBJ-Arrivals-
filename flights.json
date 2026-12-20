@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T17:30:23.510Z",
+  "updated": "2026-12-20T17:35:31.265Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -148,7 +148,7 @@
       "from": "Charlotte",
       "baggage": "7",
       "scheduledTime": "12:29 PM",
-      "actualTime": "12:30 PM",
+      "actualTime": "12:36 PM",
       "status": "Delayed"
     },
     {
@@ -156,7 +156,7 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "12:50 PM",
-      "actualTime": "12:24 PM",
+      "actualTime": "12:27 PM",
       "status": "Early"
     },
     {
