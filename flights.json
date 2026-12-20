@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T14:45:25.483Z",
+  "updated": "2026-12-20T15:15:39.867Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -20,7 +20,7 @@
       "from": "Fort Lauderdale",
       "baggage": "1",
       "scheduledTime": "9:35 AM",
-      "actualTime": "9:56 AM",
+      "actualTime": "10:00 AM",
       "status": "Delayed"
     },
     {
@@ -28,8 +28,8 @@
       "from": "Halifax",
       "baggage": "2",
       "scheduledTime": "9:55 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:52 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6679",
@@ -52,8 +52,8 @@
       "from": "Miami",
       "baggage": "5",
       "scheduledTime": "10:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:18 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1923",
@@ -148,8 +148,8 @@
       "from": "Charlotte",
       "baggage": "7",
       "scheduledTime": "12:29 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:43 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1804",
@@ -322,7 +322,7 @@
     {
       "airlineFlight": "BY114",
       "from": "Manchester",
-      "baggage": "6",
+      "baggage": "",
       "scheduledTime": "2:45 PM",
       "actualTime": "",
       "status": "On-Time"
