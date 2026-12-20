@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T21:45:22.128Z",
+  "updated": "2026-12-20T22:00:26.654Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -420,7 +420,7 @@
       "from": "Lima",
       "baggage": "4",
       "scheduledTime": "4:45 PM",
-      "actualTime": "4:28 PM",
+      "actualTime": "4:29 PM",
       "status": "Early"
     },
     {
