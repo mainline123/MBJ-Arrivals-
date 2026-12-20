@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T16:15:27.861Z",
+  "updated": "2026-12-20T16:30:30.686Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -52,7 +52,7 @@
       "from": "Miami",
       "baggage": "5",
       "scheduledTime": "10:12 AM",
-      "actualTime": "11:18 AM",
+      "actualTime": "11:17 AM",
       "status": "Delayed"
     },
     {
@@ -92,7 +92,7 @@
       "from": "Winnipeg",
       "baggage": "7",
       "scheduledTime": "11:45 AM",
-      "actualTime": "11:15 AM",
+      "actualTime": "11:19 AM",
       "status": "Early"
     },
     {
