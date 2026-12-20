@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-20T18:15:32.662Z",
+  "updated": "2026-12-20T18:30:34.935Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -139,8 +139,8 @@
       "checkInCounters": "65 - 78",
       "gate": "13",
       "scheduledTime": "1:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6780",
@@ -157,8 +157,8 @@
       "checkInCounters": "23 - 30",
       "gate": "5",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:20 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2943",
@@ -191,9 +191,9 @@
       "airlineFlight": "Southwest Airlines WN273",
       "to": "Orlando",
       "checkInCounters": "115 - 126",
-      "gate": "",
+      "gate": "1",
       "scheduledTime": "1:50 PM",
-      "actualTime": "2:39 PM",
+      "actualTime": "2:25 PM",
       "status": "Delayed"
     },
     {
@@ -335,7 +335,7 @@
       "airlineFlight": "American Airlines AA975",
       "to": "Chicago",
       "checkInCounters": "65 - 78",
-      "gate": "16",
+      "gate": "12",
       "scheduledTime": "3:32 PM",
       "actualTime": "",
       "status": "On-Time"
