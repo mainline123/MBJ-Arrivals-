@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T17:45:26.181Z",
+  "updated": "2026-12-20T18:00:43.021Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -138,7 +138,7 @@
     {
       "airlineFlight": "Jet Blue B61327",
       "from": "Fort Lauderdale",
-      "baggage": "2",
+      "baggage": "4",
       "scheduledTime": "12:17 PM",
       "actualTime": "12:22 PM",
       "status": "Delayed"
@@ -148,7 +148,7 @@
       "from": "Charlotte",
       "baggage": "7",
       "scheduledTime": "12:29 PM",
-      "actualTime": "12:36 PM",
+      "actualTime": "12:52 PM",
       "status": "Delayed"
     },
     {
@@ -180,7 +180,7 @@
       "from": "Philadelphia",
       "baggage": "6",
       "scheduledTime": "1:09 PM",
-      "actualTime": "12:53 PM",
+      "actualTime": "1:01 PM",
       "status": "Early"
     },
     {
@@ -252,8 +252,8 @@
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "1:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1462",
