@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T15:15:39.867Z",
+  "updated": "2026-12-20T15:30:29.327Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -44,8 +44,8 @@
       "from": "Charlotte",
       "baggage": "6",
       "scheduledTime": "10:11 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:14 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1277",
@@ -148,7 +148,7 @@
       "from": "Charlotte",
       "baggage": "7",
       "scheduledTime": "12:29 PM",
-      "actualTime": "12:43 PM",
+      "actualTime": "12:30 PM",
       "status": "Delayed"
     },
     {
