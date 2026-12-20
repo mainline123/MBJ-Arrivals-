@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-20T18:00:43.021Z",
+  "updated": "2026-12-20T18:15:32.662Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -180,15 +180,15 @@
       "from": "Philadelphia",
       "baggage": "6",
       "scheduledTime": "1:09 PM",
-      "actualTime": "1:01 PM",
-      "status": "Early"
+      "actualTime": "1:12 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "Fort Lauderdale",
       "baggage": "2",
       "scheduledTime": "1:21 PM",
-      "actualTime": "12:57 PM",
+      "actualTime": "1:03 PM",
       "status": "Early"
     },
     {
@@ -276,8 +276,8 @@
       "from": "Miami",
       "baggage": "1",
       "scheduledTime": "2:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:39 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
@@ -364,8 +364,8 @@
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "3:12 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:10 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1390",
@@ -380,8 +380,8 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "3:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:53 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1519",

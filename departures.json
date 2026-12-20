@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-20T18:00:43.021Z",
+  "updated": "2026-12-20T18:15:32.662Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -121,8 +121,8 @@
       "checkInCounters": "65 - 78",
       "gate": "8",
       "scheduledTime": "12:59 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:08 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN907",
@@ -130,8 +130,8 @@
       "checkInCounters": "115 - 126",
       "gate": "4",
       "scheduledTime": "1:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:08 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -254,7 +254,7 @@
       "airlineFlight": "Delta Airlines DL1814",
       "to": "Detroit",
       "checkInCounters": "87 - 98",
-      "gate": "12",
+      "gate": "13",
       "scheduledTime": "2:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -301,8 +301,8 @@
       "checkInCounters": "65 - 78",
       "gate": "1",
       "scheduledTime": "3:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:39 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1206",
@@ -380,7 +380,7 @@
       "airlineFlight": "Wingo P57479",
       "to": "Bogota",
       "checkInCounters": "107 - 114",
-      "gate": "12",
+      "gate": "",
       "scheduledTime": "4:02 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -391,8 +391,8 @@
       "checkInCounters": "13 - 20",
       "gate": "4",
       "scheduledTime": "4:12 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:10 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1823",
@@ -418,8 +418,8 @@
       "checkInCounters": "",
       "gate": "10",
       "scheduledTime": "4:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:58 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "BY115",
