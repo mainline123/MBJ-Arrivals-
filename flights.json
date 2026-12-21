@@ -5,20 +5,20 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-21T05:58:24.889Z",
+  "updated": "2026-12-21T14:13:49.938Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
       "from": "Orlando",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "8:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:04 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA550",
       "from": "Charlotte",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "10:11 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -26,7 +26,7 @@
     {
       "airlineFlight": "American Airlines AA1277",
       "from": "Miami",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "10:12 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -34,7 +34,7 @@
     {
       "airlineFlight": "Delta Airlines DL1923",
       "from": "Atlanta",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "11:07 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -42,7 +42,7 @@
     {
       "airlineFlight": "Copa Airlines CM146",
       "from": "Panama City",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "11:12 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -50,7 +50,7 @@
     {
       "airlineFlight": "American Airlines AA1311",
       "from": "Miami",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "11:59 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -58,7 +58,7 @@
     {
       "airlineFlight": "Southwest Airlines WN906",
       "from": "Baltimore",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "12:00 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -66,7 +66,7 @@
     {
       "airlineFlight": "American Airlines AA1349",
       "from": "New York",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "12:06 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -74,7 +74,7 @@
     {
       "airlineFlight": "United Airlines UA2126",
       "from": "Newark",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "12:13 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -82,7 +82,7 @@
     {
       "airlineFlight": "Delta Airlines DL1955",
       "from": "New York",
-      "baggage": "",
+      "baggage": "4",
       "scheduledTime": "12:15 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -90,7 +90,7 @@
     {
       "airlineFlight": "Jet Blue B61327",
       "from": "Fort Lauderdale",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "12:17 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -98,7 +98,7 @@
     {
       "airlineFlight": "West Jet WS2672",
       "from": "Toronto",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "12:25 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -106,7 +106,7 @@
     {
       "airlineFlight": "American Airlines AA2943",
       "from": "Charlotte",
-      "baggage": "",
+      "baggage": "7",
       "scheduledTime": "12:29 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -114,7 +114,7 @@
     {
       "airlineFlight": "Air Canada AC1804",
       "from": "Toronto",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -122,7 +122,7 @@
     {
       "airlineFlight": "Southwest Airlines WN272",
       "from": "Orlando",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "12:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -130,7 +130,7 @@
     {
       "airlineFlight": "West Jet WS2914",
       "from": "Montreal",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "12:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -138,7 +138,7 @@
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
-      "baggage": "",
+      "baggage": "4",
       "scheduledTime": "12:56 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -146,7 +146,7 @@
     {
       "airlineFlight": "American Airlines AA2939",
       "from": "Philadelphia",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "1:09 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -154,7 +154,7 @@
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "Fort Lauderdale",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "1:21 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -162,7 +162,7 @@
     {
       "airlineFlight": "Delta Airlines DL1750",
       "from": "Detroit",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "1:34 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -170,7 +170,7 @@
     {
       "airlineFlight": "Wingo P57478",
       "from": "Bogota",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "1:43 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -178,7 +178,7 @@
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "1:44 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -186,7 +186,7 @@
     {
       "airlineFlight": "West Jet WS2566",
       "from": "Toronto",
-      "baggage": "",
+      "baggage": "4",
       "scheduledTime": "1:45 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -194,7 +194,7 @@
     {
       "airlineFlight": "United Airlines UA1146",
       "from": "Chicago",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "1:48 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -202,7 +202,7 @@
     {
       "airlineFlight": "Jet Blue B62427",
       "from": "Fort Lauderdale",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "1:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -210,7 +210,7 @@
     {
       "airlineFlight": "United Airlines UA1462",
       "from": "Newark",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "2:14 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -218,7 +218,7 @@
     {
       "airlineFlight": "Delta Airlines DL1801",
       "from": "Atlanta",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "2:15 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -226,7 +226,7 @@
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "",
+      "baggage": "7",
       "scheduledTime": "2:19 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -234,7 +234,7 @@
     {
       "airlineFlight": "American Airlines AA2250",
       "from": "Charlotte",
-      "baggage": "",
+      "baggage": "7",
       "scheduledTime": "2:22 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -242,7 +242,7 @@
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "2:25 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -250,7 +250,7 @@
     {
       "airlineFlight": "American Airlines AA3228",
       "from": "Chicago",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "2:32 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -258,7 +258,7 @@
     {
       "airlineFlight": "United Airlines UA1163",
       "from": "Houston",
-      "baggage": "",
+      "baggage": "4",
       "scheduledTime": "2:39 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -266,7 +266,7 @@
     {
       "airlineFlight": "Southwest Airlines WN292",
       "from": "Orlando",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "2:45 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -274,7 +274,7 @@
     {
       "airlineFlight": "Delta Airlines DL1915",
       "from": "Minneapolis",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "2:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -282,7 +282,7 @@
     {
       "airlineFlight": "BY044",
       "from": "London",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "3:00 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -290,7 +290,7 @@
     {
       "airlineFlight": "Condor DE3806",
       "from": "Frankfurt",
-      "baggage": "",
+      "baggage": "7",
       "scheduledTime": "3:15 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -298,7 +298,7 @@
     {
       "airlineFlight": "Jet Blue B6621",
       "from": "Orlando",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "3:20 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -306,7 +306,7 @@
     {
       "airlineFlight": "BY114",
       "from": "Manchester",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "3:25 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -314,7 +314,7 @@
     {
       "airlineFlight": "United Airlines UA1519",
       "from": "Washington",
-      "baggage": "",
+      "baggage": "4",
       "scheduledTime": "4:19 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -322,7 +322,7 @@
     {
       "airlineFlight": "Condor DE3924",
       "from": "Dusseldorf",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "4:40 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -330,7 +330,7 @@
     {
       "airlineFlight": "LP2446",
       "from": "Lima",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "4:45 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -338,7 +338,7 @@
     {
       "airlineFlight": "American Airlines AA2812",
       "from": "Dallas",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "5:11 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -346,7 +346,7 @@
     {
       "airlineFlight": "Condor DE3748",
       "from": "Frankfurt",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "5:35 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -354,7 +354,7 @@
     {
       "airlineFlight": "4Y2104",
       "from": "Frankfurt",
-      "baggage": "",
+      "baggage": "7",
       "scheduledTime": "5:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -362,7 +362,7 @@
     {
       "airlineFlight": "PD747",
       "from": "Toronto",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "6:00 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -370,7 +370,7 @@
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "6:35 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -378,7 +378,7 @@
     {
       "airlineFlight": "Virgin Atlantic VS165",
       "from": "London",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "6:45 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -386,7 +386,7 @@
     {
       "airlineFlight": "Air Canada AC2092",
       "from": "Edmonton",
-      "baggage": "",
+      "baggage": "4",
       "scheduledTime": "6:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -394,7 +394,7 @@
     {
       "airlineFlight": "PD745",
       "from": "London",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "7:01 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -402,7 +402,7 @@
     {
       "airlineFlight": "Neos Spa NO103",
       "from": "Milan",
-      "baggage": "",
+      "baggage": "6",
       "scheduledTime": "8:40 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -410,7 +410,7 @@
     {
       "airlineFlight": "Delta Airlines DL1949",
       "from": "Atlanta",
-      "baggage": "",
+      "baggage": "5",
       "scheduledTime": "9:10 PM",
       "actualTime": "",
       "status": "On-Time"
