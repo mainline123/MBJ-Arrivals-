@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-21T01:00:32.995Z",
+  "updated": "2026-12-21T01:15:26.363Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -380,7 +380,7 @@
       "from": "Orlando",
       "baggage": "2",
       "scheduledTime": "3:20 PM",
-      "actualTime": "6:35 PM",
+      "actualTime": "6:42 PM",
       "status": "Delayed"
     },
     {
@@ -444,7 +444,7 @@
       "from": "Birmingham",
       "baggage": "6",
       "scheduledTime": "6:00 PM",
-      "actualTime": "6:50 PM",
+      "actualTime": "7:05 PM",
       "status": "Delayed"
     },
     {
@@ -452,7 +452,7 @@
       "from": "Ottawa",
       "baggage": "3",
       "scheduledTime": "6:55 PM",
-      "actualTime": "7:19 PM",
+      "actualTime": "7:26 PM",
       "status": "Delayed"
     },
     {
@@ -460,7 +460,7 @@
       "from": "Hamilton",
       "baggage": "4",
       "scheduledTime": "7:12 PM",
-      "actualTime": "7:26 PM",
+      "actualTime": "7:30 PM",
       "status": "Delayed"
     },
     {
@@ -468,7 +468,7 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "7:22 PM",
-      "actualTime": "8:05 PM",
+      "actualTime": "8:03 PM",
       "status": "Delayed"
     },
     {
@@ -476,8 +476,8 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:37 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
