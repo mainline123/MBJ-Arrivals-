@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-21T22:09:49.353Z",
+  "updated": "2026-12-22T03:24:09.395Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -188,7 +188,7 @@
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "1:44 PM",
-      "actualTime": "4:34 PM",
+      "actualTime": "5:37 PM",
       "status": "Delayed"
     },
     {
@@ -292,7 +292,7 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "3:00 PM",
-      "actualTime": "4:45 PM",
+      "actualTime": "5:27 PM",
       "status": "Delayed"
     },
     {
@@ -332,7 +332,7 @@
       "from": "Dusseldorf",
       "baggage": "6",
       "scheduledTime": "4:40 PM",
-      "actualTime": "5:17 PM",
+      "actualTime": "6:24 PM",
       "status": "Delayed"
     },
     {
@@ -348,31 +348,31 @@
       "from": "Dallas",
       "baggage": "2",
       "scheduledTime": "5:11 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:22 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Condor DE3748",
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "5:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:04 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "4Y2104",
       "from": "Frankfurt",
       "baggage": "7",
       "scheduledTime": "5:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:10 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD747",
       "from": "Toronto",
       "baggage": "3",
       "scheduledTime": "6:00 PM",
-      "actualTime": "7:07 PM",
+      "actualTime": "7:10 PM",
       "status": "Delayed"
     },
     {
@@ -380,8 +380,8 @@
       "from": "New York",
       "baggage": "2",
       "scheduledTime": "6:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:14 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Virgin Atlantic VS165",
@@ -394,7 +394,7 @@
     {
       "airlineFlight": "Air Canada AC2092",
       "from": "Edmonton",
-      "baggage": "4",
+      "baggage": "5",
       "scheduledTime": "6:55 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -404,24 +404,24 @@
       "from": "London",
       "baggage": "3",
       "scheduledTime": "7:01 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Neos Spa NO103",
       "from": "Milan",
       "baggage": "6",
       "scheduledTime": "8:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:13 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
       "from": "Atlanta",
       "baggage": "5",
       "scheduledTime": "9:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:12 PM",
+      "status": "Delayed"
     }
   ]
 }
