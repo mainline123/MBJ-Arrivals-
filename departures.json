@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-22T10:34:17.657Z",
+  "updated": "2026-12-22T17:46:21.000Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -13,8 +13,8 @@
       "checkInCounters": "87 - 98",
       "gate": "9",
       "scheduledTime": "8:00 AM",
-      "actualTime": "9:06 AM",
-      "status": "Delayed"
+      "actualTime": "7:54 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61022",
@@ -22,8 +22,8 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "9:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:50 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Cayman Airways KX2621",
@@ -31,14 +31,14 @@
       "checkInCounters": "13 - 20",
       "gate": "17",
       "scheduledTime": "9:25 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:08 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B626",
       "to": "Fort Lauderdale",
       "checkInCounters": "31 - 40",
-      "gate": "",
+      "gate": "8",
       "scheduledTime": "10:40 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -49,8 +49,8 @@
       "checkInCounters": "65 - 78",
       "gate": "12",
       "scheduledTime": "11:11 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:13 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1277",
@@ -58,8 +58,8 @@
       "checkInCounters": "65 - 78",
       "gate": "13",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:17 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD748",
@@ -67,8 +67,8 @@
       "checkInCounters": "13 - 20",
       "gate": "9",
       "scheduledTime": "12:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Copa Airlines CM147",
@@ -76,8 +76,8 @@
       "checkInCounters": "1 - 8",
       "gate": "17",
       "scheduledTime": "12:17 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:20 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Transat TS517",
@@ -85,8 +85,8 @@
       "checkInCounters": "99 - 106",
       "gate": "5",
       "scheduledTime": "12:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:16 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1754",
@@ -94,8 +94,8 @@
       "checkInCounters": "87 - 98",
       "gate": "15",
       "scheduledTime": "12:32 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:27 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "American Airlines AA2558",
@@ -112,8 +112,8 @@
       "checkInCounters": "115 - 126",
       "gate": "3",
       "scheduledTime": "1:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -121,8 +121,8 @@
       "checkInCounters": "65 - 78",
       "gate": "13",
       "scheduledTime": "1:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:00 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6780",
@@ -130,15 +130,6 @@
       "checkInCounters": "31 - 40",
       "gate": "16",
       "scheduledTime": "1:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "United Airlines UA1628",
-      "to": "Newark",
-      "checkInCounters": "23 - 30",
-      "gate": "4",
-      "scheduledTime": "1:25 PM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -152,13 +143,22 @@
       "status": "On-Time"
     },
     {
+      "airlineFlight": "United Airlines UA1628",
+      "to": "Newark",
+      "checkInCounters": "23 - 30",
+      "gate": "4",
+      "scheduledTime": "1:25 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
       "airlineFlight": "American Airlines AA2943",
       "to": "Charlotte",
       "checkInCounters": "65 - 78",
       "gate": "10",
       "scheduledTime": "1:34 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1957",
@@ -170,19 +170,19 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Air Canada AC1805",
-      "to": "Toronto",
-      "checkInCounters": "55 - 64",
-      "gate": "17",
-      "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
       "airlineFlight": "Southwest Airlines WN273",
       "to": "Orlando",
       "checkInCounters": "115 - 126",
       "gate": "2",
+      "scheduledTime": "1:50 PM",
+      "actualTime": "2:19 PM",
+      "status": "Delayed"
+    },
+    {
+      "airlineFlight": "Air Canada AC1805",
+      "to": "Toronto",
+      "checkInCounters": "55 - 64",
+      "gate": "17",
       "scheduledTime": "1:50 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -193,8 +193,8 @@
       "checkInCounters": "65 - 78",
       "gate": "1",
       "scheduledTime": "2:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:36 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1928",
@@ -218,10 +218,10 @@
       "airlineFlight": "F82649",
       "to": "Toronto",
       "checkInCounters": "107 - 114",
-      "gate": "9",
+      "gate": "17",
       "scheduledTime": "2:30 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:15 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2227",
@@ -341,15 +341,6 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Southwest Airlines WN293",
-      "to": "Orlando",
-      "checkInCounters": "115 - 126",
-      "gate": "8",
-      "scheduledTime": "3:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
       "airlineFlight": "United Airlines UA223",
       "to": "Houston",
       "checkInCounters": "23 - 30",
@@ -359,11 +350,11 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Delta Airlines DL1893",
-      "to": "Boston",
-      "checkInCounters": "87 - 98",
-      "gate": "15",
-      "scheduledTime": "4:15 PM",
+      "airlineFlight": "Southwest Airlines WN293",
+      "to": "Orlando",
+      "checkInCounters": "115 - 126",
+      "gate": "8",
+      "scheduledTime": "3:45 PM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -372,6 +363,15 @@
       "to": "Boston",
       "checkInCounters": "87 - 98",
       "gate": "9",
+      "scheduledTime": "4:15 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
+      "airlineFlight": "Delta Airlines DL1893",
+      "to": "Minneapolis",
+      "checkInCounters": "87 - 98",
+      "gate": "15",
       "scheduledTime": "4:15 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -400,8 +400,8 @@
       "checkInCounters": "55 - 64",
       "gate": "17",
       "scheduledTime": "4:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:17 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA653",
@@ -409,15 +409,6 @@
       "checkInCounters": "23 - 30",
       "gate": "4",
       "scheduledTime": "5:21 PM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "West Jet WS2569",
-      "to": "Toronto",
-      "checkInCounters": "43 - 54",
-      "gate": "12",
-      "scheduledTime": "6:20 PM",
       "actualTime": "",
       "status": "On-Time"
     },
@@ -431,6 +422,15 @@
       "status": "On-Time"
     },
     {
+      "airlineFlight": "West Jet WS2569",
+      "to": "Toronto",
+      "checkInCounters": "43 - 54",
+      "gate": "12",
+      "scheduledTime": "6:20 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
       "airlineFlight": "TUI Fly - NL OR511",
       "to": "Amsterdam",
       "checkInCounters": "99 - 106",
@@ -438,15 +438,6 @@
       "scheduledTime": "7:05 PM",
       "actualTime": "8:55 PM",
       "status": "Delayed"
-    },
-    {
-      "airlineFlight": "Air Canada AC2093",
-      "to": "Edmonton",
-      "checkInCounters": "55 - 64",
-      "gate": "",
-      "scheduledTime": "7:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
     },
     {
       "airlineFlight": "Jet Blue B6580",
