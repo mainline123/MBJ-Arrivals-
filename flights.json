@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-23T21:44:36.124Z",
+  "updated": "2026-12-24T02:01:54.748Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -308,7 +308,7 @@
       "from": "Manchester",
       "baggage": "6",
       "scheduledTime": "2:35 PM",
-      "actualTime": "5:05 PM",
+      "actualTime": "5:11 PM",
       "status": "Delayed"
     },
     {
@@ -356,7 +356,7 @@
       "from": "Frankfurt",
       "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "4:34 PM",
+      "actualTime": "4:38 PM",
       "status": "Delayed"
     },
     {
@@ -364,7 +364,7 @@
       "from": "Edmonton",
       "baggage": "2",
       "scheduledTime": "4:30 PM",
-      "actualTime": "4:50 PM",
+      "actualTime": "4:41 PM",
       "status": "Delayed"
     },
     {
@@ -372,7 +372,7 @@
       "from": "Dallas",
       "baggage": "4",
       "scheduledTime": "5:11 PM",
-      "actualTime": "6:32 PM",
+      "actualTime": "6:41 PM",
       "status": "Delayed"
     },
     {
@@ -380,40 +380,40 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:39 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "6:35 PM",
-      "actualTime": "7:09 PM",
+      "actualTime": "7:42 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "PD741",
       "from": "Ottawa",
-      "baggage": "2",
+      "baggage": "6",
       "scheduledTime": "6:55 PM",
-      "actualTime": "7:41 PM",
+      "actualTime": "9:02 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2568",
       "from": "Toronto",
-      "baggage": "3",
+      "baggage": "6",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:12 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
       "from": "Atlanta",
-      "baggage": "3",
+      "baggage": "5",
       "scheduledTime": "9:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:37 PM",
+      "status": "Delayed"
     }
   ]
 }
