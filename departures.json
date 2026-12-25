@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-25T08:34:15.352Z",
+  "updated": "2026-12-25T16:04:45.564Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -13,8 +13,8 @@
       "checkInCounters": "87 - 98",
       "gate": "9",
       "scheduledTime": "8:00 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:23 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61022",
@@ -22,17 +22,8 @@
       "checkInCounters": "31 - 40",
       "gate": "13",
       "scheduledTime": "9:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
-    },
-    {
-      "airlineFlight": "Cayman Airways KX2621",
-      "to": "Grand Cayman Island",
-      "checkInCounters": "13 - 20",
-      "gate": "",
-      "scheduledTime": "9:25 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:02 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B626",
@@ -40,8 +31,8 @@
       "checkInCounters": "31 - 40",
       "gate": "15",
       "scheduledTime": "10:40 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Transat TS517",
@@ -65,7 +56,7 @@
       "airlineFlight": "Delta Airlines DL1754",
       "to": "Atlanta",
       "checkInCounters": "87 - 98",
-      "gate": "12",
+      "gate": "8",
       "scheduledTime": "12:32 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -85,8 +76,8 @@
       "checkInCounters": "115 - 126",
       "gate": "3",
       "scheduledTime": "1:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:32 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1349",
@@ -94,8 +85,8 @@
       "checkInCounters": "65 - 78",
       "gate": "15",
       "scheduledTime": "1:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:28 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Transat TS485",
@@ -103,8 +94,8 @@
       "checkInCounters": "99 - 106",
       "gate": "5",
       "scheduledTime": "1:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6780",
@@ -112,8 +103,8 @@
       "checkInCounters": "31 - 40",
       "gate": "16",
       "scheduledTime": "1:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:11 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1628",
@@ -121,8 +112,8 @@
       "checkInCounters": "23 - 30",
       "gate": "4",
       "scheduledTime": "1:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:42 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2943",
@@ -148,8 +139,8 @@
       "checkInCounters": "87 - 98",
       "gate": "6",
       "scheduledTime": "1:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:05 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN273",
@@ -173,19 +164,19 @@
       "airlineFlight": "American Airlines AA2939",
       "to": "Philadelphia",
       "checkInCounters": "65 - 78",
-      "gate": "3",
+      "gate": "",
       "scheduledTime": "2:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:33 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1835",
       "to": "Montreal",
       "checkInCounters": "55 - 64",
-      "gate": "9",
+      "gate": "",
       "scheduledTime": "2:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:47 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1928",
@@ -202,8 +193,8 @@
       "checkInCounters": "31 - 40",
       "gate": "1",
       "scheduledTime": "2:26 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:02 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "F82649",
@@ -256,8 +247,8 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "3:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:21 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1206",
@@ -328,8 +319,8 @@
       "checkInCounters": "31 - 40",
       "gate": "13",
       "scheduledTime": "4:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:48 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "BY53",
@@ -350,7 +341,7 @@
       "status": "On-Time"
     },
     {
-      "airlineFlight": "Neos Spa NO573",
+      "airlineFlight": "Neos Spa NO581",
       "to": "Milan",
       "checkInCounters": "81 - 86",
       "gate": "19",
@@ -373,8 +364,8 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "7:59 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:03 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD746",
