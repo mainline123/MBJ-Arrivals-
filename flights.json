@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-24T21:43:41.708Z",
+  "updated": "2026-12-25T01:58:20.735Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -98,9 +98,9 @@
     {
       "airlineFlight": "United Airlines UA2126",
       "from": "Newark",
-      "baggage": "6",
+      "baggage": "4",
       "scheduledTime": "12:13 PM",
-      "actualTime": "4:00 PM",
+      "actualTime": "6:17 PM",
       "status": "Delayed"
     },
     {
@@ -178,7 +178,7 @@
     {
       "airlineFlight": "Jet Blue B6779",
       "from": "Fort Lauderdale",
-      "baggage": "3",
+      "baggage": "4",
       "scheduledTime": "1:21 PM",
       "actualTime": "4:22 PM",
       "status": "Delayed"
@@ -348,7 +348,7 @@
       "from": "Lima",
       "baggage": "4",
       "scheduledTime": "4:45 PM",
-      "actualTime": "5:11 PM",
+      "actualTime": "5:15 PM",
       "status": "Delayed"
     },
     {
@@ -356,15 +356,15 @@
       "from": "Dallas",
       "baggage": "6",
       "scheduledTime": "5:11 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:12 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
       "baggage": "5",
       "scheduledTime": "6:35 PM",
-      "actualTime": "7:08 PM",
+      "actualTime": "7:02 PM",
       "status": "Delayed"
     },
     {
@@ -372,16 +372,16 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "6:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:48 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2568",
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:25 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",

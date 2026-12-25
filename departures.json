@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-24T21:43:41.708Z",
+  "updated": "2026-12-25T01:58:20.735Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -139,7 +139,7 @@
       "checkInCounters": "23 - 30",
       "gate": "5",
       "scheduledTime": "1:25 PM",
-      "actualTime": "5:12 PM",
+      "actualTime": "7:29 PM",
       "status": "Delayed"
     },
     {
@@ -211,7 +211,7 @@
       "checkInCounters": "31 - 40",
       "gate": "15",
       "scheduledTime": "2:26 PM",
-      "actualTime": "5:27 PM",
+      "actualTime": "5:46 PM",
       "status": "Delayed"
     },
     {
@@ -283,7 +283,7 @@
       "checkInCounters": "23 - 30",
       "gate": "3",
       "scheduledTime": "3:20 PM",
-      "actualTime": "4:04 PM",
+      "actualTime": "4:42 PM",
       "status": "Delayed"
     },
     {
@@ -328,7 +328,7 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "3:45 PM",
-      "actualTime": "4:56 PM",
+      "actualTime": "4:58 PM",
       "status": "Delayed"
     },
     {
@@ -355,7 +355,7 @@
       "checkInCounters": "87 - 98",
       "gate": "7",
       "scheduledTime": "4:15 PM",
-      "actualTime": "5:27 PM",
+      "actualTime": "5:07 PM",
       "status": "Delayed"
     },
     {
@@ -364,8 +364,8 @@
       "checkInCounters": "31 - 40",
       "gate": "4",
       "scheduledTime": "4:25 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:23 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B61194",
@@ -373,7 +373,7 @@
       "checkInCounters": "",
       "gate": "8",
       "scheduledTime": "4:25 PM",
-      "actualTime": "5:15 PM",
+      "actualTime": "5:43 PM",
       "status": "Delayed"
     },
     {
@@ -382,7 +382,7 @@
       "checkInCounters": "99 - 106",
       "gate": "17",
       "scheduledTime": "5:15 PM",
-      "actualTime": "5:52 PM",
+      "actualTime": "6:11 PM",
       "status": "Delayed"
     },
     {
@@ -391,8 +391,8 @@
       "checkInCounters": "23 - 30",
       "gate": "6",
       "scheduledTime": "5:21 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:18 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "LP2447",
@@ -400,7 +400,7 @@
       "checkInCounters": "1 - 8",
       "gate": "13",
       "scheduledTime": "5:45 PM",
-      "actualTime": "6:11 PM",
+      "actualTime": "6:32 PM",
       "status": "Delayed"
     },
     {
@@ -409,8 +409,8 @@
       "checkInCounters": "65 - 78",
       "gate": "9",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:07 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6580",
@@ -418,7 +418,7 @@
       "checkInCounters": "31 - 40",
       "gate": "6",
       "scheduledTime": "7:59 PM",
-      "actualTime": "8:32 PM",
+      "actualTime": "8:06 PM",
       "status": "Delayed"
     },
     {
@@ -434,7 +434,7 @@
       "airlineFlight": "Virgin Atlantic VS166",
       "to": "London",
       "checkInCounters": "55 - 64",
-      "gate": "",
+      "gate": "19",
       "scheduledTime": "9:10 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -443,7 +443,7 @@
       "airlineFlight": "Edelweiss Air WK22",
       "to": "Zurich",
       "checkInCounters": "65 - 72",
-      "gate": "19",
+      "gate": "17",
       "scheduledTime": "10:55 PM",
       "actualTime": "",
       "status": "On-Time"
