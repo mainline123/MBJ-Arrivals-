@@ -5,20 +5,20 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-26T07:31:46.853Z",
+  "updated": "2026-12-26T14:32:58.922Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
       "from": "Orlando",
       "baggage": "6",
       "scheduledTime": "8:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:15 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61727",
       "from": "Fort Lauderdale",
-      "baggage": "6",
+      "baggage": "",
       "scheduledTime": "9:36 AM",
       "actualTime": "",
       "status": "On-Time"
@@ -92,8 +92,8 @@
       "from": "New York",
       "baggage": "6",
       "scheduledTime": "12:12 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:25 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1955",
