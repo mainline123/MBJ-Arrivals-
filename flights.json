@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-25T21:24:30.492Z",
+  "updated": "2026-12-26T01:26:22.301Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -100,7 +100,7 @@
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "12:17 PM",
-      "actualTime": "6:29 PM",
+      "actualTime": "7:26 PM",
       "status": "Delayed"
     },
     {
@@ -212,7 +212,7 @@
       "from": "Fort Lauderdale",
       "baggage": "4",
       "scheduledTime": "1:55 PM",
-      "actualTime": "4:47 PM",
+      "actualTime": "5:07 PM",
       "status": "Delayed"
     },
     {
@@ -316,7 +316,7 @@
       "from": "New York",
       "baggage": "3",
       "scheduledTime": "6:35 PM",
-      "actualTime": "8:17 PM",
+      "actualTime": "8:57 PM",
       "status": "Delayed"
     },
     {
@@ -324,7 +324,7 @@
       "from": "London",
       "baggage": "6",
       "scheduledTime": "7:01 PM",
-      "actualTime": "6:37 PM",
+      "actualTime": "6:46 PM",
       "status": "Early"
     },
     {
@@ -332,16 +332,16 @@
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:43 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2814",
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "8:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:05 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
