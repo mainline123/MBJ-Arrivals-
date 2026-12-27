@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-26T22:54:21.701Z",
+  "updated": "2026-12-27T02:06:22.017Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -391,7 +391,7 @@
       "checkInCounters": "43 - 54",
       "gate": "10",
       "scheduledTime": "3:50 PM",
-      "actualTime": "4:20 PM",
+      "actualTime": "4:19 PM",
       "status": "Delayed"
     },
     {
@@ -400,7 +400,7 @@
       "checkInCounters": "31 - 40",
       "gate": "3",
       "scheduledTime": "4:11 PM",
-      "actualTime": "5:29 PM",
+      "actualTime": "5:57 PM",
       "status": "Delayed"
     },
     {
@@ -409,7 +409,7 @@
       "checkInCounters": "87 - 98",
       "gate": "",
       "scheduledTime": "4:15 PM",
-      "actualTime": "4:50 PM",
+      "actualTime": "4:42 PM",
       "status": "Delayed"
     },
     {
@@ -418,7 +418,7 @@
       "checkInCounters": "13 - 20",
       "gate": "9",
       "scheduledTime": "4:15 PM",
-      "actualTime": "6:00 PM",
+      "actualTime": "6:12 PM",
       "status": "Delayed"
     },
     {
@@ -445,7 +445,7 @@
       "checkInCounters": "43 - 54",
       "gate": "8",
       "scheduledTime": "5:00 PM",
-      "actualTime": "5:22 PM",
+      "actualTime": "5:37 PM",
       "status": "Delayed"
     },
     {
@@ -463,7 +463,7 @@
       "checkInCounters": "23 - 30",
       "gate": "4",
       "scheduledTime": "5:21 PM",
-      "actualTime": "6:52 PM",
+      "actualTime": "6:24 PM",
       "status": "Delayed"
     },
     {
@@ -472,8 +472,8 @@
       "checkInCounters": "1 - 8",
       "gate": "13",
       "scheduledTime": "5:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:58 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "United Airlines UA1628",
@@ -481,8 +481,8 @@
       "checkInCounters": "23 - 30",
       "gate": "1",
       "scheduledTime": "6:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:51 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Condor DE2163",
@@ -499,7 +499,7 @@
       "checkInCounters": "55 - 64",
       "gate": "7",
       "scheduledTime": "6:20 PM",
-      "actualTime": "9:38 PM",
+      "actualTime": "9:45 PM",
       "status": "Delayed"
     },
     {
@@ -508,8 +508,8 @@
       "checkInCounters": "43 - 54",
       "gate": "10",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1238",
@@ -517,8 +517,8 @@
       "checkInCounters": "65 - 78",
       "gate": "5",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:31 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Air Transat TS487",
@@ -526,7 +526,7 @@
       "checkInCounters": "107 - 114",
       "gate": "19",
       "scheduledTime": "7:25 PM",
-      "actualTime": "8:35 PM",
+      "actualTime": "8:38 PM",
       "status": "Delayed"
     },
     {
@@ -535,7 +535,7 @@
       "checkInCounters": "31 - 40",
       "gate": "6",
       "scheduledTime": "7:59 PM",
-      "actualTime": "9:48 PM",
+      "actualTime": "11:28 PM",
       "status": "Delayed"
     },
     {
@@ -544,7 +544,7 @@
       "checkInCounters": "99 - 106",
       "gate": "12",
       "scheduledTime": "8:00 PM",
-      "actualTime": "9:16 PM",
+      "actualTime": "10:06 PM",
       "status": "Delayed"
     },
     {
