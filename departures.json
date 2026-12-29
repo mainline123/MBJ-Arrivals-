@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-29T08:55:53.046Z",
+  "updated": "2026-12-29T16:53:05.610Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -22,8 +22,8 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "9:05 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:48 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Cayman Airways KX2621",
@@ -40,8 +40,8 @@
       "checkInCounters": "31 - 40",
       "gate": "8",
       "scheduledTime": "10:40 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "11:12 AM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA550",
@@ -49,8 +49,8 @@
       "checkInCounters": "65 - 78",
       "gate": "12",
       "scheduledTime": "11:11 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:18 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1277",
@@ -58,8 +58,8 @@
       "checkInCounters": "65 - 78",
       "gate": "13",
       "scheduledTime": "11:12 AM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:06 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD748",
@@ -67,8 +67,8 @@
       "checkInCounters": "13 - 20",
       "gate": "9",
       "scheduledTime": "12:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Copa Airlines CM147",
@@ -94,8 +94,8 @@
       "checkInCounters": "87 - 98",
       "gate": "15",
       "scheduledTime": "12:32 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:14 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2558",
@@ -103,8 +103,8 @@
       "checkInCounters": "65 - 78",
       "gate": "12",
       "scheduledTime": "12:59 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:49 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN907",
@@ -121,8 +121,8 @@
       "checkInCounters": "65 - 78",
       "gate": "13",
       "scheduledTime": "1:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:59 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6780",
@@ -154,11 +154,11 @@
     {
       "airlineFlight": "American Airlines AA2943",
       "to": "Charlotte",
-      "checkInCounters": "65 - 78",
-      "gate": "10",
+      "checkInCounters": "",
+      "gate": "",
       "scheduledTime": "1:34 PM",
       "actualTime": "",
-      "status": "On-Time"
+      "status": "Cancelled"
     },
     {
       "airlineFlight": "Delta Airlines DL1957",
@@ -184,8 +184,8 @@
       "checkInCounters": "55 - 64",
       "gate": "17",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:20 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
@@ -193,8 +193,8 @@
       "checkInCounters": "65 - 78",
       "gate": "1",
       "scheduledTime": "2:09 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:28 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1928",
@@ -256,17 +256,17 @@
       "checkInCounters": "81 - 86",
       "gate": "14",
       "scheduledTime": "2:59 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2915",
       "to": "Montreal",
-      "checkInCounters": "43 - 54",
-      "gate": "12",
+      "checkInCounters": "",
+      "gate": "",
       "scheduledTime": "3:00 PM",
       "actualTime": "",
-      "status": "On-Time"
+      "status": "Cancelled"
     },
     {
       "airlineFlight": "Jet Blue B6922",
@@ -280,11 +280,11 @@
     {
       "airlineFlight": "American Airlines AA3156",
       "to": "Miami",
-      "checkInCounters": "65 - 78",
-      "gate": "1",
+      "checkInCounters": "",
+      "gate": "",
       "scheduledTime": "3:19 PM",
       "actualTime": "",
-      "status": "On-Time"
+      "status": "Cancelled"
     },
     {
       "airlineFlight": "United Airlines UA1206",
@@ -370,8 +370,8 @@
     {
       "airlineFlight": "Wingo P57483",
       "to": "Medellin",
-      "checkInCounters": "99 - 106",
-      "gate": "",
+      "checkInCounters": "1 - 8",
+      "gate": "1",
       "scheduledTime": "4:19 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -388,7 +388,7 @@
     {
       "airlineFlight": "BY637",
       "to": "Birmingham",
-      "checkInCounters": "55 - 64",
+      "checkInCounters": "99 - 106",
       "gate": "17",
       "scheduledTime": "4:45 PM",
       "actualTime": "",
@@ -400,6 +400,15 @@
       "checkInCounters": "23 - 30",
       "gate": "4",
       "scheduledTime": "5:21 PM",
+      "actualTime": "",
+      "status": "On-Time"
+    },
+    {
+      "airlineFlight": "American Airlines AA1238",
+      "to": "Miami",
+      "checkInCounters": "65 - 78",
+      "gate": "9",
+      "scheduledTime": "6:20 PM",
       "actualTime": "",
       "status": "On-Time"
     },
