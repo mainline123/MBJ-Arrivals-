@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-29T22:31:35.860Z",
+  "updated": "2026-12-30T03:08:41.781Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -121,8 +121,8 @@
       "checkInCounters": "31 - 40",
       "gate": "16",
       "scheduledTime": "1:22 PM",
-      "actualTime": "10:30 AM",
-      "status": "Early"
+      "actualTime": "5:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2673",
@@ -193,7 +193,7 @@
       "checkInCounters": "65 - 78",
       "gate": "1",
       "scheduledTime": "2:09 PM",
-      "actualTime": "6:47 PM",
+      "actualTime": "6:45 PM",
       "status": "Delayed"
     },
     {
@@ -211,7 +211,7 @@
       "checkInCounters": "31 - 40",
       "gate": "8",
       "scheduledTime": "2:26 PM",
-      "actualTime": "7:48 PM",
+      "actualTime": "8:31 PM",
       "status": "Delayed"
     },
     {
@@ -256,7 +256,7 @@
       "checkInCounters": "81 - 86",
       "gate": "6",
       "scheduledTime": "2:59 PM",
-      "actualTime": "6:51 PM",
+      "actualTime": "7:00 PM",
       "status": "Delayed"
     },
     {
@@ -274,7 +274,7 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "3:00 PM",
-      "actualTime": "7:24 PM",
+      "actualTime": "9:36 PM",
       "status": "Delayed"
     },
     {
@@ -292,7 +292,7 @@
       "checkInCounters": "23 - 30",
       "gate": "3",
       "scheduledTime": "3:20 PM",
-      "actualTime": "5:43 PM",
+      "actualTime": "5:58 PM",
       "status": "Delayed"
     },
     {
@@ -301,7 +301,7 @@
       "checkInCounters": "65 - 78",
       "gate": "4",
       "scheduledTime": "3:22 PM",
-      "actualTime": "6:41 PM",
+      "actualTime": "6:59 PM",
       "status": "Delayed"
     },
     {
@@ -310,7 +310,7 @@
       "checkInCounters": "115 - 126",
       "gate": "8",
       "scheduledTime": "3:25 PM",
-      "actualTime": "6:45 PM",
+      "actualTime": "7:21 PM",
       "status": "Delayed"
     },
     {
@@ -319,7 +319,7 @@
       "checkInCounters": "65 - 78",
       "gate": "5",
       "scheduledTime": "3:32 PM",
-      "actualTime": "5:56 PM",
+      "actualTime": "6:00 PM",
       "status": "Delayed"
     },
     {
@@ -328,7 +328,7 @@
       "checkInCounters": "87 - 98",
       "gate": "13",
       "scheduledTime": "3:40 PM",
-      "actualTime": "5:58 PM",
+      "actualTime": "6:15 PM",
       "status": "Delayed"
     },
     {
@@ -337,7 +337,7 @@
       "checkInCounters": "31 - 40",
       "gate": "3",
       "scheduledTime": "3:41 PM",
-      "actualTime": "7:09 PM",
+      "actualTime": "7:16 PM",
       "status": "Delayed"
     },
     {
@@ -346,8 +346,8 @@
       "checkInCounters": "23 - 30",
       "gate": "1",
       "scheduledTime": "3:45 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN293",
@@ -355,7 +355,7 @@
       "checkInCounters": "115 - 126",
       "gate": "7",
       "scheduledTime": "3:45 PM",
-      "actualTime": "7:05 PM",
+      "actualTime": "7:13 PM",
       "status": "Delayed"
     },
     {
@@ -373,7 +373,7 @@
       "checkInCounters": "87 - 98",
       "gate": "",
       "scheduledTime": "4:15 PM",
-      "actualTime": "4:40 PM",
+      "actualTime": "5:57 PM",
       "status": "Delayed"
     },
     {
@@ -382,8 +382,8 @@
       "checkInCounters": "1 - 8",
       "gate": "2",
       "scheduledTime": "4:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:46 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6326",
@@ -391,7 +391,7 @@
       "checkInCounters": "31 - 40",
       "gate": "15",
       "scheduledTime": "4:25 PM",
-      "actualTime": "6:21 PM",
+      "actualTime": "7:06 PM",
       "status": "Delayed"
     },
     {
@@ -400,7 +400,7 @@
       "checkInCounters": "99 - 106",
       "gate": "17",
       "scheduledTime": "4:45 PM",
-      "actualTime": "7:03 PM",
+      "actualTime": "7:12 PM",
       "status": "Delayed"
     },
     {
@@ -409,7 +409,7 @@
       "checkInCounters": "23 - 30",
       "gate": "2",
       "scheduledTime": "5:21 PM",
-      "actualTime": "7:02 PM",
+      "actualTime": "7:28 PM",
       "status": "Delayed"
     },
     {
@@ -418,8 +418,8 @@
       "checkInCounters": "43 - 54",
       "gate": "12",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:00 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1238",
@@ -427,8 +427,8 @@
       "checkInCounters": "65 - 78",
       "gate": "9",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:47 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "TUI Fly - NL OR511",
@@ -436,8 +436,8 @@
       "checkInCounters": "99 - 106",
       "gate": "19",
       "scheduledTime": "7:05 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:06 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6580",
@@ -445,35 +445,35 @@
       "checkInCounters": "31 - 40",
       "gate": "5",
       "scheduledTime": "7:59 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:02 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD744",
       "to": "Hamilton",
       "checkInCounters": "13 - 20",
-      "gate": "16",
+      "gate": "9",
       "scheduledTime": "8:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "12:12 AM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Virgin Atlantic VS166",
       "to": "London",
       "checkInCounters": "",
-      "gate": "",
+      "gate": "17",
       "scheduledTime": "9:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:29 PM",
+      "status": "Delayed"
     },
     {
-      "airlineFlight": "West Jet WS2575",
+      "airlineFlight": "West Jet WS2815",
       "to": "Toronto",
       "checkInCounters": "43 - 54",
       "gate": "9",
       "scheduledTime": "9:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "10:04 PM",
+      "status": "Delayed"
     }
   ]
 }
