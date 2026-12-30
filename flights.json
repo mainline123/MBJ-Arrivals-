@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-30T18:18:49.985Z",
+  "updated": "2026-12-30T23:51:30.756Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -42,7 +42,7 @@
     {
       "airlineFlight": "Delta Airlines DL1923",
       "from": "Atlanta",
-      "baggage": "1",
+      "baggage": "5",
       "scheduledTime": "11:07 AM",
       "actualTime": "1:15 PM",
       "status": "Delayed"
@@ -100,7 +100,7 @@
       "from": "Newark",
       "baggage": "6",
       "scheduledTime": "12:13 PM",
-      "actualTime": "12:46 PM",
+      "actualTime": "1:25 PM",
       "status": "Delayed"
     },
     {
@@ -108,13 +108,13 @@
       "from": "New York",
       "baggage": "4",
       "scheduledTime": "12:15 PM",
-      "actualTime": "12:54 PM",
+      "actualTime": "1:07 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B61327",
       "from": "Fort Lauderdale",
-      "baggage": "5",
+      "baggage": "3",
       "scheduledTime": "12:17 PM",
       "actualTime": "1:15 PM",
       "status": "Delayed"
@@ -146,9 +146,9 @@
     {
       "airlineFlight": "Southwest Airlines WN2722",
       "from": "Orlando",
-      "baggage": "",
+      "baggage": "1",
       "scheduledTime": "12:50 PM",
-      "actualTime": "1:55 PM",
+      "actualTime": "2:37 PM",
       "status": "Delayed"
     },
     {
@@ -156,15 +156,15 @@
       "from": "Toronto",
       "baggage": "2",
       "scheduledTime": "12:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:35 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1997",
       "from": "Atlanta",
       "baggage": "3",
       "scheduledTime": "12:56 PM",
-      "actualTime": "1:53 PM",
+      "actualTime": "2:06 PM",
       "status": "Delayed"
     },
     {
@@ -172,21 +172,21 @@
       "from": "Montreal",
       "baggage": "4",
       "scheduledTime": "1:00 PM",
-      "actualTime": "1:53 PM",
+      "actualTime": "2:17 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
       "from": "Philadelphia",
-      "baggage": "5",
+      "baggage": "6",
       "scheduledTime": "1:09 PM",
-      "actualTime": "2:48 PM",
+      "actualTime": "3:02 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "PD747",
       "from": "Toronto",
-      "baggage": "6",
+      "baggage": "5",
       "scheduledTime": "1:15 PM",
       "actualTime": "3:00 PM",
       "status": "Delayed"
@@ -196,13 +196,13 @@
       "from": "Fort Lauderdale",
       "baggage": "7",
       "scheduledTime": "1:21 PM",
-      "actualTime": "1:35 PM",
+      "actualTime": "2:10 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Air Canada AC1834",
       "from": "Montreal",
-      "baggage": "2",
+      "baggage": "6",
       "scheduledTime": "1:25 PM",
       "actualTime": "2:15 PM",
       "status": "Delayed"
@@ -210,25 +210,25 @@
     {
       "airlineFlight": "F82648",
       "from": "Toronto",
-      "baggage": "1",
+      "baggage": "7",
       "scheduledTime": "1:30 PM",
-      "actualTime": "1:59 PM",
+      "actualTime": "2:49 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1750",
       "from": "Detroit",
-      "baggage": "2",
+      "baggage": "3",
       "scheduledTime": "1:34 PM",
-      "actualTime": "2:02 PM",
+      "actualTime": "2:27 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Frontier Airlines F9125",
       "from": "Atlanta",
-      "baggage": "3",
+      "baggage": "1",
       "scheduledTime": "1:44 PM",
-      "actualTime": "2:50 PM",
+      "actualTime": "3:23 PM",
       "status": "Delayed"
     },
     {
@@ -236,7 +236,7 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "1:45 PM",
-      "actualTime": "2:55 PM",
+      "actualTime": "3:24 PM",
       "status": "Delayed"
     },
     {
@@ -244,15 +244,15 @@
       "from": "Chicago",
       "baggage": "4",
       "scheduledTime": "1:48 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:49 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B62427",
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "1:55 PM",
-      "actualTime": "4:40 PM",
+      "actualTime": "5:56 PM",
       "status": "Delayed"
     },
     {
@@ -260,7 +260,7 @@
       "from": "Newark",
       "baggage": "7",
       "scheduledTime": "2:14 PM",
-      "actualTime": "2:48 PM",
+      "actualTime": "4:45 PM",
       "status": "Delayed"
     },
     {
@@ -268,15 +268,15 @@
       "from": "Atlanta",
       "baggage": "1",
       "scheduledTime": "2:15 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "4:06 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1651",
       "from": "Miami",
-      "baggage": "2",
+      "baggage": "1",
       "scheduledTime": "2:19 PM",
-      "actualTime": "4:21 PM",
+      "actualTime": "4:51 PM",
       "status": "Delayed"
     },
     {
@@ -284,15 +284,15 @@
       "from": "Charlotte",
       "baggage": "2",
       "scheduledTime": "2:22 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:24 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN918",
       "from": "Baltimore",
-      "baggage": "",
+      "baggage": "3",
       "scheduledTime": "2:25 PM",
-      "actualTime": "3:09 PM",
+      "actualTime": "4:07 PM",
       "status": "Delayed"
     },
     {
@@ -300,7 +300,7 @@
       "from": "Chicago",
       "baggage": "4",
       "scheduledTime": "2:32 PM",
-      "actualTime": "5:17 PM",
+      "actualTime": "3:18 PM",
       "status": "Delayed"
     },
     {
@@ -308,7 +308,7 @@
       "from": "Manchester",
       "baggage": "6",
       "scheduledTime": "2:35 PM",
-      "actualTime": "3:24 PM",
+      "actualTime": "3:44 PM",
       "status": "Delayed"
     },
     {
@@ -316,15 +316,15 @@
       "from": "Houston",
       "baggage": "5",
       "scheduledTime": "2:39 PM",
-      "actualTime": "2:25 PM",
+      "actualTime": "2:23 PM",
       "status": "Early"
     },
     {
       "airlineFlight": "Southwest Airlines WN292",
       "from": "Orlando",
-      "baggage": "",
+      "baggage": "2",
       "scheduledTime": "2:45 PM",
-      "actualTime": "3:33 PM",
+      "actualTime": "4:28 PM",
       "status": "Delayed"
     },
     {
@@ -332,7 +332,7 @@
       "from": "Minneapolis",
       "baggage": "1",
       "scheduledTime": "2:50 PM",
-      "actualTime": "3:08 PM",
+      "actualTime": "3:48 PM",
       "status": "Delayed"
     },
     {
@@ -340,15 +340,15 @@
       "from": "Montreal",
       "baggage": "5",
       "scheduledTime": "3:00 PM",
-      "actualTime": "3:37 PM",
+      "actualTime": "4:47 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6621",
-      "from": "Fort Lauderdale",
+      "from": "Orlando",
       "baggage": "4",
       "scheduledTime": "3:20 PM",
-      "actualTime": "3:57 PM",
+      "actualTime": "4:42 PM",
       "status": "Delayed"
     },
     {
@@ -356,23 +356,23 @@
       "from": "Washington",
       "baggage": "2",
       "scheduledTime": "4:19 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:17 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Condor DE2162",
       "from": "Frankfurt",
-      "baggage": "7",
+      "baggage": "6",
       "scheduledTime": "4:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:06 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2230",
       "from": "Edmonton",
       "baggage": "4",
       "scheduledTime": "4:30 PM",
-      "actualTime": "4:41 PM",
+      "actualTime": "4:45 PM",
       "status": "Delayed"
     },
     {
@@ -380,32 +380,32 @@
       "from": "Dallas",
       "baggage": "3",
       "scheduledTime": "5:11 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:08 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Air Canada AC1806",
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "5:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:10 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6479",
       "from": "New York",
       "baggage": "6",
       "scheduledTime": "6:35 PM",
-      "actualTime": "7:50 PM",
-      "status": "Delayed"
+      "actualTime": "5:58 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "PD741",
       "from": "Ottawa",
       "baggage": "2",
       "scheduledTime": "6:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2568",

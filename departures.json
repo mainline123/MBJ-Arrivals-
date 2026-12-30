@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2026-12-30T18:18:49.985Z",
+  "updated": "2026-12-30T23:51:30.756Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -31,7 +31,7 @@
       "checkInCounters": "31 - 40",
       "gate": "8",
       "scheduledTime": "10:40 AM",
-      "actualTime": "11:57 AM",
+      "actualTime": "12:54 PM",
       "status": "Delayed"
     },
     {
@@ -121,7 +121,7 @@
       "checkInCounters": "23 - 30",
       "gate": "4",
       "scheduledTime": "1:25 PM",
-      "actualTime": "1:58 PM",
+      "actualTime": "2:37 PM",
       "status": "Delayed"
     },
     {
@@ -148,21 +148,21 @@
       "checkInCounters": "87 - 98",
       "gate": "6",
       "scheduledTime": "1:40 PM",
-      "actualTime": "2:19 PM",
+      "actualTime": "2:32 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "MX2179",
       "to": "Tampa",
       "checkInCounters": "107 - 114",
-      "gate": "3",
+      "gate": "5",
       "scheduledTime": "1:45 PM",
       "actualTime": "3:57 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN273",
-      "to": "Baltimore",
+      "to": "Orlando",
       "checkInCounters": "115 - 126",
       "gate": "7",
       "scheduledTime": "1:45 PM",
@@ -171,11 +171,11 @@
     },
     {
       "airlineFlight": "Southwest Airlines WN907",
-      "to": "Orlando",
+      "to": "Baltimore",
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "1:50 PM",
-      "actualTime": "2:55 PM",
+      "actualTime": "3:37 PM",
       "status": "Delayed"
     },
     {
@@ -184,8 +184,8 @@
       "checkInCounters": "53 - 63",
       "gate": "16",
       "scheduledTime": "1:50 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "2:35 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2673",
@@ -193,23 +193,23 @@
       "checkInCounters": "43 - 52",
       "gate": "17",
       "scheduledTime": "2:05 PM",
-      "actualTime": "2:58 PM",
+      "actualTime": "3:22 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2939",
       "to": "Philadelphia",
       "checkInCounters": "65 - 78",
-      "gate": "7",
+      "gate": "16",
       "scheduledTime": "2:09 PM",
-      "actualTime": "3:48 PM",
+      "actualTime": "4:02 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "PD748",
       "to": "Toronto",
       "checkInCounters": "13 - 20",
-      "gate": "8",
+      "gate": "13",
       "scheduledTime": "2:15 PM",
       "actualTime": "4:00 PM",
       "status": "Delayed"
@@ -229,7 +229,7 @@
       "checkInCounters": "87 - 98",
       "gate": "13",
       "scheduledTime": "2:21 PM",
-      "actualTime": "3:18 PM",
+      "actualTime": "3:31 PM",
       "status": "Delayed"
     },
     {
@@ -238,16 +238,16 @@
       "checkInCounters": "31 - 40",
       "gate": "19",
       "scheduledTime": "2:26 PM",
-      "actualTime": "2:54 PM",
+      "actualTime": "3:15 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "F82649",
       "to": "Toronto",
       "checkInCounters": "1 - 8",
-      "gate": "1",
+      "gate": "14",
       "scheduledTime": "2:30 PM",
-      "actualTime": "2:59 PM",
+      "actualTime": "3:49 PM",
       "status": "Delayed"
     },
     {
@@ -256,7 +256,7 @@
       "checkInCounters": "87 - 98",
       "gate": "9",
       "scheduledTime": "2:50 PM",
-      "actualTime": "3:18 PM",
+      "actualTime": "3:43 PM",
       "status": "Delayed"
     },
     {
@@ -265,7 +265,7 @@
       "checkInCounters": "43 - 52",
       "gate": "12",
       "scheduledTime": "2:50 PM",
-      "actualTime": "4:00 PM",
+      "actualTime": "4:29 PM",
       "status": "Delayed"
     },
     {
@@ -274,34 +274,34 @@
       "checkInCounters": "23 - 30",
       "gate": "4",
       "scheduledTime": "2:54 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "3:55 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Frontier Airlines F9124",
       "to": "Atlanta",
       "checkInCounters": "81 - 86",
-      "gate": "5",
+      "gate": "10",
       "scheduledTime": "2:59 PM",
-      "actualTime": "4:05 PM",
+      "actualTime": "4:38 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6922",
       "to": "Orlando",
       "checkInCounters": "31 - 40",
-      "gate": "8",
+      "gate": "10",
       "scheduledTime": "3:00 PM",
-      "actualTime": "5:45 PM",
+      "actualTime": "7:01 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA3156",
       "to": "Miami",
       "checkInCounters": "65 - 78",
-      "gate": "16",
+      "gate": "12",
       "scheduledTime": "3:19 PM",
-      "actualTime": "5:21 PM",
+      "actualTime": "5:51 PM",
       "status": "Delayed"
     },
     {
@@ -310,52 +310,52 @@
       "checkInCounters": "23 - 30",
       "gate": "6",
       "scheduledTime": "3:20 PM",
-      "actualTime": "3:54 PM",
+      "actualTime": "5:51 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA2250",
       "to": "Charlotte",
       "checkInCounters": "65 - 78",
-      "gate": "16",
+      "gate": "7",
       "scheduledTime": "3:22 PM",
       "actualTime": "",
       "status": "On-Time"
     },
     {
       "airlineFlight": "Southwest Airlines WN293",
-      "to": "Baltimore",
+      "to": "Orlando",
       "checkInCounters": "115 - 126",
-      "gate": "2",
+      "gate": "3",
       "scheduledTime": "3:25 PM",
-      "actualTime": "4:09 PM",
+      "actualTime": "5:07 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA975",
       "to": "Chicago",
       "checkInCounters": "65 - 78",
-      "gate": "5",
+      "gate": "6",
       "scheduledTime": "3:32 PM",
-      "actualTime": "6:17 PM",
+      "actualTime": "4:18 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1800",
       "to": "Atlanta",
       "checkInCounters": "87 - 98",
-      "gate": "10",
+      "gate": "9",
       "scheduledTime": "3:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "5:31 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Southwest Airlines WN905",
-      "to": "Orlando",
+      "to": "Baltimore",
       "checkInCounters": "115 - 126",
-      "gate": "1",
+      "gate": "2",
       "scheduledTime": "3:45 PM",
-      "actualTime": "4:33 PM",
+      "actualTime": "5:28 PM",
       "status": "Delayed"
     },
     {
@@ -371,18 +371,18 @@
       "airlineFlight": "West Jet WS4205",
       "to": "Montreal",
       "checkInCounters": "43 - 52",
-      "gate": "4",
+      "gate": "8",
       "scheduledTime": "4:00 PM",
-      "actualTime": "4:37 PM",
+      "actualTime": "5:47 PM",
       "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1893",
       "to": "Minneapolis",
       "checkInCounters": "87 - 98",
-      "gate": "13",
+      "gate": "1",
       "scheduledTime": "4:15 PM",
-      "actualTime": "4:33 PM",
+      "actualTime": "5:13 PM",
       "status": "Delayed"
     },
     {
@@ -391,7 +391,7 @@
       "checkInCounters": "31 - 40",
       "gate": "7",
       "scheduledTime": "4:25 PM",
-      "actualTime": "5:02 PM",
+      "actualTime": "5:47 PM",
       "status": "Delayed"
     },
     {
@@ -400,7 +400,7 @@
       "checkInCounters": "99 - 106",
       "gate": "17",
       "scheduledTime": "4:35 PM",
-      "actualTime": "5:24 PM",
+      "actualTime": "5:44 PM",
       "status": "Delayed"
     },
     {
@@ -409,14 +409,14 @@
       "checkInCounters": "23 - 30",
       "gate": "5",
       "scheduledTime": "5:21 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:19 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2231",
       "to": "Edmonton",
       "checkInCounters": "43 - 52",
-      "gate": "3",
+      "gate": "15",
       "scheduledTime": "5:35 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -425,16 +425,16 @@
       "airlineFlight": "Condor DE2163",
       "to": "Frankfurt",
       "checkInCounters": "81 - 86",
-      "gate": "15",
+      "gate": "19",
       "scheduledTime": "6:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:56 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "American Airlines AA1238",
       "to": "Miami",
       "checkInCounters": "65 - 78",
-      "gate": "7",
+      "gate": "4",
       "scheduledTime": "6:20 PM",
       "actualTime": "",
       "status": "On-Time"
@@ -445,8 +445,8 @@
       "checkInCounters": "53 - 64",
       "gate": "16",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:10 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD742",
@@ -454,8 +454,8 @@
       "checkInCounters": "13 - 20",
       "gate": "4",
       "scheduledTime": "7:55 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:01 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Jet Blue B6580",
