@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2026-12-30T23:51:30.756Z",
+  "updated": "2026-12-31T04:14:05.737Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -204,7 +204,7 @@
       "from": "Montreal",
       "baggage": "6",
       "scheduledTime": "1:25 PM",
-      "actualTime": "2:15 PM",
+      "actualTime": "2:55 PM",
       "status": "Delayed"
     },
     {
@@ -252,7 +252,7 @@
       "from": "Fort Lauderdale",
       "baggage": "5",
       "scheduledTime": "1:55 PM",
-      "actualTime": "5:56 PM",
+      "actualTime": "6:06 PM",
       "status": "Delayed"
     },
     {
@@ -388,7 +388,7 @@
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "5:20 PM",
-      "actualTime": "6:10 PM",
+      "actualTime": "6:26 PM",
       "status": "Delayed"
     },
     {
@@ -396,15 +396,15 @@
       "from": "New York",
       "baggage": "6",
       "scheduledTime": "6:35 PM",
-      "actualTime": "5:58 PM",
-      "status": "Early"
+      "actualTime": "8:38 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "PD741",
       "from": "Ottawa",
       "baggage": "2",
       "scheduledTime": "6:55 PM",
-      "actualTime": "8:01 PM",
+      "actualTime": "8:55 PM",
       "status": "Delayed"
     },
     {
@@ -412,16 +412,16 @@
       "from": "Toronto",
       "baggage": "4",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:30 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
       "from": "Atlanta",
       "baggage": "6",
       "scheduledTime": "9:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "1:17 AM",
+      "status": "Early"
     }
   ]
 }
