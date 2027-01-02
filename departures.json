@@ -5,7 +5,7 @@
   "type": "departures",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=departures",
-  "updated": "2027-01-01T22:33:04.005Z",
+  "updated": "2027-01-02T02:59:13.497Z",
   "flights": [
     {
       "airlineFlight": "Delta Airlines DL1987",
@@ -283,7 +283,7 @@
       "checkInCounters": "115 - 126",
       "gate": "2",
       "scheduledTime": "3:25 PM",
-      "actualTime": "5:27 PM",
+      "actualTime": "5:40 PM",
       "status": "Delayed"
     },
     {
@@ -346,7 +346,7 @@
       "checkInCounters": "99 - 106",
       "gate": "17",
       "scheduledTime": "4:45 PM",
-      "actualTime": "6:04 PM",
+      "actualTime": "6:22 PM",
       "status": "Delayed"
     },
     {
@@ -355,7 +355,7 @@
       "checkInCounters": "23 - 30",
       "gate": "5",
       "scheduledTime": "5:21 PM",
-      "actualTime": "8:17 PM",
+      "actualTime": "9:18 PM",
       "status": "Delayed"
     },
     {
@@ -364,7 +364,7 @@
       "checkInCounters": "81 - 86",
       "gate": "19",
       "scheduledTime": "5:40 PM",
-      "actualTime": "6:22 PM",
+      "actualTime": "6:26 PM",
       "status": "Delayed"
     },
     {
@@ -373,8 +373,8 @@
       "checkInCounters": "65 - 78",
       "gate": "16",
       "scheduledTime": "6:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:13 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Jet Blue B6580",
@@ -382,7 +382,7 @@
       "checkInCounters": "31 - 40",
       "gate": "10",
       "scheduledTime": "7:59 PM",
-      "actualTime": "8:36 PM",
+      "actualTime": "8:28 PM",
       "status": "Delayed"
     },
     {
@@ -391,8 +391,8 @@
       "checkInCounters": "13 - 20",
       "gate": "4",
       "scheduledTime": "8:00 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:18 PM",
+      "status": "Delayed"
     },
     {
       "airlineFlight": "West Jet WS2649",
@@ -400,8 +400,8 @@
       "checkInCounters": "43 - 54",
       "gate": "16",
       "scheduledTime": "8:40 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:22 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2815",
@@ -409,8 +409,8 @@
       "checkInCounters": "43 - 54",
       "gate": "12",
       "scheduledTime": "9:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "9:07 PM",
+      "status": "Early"
     }
   ]
 }

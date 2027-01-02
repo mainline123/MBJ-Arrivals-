@@ -5,7 +5,7 @@
   "type": "arrivals",
   "source": "Official MBJ Airport website",
   "sourceUrl": "https://www.mbjairport.com/flights?type=arrivals",
-  "updated": "2027-01-01T22:33:04.005Z",
+  "updated": "2027-01-02T02:59:13.497Z",
   "flights": [
     {
       "airlineFlight": "Jet Blue B61021",
@@ -316,7 +316,7 @@
       "from": "Washington",
       "baggage": "4",
       "scheduledTime": "4:19 PM",
-      "actualTime": "7:15 PM",
+      "actualTime": "8:21 PM",
       "status": "Delayed"
     },
     {
@@ -332,7 +332,7 @@
       "from": "New York",
       "baggage": "6",
       "scheduledTime": "6:35 PM",
-      "actualTime": "7:12 PM",
+      "actualTime": "7:10 PM",
       "status": "Delayed"
     },
     {
@@ -340,32 +340,32 @@
       "from": "London",
       "baggage": "5",
       "scheduledTime": "7:01 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:00 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2566",
       "from": "Toronto",
       "baggage": "6",
       "scheduledTime": "7:35 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "6:45 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "West Jet WS2814",
       "from": "Toronto",
       "baggage": "5",
       "scheduledTime": "8:20 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "7:45 PM",
+      "status": "Early"
     },
     {
       "airlineFlight": "Delta Airlines DL1949",
       "from": "Atlanta",
       "baggage": "6",
       "scheduledTime": "9:10 PM",
-      "actualTime": "",
-      "status": "On-Time"
+      "actualTime": "8:47 PM",
+      "status": "Early"
     }
   ]
 }
